@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261129T022525Z_1_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — Edits reel links only target reels or profiles; website links need paid Meta One."
+    },
+    {
+      "id": "e_20261129T022525Z_2_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Feb 2027 Shorts revenue threshold; Believe opt-in for Spotify AI remix tool."
+    },
+    {
+      "id": "e_20261129T022525Z_3_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — major builders skipped Black Friday; budget AI builders sold long prepaid terms."
+    },
+    {
+      "id": "e_20261129T022525Z_4_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 task: plan Edits links chaining episode Reels within a season."
+    },
+    {
+      "id": "e_20261129T022525Z_5_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 task: long-form-first upload plan before the Feb 2027 Shorts threshold. Remix opt-in already tracked."
+    },
+    {
+      "id": "e_20261129T022525Z_6_claude",
+      "at": "2026-11-29T02:25:25Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 research task: compare competitor intro vs renewal pricing."
+    },
+    {
       "id": "e_20261128T022544Z_1_claude",
       "at": "2026-11-28T02:25:44Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 1 finding — Instagram plans more AI labels and asks creators to tag AI content voluntarily."
-    },
-    {
-      "id": "e_20261024T023120Z_2_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Komca Shorts royalty probe; YouTube leads India music platform usage (EY-IMI)."
-    },
-    {
-      "id": "e_20261024T023120Z_3_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Squarespace invoicing/UPI update and its 15 new gTLD applications."
-    },
-    {
-      "id": "e_20261024T023120Z_4_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: dated originality record for characters and episodes."
-    },
-    {
-      "id": "e_20261024T023120Z_5_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 tasks: Shorts usage policy and a YouTube-first India release checklist (approval-gated)."
-    },
-    {
-      "id": "e_20261024T023120Z_6_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 tasks: client-invoicing spec, UPI gateway research, gTLD tracking."
-    },
-    {
-      "id": "e_20261023T045913Z_1_gemini",
-      "at": "2026-10-23T04:59:13Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for LittleLoop from 11 sources"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "runs": [
     {
+      "id": "run_20261129T022525Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-11-29T02:05:00Z",
+      "finishedAt": "2026-11-29T02:25:25Z",
+      "status": "partial",
+      "summary": "4 findings: littleloop 1, sunverse 2, foliocraft 1",
+      "error": "Some sources unreachable (socialbee.com Instagram page server error; musically.com robots-disallowed); LittleLoop yielded only one credible recent finding."
+    },
+    {
+      "id": "run_20261129T022525Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-11-29T02:24:00Z",
+      "finishedAt": "2026-11-29T02:25:25Z",
+      "status": "success",
+      "summary": "3 tasks queued (1 per brand); sun2 skipped as duplicate of open AI-remix opt-in tasks"
+    },
+    {
       "id": "run_20261128T075903Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -943,25 +962,6 @@
       "finishedAt": "2026-10-25T02:31:12Z",
       "status": "success",
       "summary": "4 findings: littleloop 1, sunverse 1, foliocraft 2"
-    },
-    {
-      "id": "run_20261025T023112Z_ganesha_claude_2",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "startedAt": "2026-10-25T02:30:48Z",
-      "finishedAt": "2026-10-25T02:31:12Z",
-      "status": "success",
-      "summary": "4 tasks queued: littleloop 2, sunverse 1, foliocraft 1; duplicates of open tasks skipped"
-    },
-    {
-      "id": "run_20261024T044429Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-10-24T04:44:16Z",
-      "finishedAt": "2026-10-24T04:44:29Z",
-      "status": "failed",
-      "summary": "Planning failed",
-      "error": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
     }
   ]
 }

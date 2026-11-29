@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-11-28T02:25:44Z",
+  "updatedAt": "2026-11-29T02:25:25Z",
   "findings": [
+    {
+      "id": "f_20261129T022525Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Edits reel links can only point to other reels or profiles, not outside websites",
+      "insight": "A Nov 24 roundup says links added in Edits only target another reel or an Instagram profile; website links in reels need paid Meta One plans. LittleLoop can link each episode Reel to the next one in a season at no cost instead of relying on outbound links.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "New Instagram Features in November 2026: What's Real and What Isn't",
+          "url": "https://giovanniperilli.com/en/blog/new-instagram-features-november-2026/",
+          "source": "Giovanni Perilli (The Funnel Social Manager)",
+          "retrievedAt": "2026-11-29T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-29T02:25:25Z"
+    },
+    {
+      "id": "f_20261129T022525Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "From Feb 2027, Shorts revenue share needs 10M qualified Shorts views in 90 days",
+      "insight": "YouTube's YPP update says Shorts ad and subscription revenue sharing will require 10 million qualified Shorts views over 90 days from Feb 1, 2027; channels below that keep earning on long-form. Sunverse should weight long-form uploads (full tracks, visualizers) rather than rely on Shorts income.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "New opportunities to earn and changes to the YouTube Partner Program",
+          "url": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+          "source": "YouTube Official Blog",
+          "retrievedAt": "2026-11-29T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-29T02:25:25Z"
+    },
+    {
+      "id": "f_20261129T022525Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Believe licenses Spotify's AI remix/cover tool with a two-step artist opt-in",
+      "insight": "Believe and TuneCore artists can opt in to Spotify's upcoming AI remix and cover tool and earn royalties on fan-made versions; consent is two-step and payout terms and India availability are not yet disclosed. Relevant if Sunverse distributes via Believe or TuneCore.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Believe-Spotify deal could open new revenue opportunities for Indian independent artists",
+          "url": "https://www.musicplus.in/believe-spotify-deal-could-open-new-revenue-opportunities-for-indian-independent-artists/",
+          "source": "Music Plus",
+          "retrievedAt": "2026-11-29T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-29T02:25:25Z"
+    },
+    {
+      "id": "f_20261129T022525Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Big builders skipped Black Friday; budget AI builders sold long prepaid terms",
+      "insight": "A deal check on Nov 26 found no Black Friday offers on Wix, Squarespace, Webflow or Framer pricing pages, while budget AI builders cut intro prices on multi-year prepaid terms that renew much higher. Foliocraft can compete on transparent renewal pricing rather than deep intro discounts.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "AI Black Friday Deals 2026: Which AI Tools Are Actually on Sale",
+          "url": "https://wpos.ai/blog/ai-black-friday-deals/",
+          "source": "WPOS",
+          "retrievedAt": "2026-11-29T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-29T02:25:25Z"
+    },
     {
       "id": "f_20261128T022544Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1110,90 +1182,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-10-29T02:26:36Z"
-    },
-    {
-      "id": "f_20261029T022636Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "Alphabet: living-room TV viewing now drives one-third of YouTube ad revenue",
-      "insight": "In Q3 2026 earnings coverage, YouTube ad revenue rose 9% YoY and YouTube cited a record 150M Premium and Music subscribers. TV-screen viewing is a large revenue surface, so Sunverse long-form uploads should be checked for how they look and read on a TV.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube's living room TV viewership now brings in one-third of its ad revenue",
-          "url": "https://www.tubefilter.com/2026/10/28/youtube-living-room-tv-ad-revenue-q3-2026-earnings/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-10-29T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-29T02:26:36Z"
-    },
-    {
-      "id": "f_20261029T022636Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Carrd shipped built-in cookie-free analytics (Oct 2) and custom meta tag overrides (Oct 28)",
-      "insight": "A low-cost competitor now bundles privacy-friendly visitor analytics without cookie banners and lets users override default meta tags. Foliocraft could consider cookie-free portfolio analytics as a premium feature to stay competitive.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Changelog - General - Documentation - Carrd",
-          "url": "https://carrd.com/docs/general/changelog",
-          "source": "Carrd",
-          "retrievedAt": "2026-10-29T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-29T02:26:36Z"
-    },
-    {
-      "id": "f_20261028T023101Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram's Edits app adds an AI assistant that reviews Reels results and suggests ideas",
-      "insight": "Edits Assistant reads a creator's Reels data (views, retention, shares, comments) and suggests concepts, hooks, captions and audio; it plans but does not edit. Rolling out to US creators first, free with a daily prompt cap, more via Meta One. LittleLoop could use it, once available, to review which episode openings hold attention.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram Edits Gets A Major AI Upgrade",
-          "url": "https://smk.co/instagram-edits-gets-a-major-ai-upgrade/",
-          "source": "SMK",
-          "retrievedAt": "2026-10-28T02:31:00Z"
-        },
-        {
-          "title": "Instagram Launches AI Assistant That Analyzes Your Reels and Suggests New Ideas",
-          "url": "https://petapixel.com/2026/10/01/instagram-launches-ai-assistant-that-analyzes-your-reels-and-suggests-new-ideas/",
-          "source": "PetaPixel",
-          "retrievedAt": "2026-10-28T02:33:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-28T02:31:01Z"
-    },
-    {
-      "id": "f_20261028T023101Z_sunverse_2_claude",
-      "brand": "sunverse",
-      "title": "YouTube plans Gemini chat-based editing for Shorts and YouTube Create in early 2027",
-      "insight": "Creators will describe an edit in plain language (cut to a track, trim, reorder, add overlays) and refine it by chat or on the timeline. Countries, languages and whether such edits need an AI label are not yet stated. Sunverse could plan faster Shorts cut-downs of its tracks but should check labelling rules before use.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube will let creators edit Shorts by chatting with Gemini in early 2027",
-          "url": "https://ppc.land/youtube-will-let-creators-edit-shorts-by-chatting-with-gemini-in-early-2027/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-10-28T02:28:00Z"
-        },
-        {
-          "title": "YouTube Unveils Conversational Editing and Live Tools at Made on YouTube",
-          "url": "https://letsdatascience.com/news/youtube-unveils-conversational-editing-and-live-tools-at-mad-0177ac1e",
-          "source": "Let's Data Science",
-          "retrievedAt": "2026-10-28T02:36:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-28T02:31:01Z"
     }
   ]
 }
