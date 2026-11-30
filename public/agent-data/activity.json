@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261130T052003Z_1_claude",
+      "at": "2026-11-30T05:20:03Z",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "engine": "claude",
+      "kind": "code",
+      "text": "Opened PR #6: spec for premium AI answer visibility check (docs only)."
+    },
+    {
       "id": "e_20261130T022423Z_1_claude",
       "at": "2026-11-30T02:24:23Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "gemini",
       "kind": "research",
       "text": "2 new findings for Sunverse from 18 sources"
-    },
-    {
-      "id": "e_20261025T023112Z_1_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — reported Instagram tests of a Reels-first iOS feed and a Longform profile tab (low confidence)."
     }
   ]
 }
