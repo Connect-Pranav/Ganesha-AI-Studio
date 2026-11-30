@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261130T022423Z_1_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram copied-Reels block/credit tool; 30-slide carousel test."
+    },
+    {
+      "id": "e_20261130T022423Z_2_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — TIDAL removing fully AI-generated tracks; YouTube AI music tool is YouTube-only licence."
+    },
+    {
+      "id": "e_20261130T022423Z_3_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — AI builders adding agentic modes and credit-based AI billing (low confidence)."
+    },
+    {
+      "id": "e_20261130T022423Z_4_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 tasks queued — copied-Reels check in episode SOP; track 30-slide carousels."
+    },
+    {
+      "id": "e_20261130T022423Z_5_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 tasks queued — TIDAL AI policy check; YouTube-only AI track rule in release checklist."
+    },
+    {
+      "id": "e_20261130T022423Z_6_claude",
+      "at": "2026-11-30T02:24:23Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 1 task queued — compare competitor credit-based AI billing."
+    },
+    {
       "id": "e_20261129T022525Z_1_claude",
       "at": "2026-11-29T02:25:25Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 1 finding — reported Instagram tests of a Reels-first iOS feed and a Longform profile tab (low confidence)."
-    },
-    {
-      "id": "e_20261025T023112Z_2_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 tasks: 9:16 safe-zone/hook QA check and tracking Instagram's feed tests."
-    },
-    {
-      "id": "e_20261025T023112Z_3_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Ask YouTube conversational search live in the US, Shorts watch pages next."
-    },
-    {
-      "id": "e_20261025T023112Z_4_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 research task: check Ask YouTube's music coverage and India availability."
-    },
-    {
-      "id": "e_20261025T023112Z_5_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Relume CMS portfolio collections; Wix Aria learns agency services and pricing."
-    },
-    {
-      "id": "e_20261025T023112Z_6_claude",
-      "at": "2026-10-25T02:31:12Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 code task: spec reusable project collections. Wix Aria task skipped as duplicate of AI style brief."
-    },
-    {
-      "id": "e_20261024T023120Z_1_claude",
-      "at": "2026-10-24T02:31:20Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Instagram plans more AI labels and asks creators to tag AI content voluntarily."
     }
   ]
 }

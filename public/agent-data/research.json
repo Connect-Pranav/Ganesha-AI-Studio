@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-11-29T02:25:25Z",
+  "updatedAt": "2026-11-30T02:24:23Z",
   "findings": [
+    {
+      "id": "f_20261130T022423Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram adds a tool for creators to find copied Reels and block them or add credit",
+      "insight": "Instagram now detects copies of a creator's Reels, including AI-edited ones, and lets the creator block them or require credit. Original animated episodes are easy to re-upload, so LittleLoop should check this tool after each post and keep a dated record of originals to support claims.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout (Matt Navarra)",
+          "retrievedAt": "2026-11-30T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-30T02:24:23Z"
+    },
+    {
+      "id": "f_20261130T022423Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Instagram is testing carousels of up to 30 slides, up from 20",
+      "insight": "A test raises the carousel limit from 20 to 30 photos and videos. If it reaches LittleLoop's account, longer swipe-through formats (episode storyboards, character galleries) become possible. Still a test, so treat as unconfirmed until it appears in the app.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout (Matt Navarra)",
+          "retrievedAt": "2026-11-30T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-30T02:24:23Z"
+    },
+    {
+      "id": "f_20261130T022423Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "TIDAL will remove fully AI-generated tracks from 9 Dec and reject new ones; AI-assisted allowed",
+      "insight": "TIDAL's updated AI policy removes wholly AI-generated music and blocks new uploads of it, while still accepting tracks made with AI assistance. Sunverse should document the human contribution (composition, lyrics, vocals, mixing) on every release so tracks are not classed as fully AI-generated on stricter platforms.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "TIDAL bans AI-generated music",
+          "url": "https://djmag.com/news/tidal-bans-ai-generated-music",
+          "source": "DJ Mag",
+          "retrievedAt": "2026-11-30T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-30T02:24:23Z"
+    },
+    {
+      "id": "f_20261130T022423Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube's AI music tool expanded globally, but its tracks are licensed for YouTube use only",
+      "insight": "YouTube's AI music generator now works outside the EEA and avoids copyright claims, but generated tracks carry a YouTube-only licence and the tool is desktop-only. Sunverse should not use these tracks in releases distributed to other streaming services.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube's global AI music tool solves copyright claims but locks creators into platform-only use",
+          "url": "https://socialday.live/features/youtubes-global-ai-music-tool-solves-copyright-claims-but-locks-creators-into",
+          "source": "SocialDay",
+          "retrievedAt": "2026-11-30T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-30T02:24:23Z"
+    },
+    {
+      "id": "f_20261130T022423Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "AI builders now split manual vs agentic modes and bill AI use with credits",
+      "insight": "A November-updated builder roundup notes Hostinger renamed its builder Hostinger AI Builder with separate manual and agentic modes, and calls out credit-based billing at Hostinger and 10Web. Foliocraft could consider metering premium AI features by credits rather than unlimited use; verify on vendor pages before pricing.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "10 Best AI Website Builders (November 2026)",
+          "url": "https://www.unite.ai/best-ai-website-builders/",
+          "source": "Unite.AI",
+          "retrievedAt": "2026-11-30T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-11-30T02:24:23Z"
+    },
     {
       "id": "f_20261129T022525Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1086,102 +1176,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-10-30T02:36:07Z"
-    },
-    {
-      "id": "f_20261029T055523Z_littleloop_1",
-      "brand": "littleloop",
-      "title": "Industry Reports Highlight Shifting Kids' TV and Animation Trends",
-      "insight": "Nielsen and Glance have released new reports tracking television, streaming, and kids' programming trends. LittleLoop should track insights from these industry analyses to align animated Instagram short themes with broader viewership patterns among 2-to-8-year-olds.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Nielsen Animation Day 2026 Reports Highlights Key Toon TV & Streaming Trends - Animation Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHBvdlBxTWFMREV6eXc0NjlUY1dsSUt4WGppOUFDNTBRSUdPX3lyVVBQV2FpS1RWWVAxcFVoZHZMZUZsdjVRUFdKV0p0ZTlPa3lwdTYxc0tiRFF2NHUzRURmWEhqSDFKcldwTVJpdS1majNZQi1BZHIxeERXQ0pVNkh6YTI2QW5oR0p6eVFfR293QnBkQXY5YjZ0OEJKdFBVYzhWeF8zbC0tUE54TzhYQnRQQWNLRFR5?oc=5",
-          "source": "Animation Magazine",
-          "retrievedAt": "2026-10-29T05:54:11Z"
-        },
-        {
-          "title": "Glance Unveils Three Kids’ TV Trends at MIPJUNIOR - FormatBiz",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwaGYxbW1fYXF0RDJOajgwVkhoYWdETkt6UDg3UnV0RU9WTnVINTFoaC1IQU9mUXlFeFp0aHE3THdfcnhtbnowRS14MVJheU9lTXdPU04zdW9uT1k?oc=5",
-          "source": "FormatBiz",
-          "retrievedAt": "2026-10-29T05:54:11Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-10-29T05:55:23Z"
-    },
-    {
-      "id": "f_20261029T055523Z_littleloop_2",
-      "brand": "littleloop",
-      "title": "Major Kids' Franchises Expand Reach via Animated Shorts",
-      "insight": "The release of a new Frozen animated short on YouTube shows leading family franchises continuing to invest in digital short-form video. LittleLoop can observe how major animated properties structure bite-sized stories to keep preschool and early-school viewers engaged.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "New Frozen YouTube Short: Royal Fitting + Where to Watch - Totally The Bomb",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXJ1b3pwUlNxT2JyWTNCRjRweldkMFVKY0R5d2Z2bGM1OTk0Q1ZoUkZkRXByNWZqekJOaHdCLTZrWjNDYlA3WldLelRNN3hHcWJsemhtN1JvR1FXYjJGTkV4OGF1Tkc0OEZCSndjVUxnYkxNREpWNVJDd0lFRUNsNQ?oc=5",
-          "source": "Totally The Bomb",
-          "retrievedAt": "2026-10-29T05:54:11Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-10-29T05:55:23Z"
-    },
-    {
-      "id": "f_20261029T022636Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Meta's Edits app is testing a desktop version and launched an iPhone Duo layout",
-      "insight": "Edits now has a folding-screen layout with side-by-side timeline preview, and a desktop version is in testing with live access for selected creators. LittleLoop could do episode assembly on a larger screen if access opens; check availability before changing the edit workflow.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Edits comes to iPhone Duo and desktop",
-          "url": "https://www.socialmediatoday.com/news/edits-comes-to-iphone-duo-and-desktop/833909/",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-10-29T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-29T02:26:36Z"
-    },
-    {
-      "id": "f_20261029T022636Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Australia is consulting on a law to let users switch off algorithmic feeds",
-      "insight": "The proposal under Australia's Digital Duty of Care framework would make non-algorithmic, follow-only feeds the default option; it is still in consultation and Instagram argues it would cut creator reach. If adopted, followers would matter more than recommendations for LittleLoop's reach in Australia.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Australia's proposed algorithmic opt-out gets pushback",
-          "url": "https://www.socialmediatoday.com/news/australias-proposed-algorithmic-opt-out-gets-pushback/872830/",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-10-29T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-29T02:26:36Z"
-    },
-    {
-      "id": "f_20261029T022636Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube tests a $20 minimum AdSense payout (down from $100) in the US, India and Indonesia",
-      "insight": "Starting with October 2026 payments, a random group of YPP creators in these countries can cash out at a lower threshold; eligibility rules are unchanged. Sunverse can check its AdSense payout settings to see whether it is in the test.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube tests reduced payout thresholds to aid creators in developing economies",
-          "url": "https://www.tubefilter.com/2026/10/28/youtube-partner-program-lower-payout-threshold-test/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-10-29T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-29T02:26:36Z"
     }
   ]
 }
