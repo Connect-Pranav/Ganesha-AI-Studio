@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261201T022458Z_1_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram for TV announced for India; profiles can show several songs."
+    },
+    {
+      "id": "e_20261201T022458Z_2_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 LittleLoop tasks: TV-screen QA check and an original theme-tune shortlist (approval needed)."
+    },
+    {
+      "id": "e_20261201T022458Z_3_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — TV Co-Views now in public view counts; Hype with Jewels expanded to 9 markets, not India."
+    },
+    {
+      "id": "e_20261201T022458Z_4_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Sunverse tasks: Co-Views note for analytics reviews and tracking Hype in India."
+    },
+    {
+      "id": "e_20261201T022458Z_5_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — 10Web builds sites from social links; Relume adds reusable custom components."
+    },
+    {
+      "id": "e_20261201T022458Z_6_claude",
+      "at": "2026-12-01T02:24:58Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Foliocraft specs for CODE-SHAKTI: social-link portfolio import and reusable custom sections."
+    },
+    {
       "id": "e_20261130T052003Z_1_claude",
       "at": "2026-11-30T05:20:03Z",
       "brand": "foliocraft",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: YouTube Shorts bonus pilot rewards steady uploads (not in India); India AI-training licence still a proposal."
-    },
-    {
-      "id": "e_20261026T023211Z_4_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 Sunverse tasks: weekly Shorts calendar, track bonus pilot in India, AI tool terms record."
-    },
-    {
-      "id": "e_20261026T023211Z_5_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: Lovable added SEO and approval-gated ad tools; Google reportedly tests official pages in AI Mode."
-    },
-    {
-      "id": "e_20261026T023211Z_6_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft tasks: spec a portfolio SEO health check, verify Google AI Mode tests."
-    },
-    {
-      "id": "e_20261025T142250Z_1_claude",
-      "at": "2026-10-25T14:22:50Z",
-      "brand": "studio",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA: weekly ops review 2026-W43 (vault#5) — 4 of 6 steps done; AGNI automation proposals await owner approval."
-    },
-    {
-      "id": "e_20261025T045046Z_1_gemini",
-      "at": "2026-10-25T04:50:46Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for LittleLoop from 16 sources"
-    },
-    {
-      "id": "e_20261025T045214Z_2_gemini",
-      "at": "2026-10-25T04:52:14Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for Sunverse from 18 sources"
     }
   ]
 }

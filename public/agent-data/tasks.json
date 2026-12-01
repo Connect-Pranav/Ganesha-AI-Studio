@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-11-30T05:20:03Z",
+  "updatedAt": "2026-12-01T02:24:58Z",
   "tasks": [
+    {
+      "id": "t_20261201T022458Z_littleloop_1_claude",
+      "title": "Add a TV-screen check (text size, framing, pacing) to LittleLoop episode QA",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: Instagram for TV is coming to India, so episodes may be co-watched on large screens.",
+      "sourceFindings": [
+        "f_20261201T022458Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261201T022458Z_littleloop_2_claude",
+      "title": "Draft a shortlist of original LittleLoop theme tunes for the multi-song profile",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "lit2: profiles can now show several songs; only original or cleared audio. Changing the public profile needs approval.",
+      "sourceFindings": [
+        "f_20261201T022458Z_littleloop_2_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261201T022458Z_sunverse_3_claude",
+      "title": "Note in Sunverse analytics reviews that post-17 Nov views include TV Co-Views",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "sun1: public view counts now include Co-Views, which are not qualified views, so old/new counts are not comparable.",
+      "sourceFindings": [
+        "f_20261201T022458Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261201T022458Z_sunverse_4_claude",
+      "title": "Track whether Hype with Jewels expands to India and its eligibility terms",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun2: Hype with Jewels expanded to 9 markets on 6 Nov; India not included.",
+      "sourceFindings": [
+        "f_20261201T022458Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261201T022458Z_foliocraft_5_claude",
+      "title": "Spec importing a draft portfolio from a creator's Instagram or Behance link",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol1: 10Web now builds sites from social profile links; an import could shorten Foliocraft onboarding.",
+      "sourceFindings": [
+        "f_20261201T022458Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261201T022458Z_foliocraft_6_claude",
+      "title": "Spec saving a custom section as a reusable component across a user's portfolios",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "fol2: Relume added saved custom components reusable on every site (17 Nov); candidate premium feature.",
+      "sourceFindings": [
+        "f_20261201T022458Z_foliocraft_6_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-01T02:24:58Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261130T022423Z_littleloop_1_claude",
       "title": "Add a post-publish copied-Reels check (block or credit) to the LittleLoop episode SOP",
@@ -1184,103 +1280,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_sunverse_4_claude",
-      "title": "Track whether YouTube's Shorts bonus pilot expands to India",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Pilot covers six countries, not India; expansion timing undisclosed (sun1).",
-      "sourceFindings": [
-        "f_20261026T023211Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_sunverse_5_claude",
-      "title": "List the AI music tools Sunverse uses and their commercial-use terms per track",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "India's AI-training licence proposal and pending cases leave rules unsettled (sun2); a per-track tool/terms record reduces risk.",
-      "sourceFindings": [
-        "f_20261026T023211Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_foliocraft_6_claude",
-      "title": "Spec a portfolio SEO health check (indexability, metadata, sitemap) for premium",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "review",
-      "priority": "medium",
-      "reason": "Lovable now bundles SEO checks and Search Console (fol1); discoverability is a competing premium feature. Spec first, any deploy needs approval.",
-      "sourceFindings": [
-        "f_20261026T023211Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude",
-      "prUrl": "https://github.com/Connect-Pranav/Ganesha-AI-Studio/pull/4"
-    },
-    {
-      "id": "t_20261026T023211Z_foliocraft_7_claude",
-      "title": "Verify Google's AI Mode official-page and creator-profile tests in Google's own post",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Only a third-party summary reports these tests (fol2); confirm before planning portfolio features around them.",
-      "sourceFindings": [
-        "f_20261026T023211Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261025T023112Z_littleloop_1_claude",
-      "title": "Add a full-screen 9:16 safe-zone and first-second hook check to episode QA",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Reported Reels-first feed tests (lit1) mean more full-screen viewing; a QA check is cheap and useful either way.",
-      "sourceFindings": [
-        "f_20261025T023112Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-25T02:31:12Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261025T023112Z_littleloop_2_claude",
-      "title": "Track whether Instagram's Reels-first feed and Longform profile tab leave testing",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit1 rests on a single tracker of unconfirmed tests; confirm with official sources before planning around it.",
-      "sourceFindings": [
-        "f_20261025T023112Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-25T02:31:12Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

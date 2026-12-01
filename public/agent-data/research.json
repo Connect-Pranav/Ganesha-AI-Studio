@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-11-30T02:24:23Z",
+  "updatedAt": "2026-12-01T02:24:58Z",
   "findings": [
+    {
+      "id": "f_20261201T022458Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Meta announced Instagram for TV for India on 27 Nov; Reels play on TV with 13+ rules kept",
+      "insight": "Instagram for TV was announced in Mumbai for India 'in the coming days' on Apple TV, Fire TV and Google TV; Reels play back-to-back, horizontal Reels are supported and Teen Account/13+ rules apply. LittleLoop episodes may be co-watched by families on a big screen, so check on-screen text size and framing at TV scale.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "No More Small Screens! Watch Instagram Reels on TV; Meta To Launch New Feature",
+          "url": "https://www.dynamitenews.com/technology/no-more-small-screens-watch-instagram-reels-on-tv-meta-to-launch-new-feature",
+          "source": "Dynamite News",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
+    {
+      "id": "f_20261201T022458Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Instagram profiles can now show several songs instead of one (Geekout, 20 Nov)",
+      "insight": "A tracker of Instagram changes lists adding multiple songs to a profile as live on 20 Nov, previously limited to one. LittleLoop could showcase a small set of its own original theme tunes on the profile, using only original or cleared audio.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout Newsletter",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
+    {
+      "id": "f_20261201T022458Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube adds TV 'Co-Views' to public view counts from 17 Nov; not counted for payouts",
+      "insight": "Public view counts now include an estimate of people watching together on TVs (long-form, Shorts, live), applied going forward only. TubeBuddy reports Co-Views are not qualified views and do not change payouts. Sunverse should not compare post-17 Nov public view counts directly with older uploads or treat them as revenue signals.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube creator news November 2026 — what counts as a view?",
+          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
+          "source": "TubeBuddy",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
+    {
+      "id": "f_20261201T022458Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "Hype with Jewels expanded on 6 Nov to 9 markets for 500-500k-sub YPP channels; India not listed",
+      "insight": "Fans can pay to boost videos for creators in the Partner Program with 500 to 500,000 subscribers, but only in the US, Canada, UK, Germany, Ireland, Italy, Poland, Spain and Turkey. India is not among them, so Sunverse cannot rely on it yet; worth tracking for a later fan-support option.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube creator news November 2026 — what counts as a view?",
+          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
+          "source": "TubeBuddy",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        },
+        {
+          "title": "YouTube Creator Updates November 2026: Feeds, Shopping, and Hype",
+          "url": "https://arwriterai.com/en/blog/youtube-feed-shopping-ask-studio-updates-2026/",
+          "source": "ARWriter",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
+    {
+      "id": "f_20261201T022458Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "10Web's 'Start from Anything' builds a site from an Instagram, TikTok or Etsy link (24 Nov)",
+      "insight": "10Web turns content from 30+ sources (Instagram, TikTok, Etsy, Google profiles) into a site: media becomes galleries, captions become descriptions, then the user edits by chatting. Building and launching is free per the report; long-term charges were not stated. Foliocraft could cut onboarding time by importing a draft portfolio from a creator's existing profile link.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "10Web turns social media profiles into working commercial websites",
+          "url": "https://siliconangle.com/2026/11/24/10web-turns-social-media-profiles-into-working-commercial-websites/",
+          "source": "SiliconANGLE",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
+    {
+      "id": "f_20261201T022458Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Relume adds custom components saved to a library for reuse on every site (17 Nov)",
+      "insight": "Relume's 17 Nov update lets users build their own components, save them to a library and reuse them across sites, with export to Figma, Webflow or code. For Foliocraft, letting users save a custom section once and reuse it across their portfolios is a candidate premium feature.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "What's New — Relume AI Website Builder Updates",
+          "url": "https://www.relume.ai/whats-new",
+          "source": "Relume",
+          "retrievedAt": "2026-12-01T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-01T02:24:58Z"
+    },
     {
       "id": "f_20261130T022423Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1050,132 +1164,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-10-31T02:25:35Z"
-    },
-    {
-      "id": "f_20261030T055711Z_sunverse_1",
-      "brand": "sunverse",
-      "title": "Demand for Indian Lofi and Slowed+Reverb Tracks Persists on YouTube",
-      "insight": "Recent uploads highlight consistent engagement with Indian lofi, slowed+reverb edits, and mood mashups on YouTube. Sunverse should consider producing and releasing official slowed+reverb and lofi alternate mixes of its original productions to capture this active listening trend.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "The Lifestyle Slowed+Reverb | Lofi Music | Saki ft Slobity | Mundy Dy Aun Ty Raflaan Gonjiaa - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNmEwaHRsRkVHaUV0ZXR2UFEyWkpudFRmYk9CWnkzWTV2UHRjZGs2TG81NDdxYUlhTGxTT2hHVC0xbUh4VjZoSUR4WGgtdEJiczFINjFPSjdHYjlS?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-10-30T05:55:51Z"
-        },
-        {
-          "title": "❤️ Trending Instagram Lofi Mashup 2026 💗 | Slowed + Reverb | Heart Touching Lofi Songs 🎧✨ - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vR21sOFZteU8ycGgwankwM3BVN2tDUlM5cTNIQlROeEFvamhXREppYjRtNUQ0UUNIQ2RCNkEwQWplSk9QV2dhOEVHQlFzSW5QV01MczJlbWpoVVBz?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-10-30T05:55:51Z"
-        },
-        {
-          "title": "Ek Baat Main Apne Dil Mein💔Mood off Lofi Slowed Reverb Indian Song🎶 #new #lofimusic #love #trending - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DeXFoTGRNcDFUeDgxZGl2dGNURDhvY1NqaVFmNVFQSk02TW8zRzZCZWgzYjNaTDhZcm5uVlU3YnFza29jMXpkc0lzRy1DR2t3?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-10-30T05:55:51Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-10-30T05:57:11Z"
-    },
-    {
-      "id": "f_20261030T055711Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "YouTube Ad Revenues Rise 9% to $11.2 Billion, Underpinning Channel Monetization",
-      "insight": "Alphabet CFO Anat Ashkenazi revealed that YouTube advertising revenues increased 9% to $11.2 billion. This steady expansion in YouTube's ad business signals a healthy monetization environment for music video publishers and production houses like Sunverse.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "‘YouTube advertising revenues increased 9% to $11.2 billion’: Alphabet CFO Anat Ashkenazi - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSkdTNEtoX3BMbFlrUjg1SVViVk1icnVsVHFZR19TZDdmMEl0NElTTHFhMExjSjFfSDdUQnNvWm01dWN3TEsxaU8tWUdyTDR1dGpycUcxTktTNEI1QVNSdzREdGp6QWtpR1FBM24ySFlWemxaN3lJaG8tN3h1d3pZTGk4dFdLWl9wZGJjZl9YU0poeUxjb2hhTnlmYTliSXBXc1hzMVlLODFYdTdoZEt4WC0wWTlGMWVZalJlOXphUzJUbXlhRUpEaWU5MGh6Y3dKRFdySjdvQ2ctc04ydmJTN1JXd9IB4wFBVV95cUxQSkdTNEtoX3BMbFlrUjg1SVViVk1icnVsVHFZR19TZDdmMEl0NElTTHFhMExjSjFfSDdUQnNvWm01dWN3TEsxaU8tWUdyTDR1dGpycUcxTktTNEI1QVNSdzREdGp6QWtpR1FBM24ySFlWemxaN3lJaG8tN3h1d3pZTGk4dFdLWl9wZGJjZl9YU0poeUxjb2hhTnlmYTliSXBXc1hzMVlLODFYdTdoZEt4WC0wWTlGMWVZalJlOXphUzJUbXlhRUpEaWU5MGh6Y3dKRFdySjdvQ2ctc04ydmJTN1JXdw?oc=5",
-          "source": "Storyboard18",
-          "retrievedAt": "2026-10-30T05:55:51Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-10-30T05:57:11Z"
-    },
-    {
-      "id": "f_20261030T023607Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Late-Oct Reels sample: family Reels lean on original dialogue; 'spooky but cute' prompts",
-      "insight": "A weekly Reels review (Oct 17-24) found family/kids posts winning with their own spoken audio and one simple set, not trending sounds, and seasonal Add Yours prompts like 'spooky but cute'. LittleLoop could test character-voiced dialogue hooks and gentle seasonal prompts. Single vendor sample, so treat as a hypothesis.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "What Is Trending on Instagram — October 2026 Weekly Report",
-          "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
-          "source": "Lightreel",
-          "retrievedAt": "2026-10-30T02:36:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-30T02:36:07Z"
-    },
-    {
-      "id": "f_20261030T023607Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Kids and family titles stay in Netflix's top 10 longer than other genres",
-      "insight": "Kidscreen reports kids content makes up 40% of Netflix's longest-running licensed titles in its global top 10. Kids episodes have long shelf lives, so LittleLoop could plan evergreen episodes and periodic re-surfacing of older Reels. Only the article teaser was readable; streaming data may not carry over to Instagram.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "REPORT: How kids and family titles punch above their weight on Netflix",
-          "url": "https://kidscreen.com/2026/10/29/report-how-kids-and-family-titles-punch-above-their-weight-on-netflix/",
-          "source": "Kidscreen",
-          "retrievedAt": "2026-10-30T02:36:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-30T02:36:07Z"
-    },
-    {
-      "id": "f_20261030T023607Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube Music and Premium passed 150 million subscribers in Q3 2026",
-      "insight": "Per Alphabet's Q3 results, YouTube Music and Premium reached 150M subscribers including trials, and Google credited YouTube subscriptions for growth. A paying YouTube Music audience makes clean official audio listings (Art Tracks via the distributor) worth checking for every Sunverse release, not only the video.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube Music and Premium Subscribers Top 150 Million Globally",
-          "url": "https://digitalmusicnews.com/2026/10/28/youtube-music-subscribers-q3-2026",
-          "source": "Digital Music News",
-          "retrievedAt": "2026-10-30T02:36:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-30T02:36:07Z"
-    },
-    {
-      "id": "f_20261030T023607Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Figma Make sites now ship with Payload CMS, logins and an admin panel",
-      "insight": "Since Oct 15, prompt-built Figma Make sites can get a database, file storage, user login and a role-based admin panel via open-source Payload; hosting is a free beta with pricing unannounced. Prompt-to-site builders now include content editing, so Foliocraft should compare its project-editing flow and decide what stays premium.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Figma adds Payload: prompt-built sites now ship with a database and admin panel",
-          "url": "https://toolnavs.com/article/2587-figma-adds-payload-prompt-built-sites-now-ship-with-a-database-and-admin-panel",
-          "source": "ToolNavs",
-          "retrievedAt": "2026-10-30T02:36:07Z"
-        },
-        {
-          "title": "Figma: 21 product updates in October 2026",
-          "url": "https://spyingbee.com/updates/figma/2026-10",
-          "source": "SpyingBee",
-          "retrievedAt": "2026-10-30T02:36:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-30T02:36:07Z"
     }
   ]
 }
