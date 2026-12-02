@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-01T02:24:58Z",
+  "updatedAt": "2026-12-02T02:30:04Z",
   "findings": [
+    {
+      "id": "f_20261202T023004Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram's Effect Builder lets creators make Stories effects from a text prompt (US 18+ first)",
+      "insight": "Effects pass a Meta safety review (usually under 24h), appear in the Stories effects browser and link back to the maker's profile. Launch is US-only for 18+ users. LittleLoop could prepare an original, child-safe branded effect for parents to use once it reaches the account's region.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram launches visual effects creator for Edits",
+          "url": "https://www.socialmediatoday.com/news/instagram-launches-visual-effects-creator-for-edits/874205/",
+          "source": "Social Media Today",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        },
+        {
+          "title": "Instagram Effect Builder for Edits",
+          "url": "https://betanews.com/article/meta-effect-builder-instagram-stories/",
+          "source": "BetaNews",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-02T02:30:04Z"
+    },
+    {
+      "id": "f_20261202T023004Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Holiday 'wrapping paper reveal' Reels trend is being used by kids' brands with no fixed sound",
+      "insight": "A trend tracker updated 30 Nov lists a 6-12s tear-through-wrapping-paper reveal format, noting kids' brands use it and it has no set sound. LittleLoop could reveal a new episode or character this way using original audio, avoiding licensed-track restrictions.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Instagram Trends: November 2026 — Updated Weekly",
+          "url": "https://newengen.com/insights/instagram-trends/",
+          "source": "NewEngen",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-02T02:30:04Z"
+    },
+    {
+      "id": "f_20261202T023004Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Spotify: over 40% of Indian artists' 2025 royalties came from listeners abroad",
+      "insight": "Spotify India's Loud & Clear data (reported 2 Nov) says over 40% of Indian artists' 2025 royalties came from overseas listeners and 11 of the 15 most-exported Indian tracks were independent. Sunverse should make releases discoverable abroad: English title variants, translated descriptions and subtitles.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Spotify doubles down on artist-first music in India as Indian creators' royalties climb",
+          "url": "https://www.varindia.com/news/Spotify-doubles-down-on-artist-first-music-in-India-as-Indian-creators%E2%80%99-royalties-climb",
+          "source": "VARINDIA",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-02T02:30:04Z"
+    },
+    {
+      "id": "f_20261202T023004Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Framer raises free bandwidth to 5 GB, adds Automations, drops 0 content-editor seat",
+      "insight": "Pricing-page tracking (24-28 Nov) shows Framer's free plan bandwidth up from 1 GB to 5 GB, a new Automations feature with tiered limits (Free 1, Basic 3, Pro 10), and the 0 Pro content-editor seat removed. Foliocraft should benchmark its free-tier limits and consider automations as a premium lever.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer drops Content editor seat, adds Automations, boosts free bandwidth 5x — Nov 30, 2026",
+          "url": "https://pricingsaas.com/companies/framer/diffs/2026W49",
+          "source": "PricingSaaS Pulse",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-02T02:30:04Z"
+    },
+    {
+      "id": "f_20261202T023004Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Webflow launches EU Hosting with site data stored at rest in the EU (17 Nov)",
+      "insight": "Webflow's EU Hosting runs as a separate deployment with its own login and APIs, and it added a WAF to newer Scale/Enterprise plans on 18 Nov. Data residency is becoming a plan differentiator; Foliocraft should check what region its hosting stores portfolio data in before targeting EU users.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Latest updates and features",
+          "url": "https://webflow.com/updates",
+          "source": "Webflow",
+          "retrievedAt": "2026-12-02T02:40:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-02T02:30:04Z"
+    },
     {
       "id": "f_20261201T022458Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1056,114 +1152,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-01T02:25:42Z"
-    },
-    {
-      "id": "f_20261101T022542Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace's October update adds invoice taxes, custom numbering and SMS pay links",
-      "insight": "Squarespace's Oct 22 product update adds built-in tax rates, custom invoice numbers and multiple recipients to Invoicing, sharing Pay Links by SMS, and UPI/PIX/USDC on Link for US-based businesses. This sets a concrete competitor baseline for Foliocraft's planned freelancer invoicing feature; sharing a payment link by message is a gap worth specifying.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "October 2026 Product Updates",
-          "url": "https://www.squarespace.com/blog/product-updates-october-2026",
-          "source": "Squarespace",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-01T02:25:42Z"
-    },
-    {
-      "id": "f_20261031T022535Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram removed linked Reels on Oct 28; existing series links are gone",
-      "insight": "Reels can no longer be chained, and old links were removed (views and insights unaffected). LittleLoop seasons should rely on numbered covers, a 'next part' caption line, a pinned Part 1 and a story highlight per series instead of in-app links.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram Removed Reels Series Linking: What Should Creators Do?",
-          "url": "https://www.awarexone.com/research/instagram-reels-linking-removed",
-          "source": "AwareXone",
-          "retrievedAt": "2026-10-31T02:15:00Z"
-        },
-        {
-          "title": "(October 26, 2026) Instagram updates, news, and features",
-          "url": "https://socialbee.com/blog/instagram-updates/",
-          "source": "SocialBee",
-          "retrievedAt": "2026-10-31T02:15:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-31T02:25:35Z"
-    },
-    {
-      "id": "f_20261031T022535Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Hasbro, Acamar Films and Radio Flyer back new digital-first preschool YouTube series",
-      "insight": "Kidscreen reports established kids' brands launching digital-first series built to attract and hold preschoolers on YouTube. Details are paywalled, so treat this only as a signal that preschool short-form competition is rising; LittleLoop should study the released episodes directly before copying any format idea.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "The strategies behind 3 new digital-first kids series",
-          "url": "https://kidscreen.com/2026/10/30/the-strategies-behind-3-new-digital-first-kids-series/",
-          "source": "Kidscreen",
-          "retrievedAt": "2026-10-31T02:17:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-31T02:25:35Z"
-    },
-    {
-      "id": "f_20261031T022535Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube app moves Subs to a Home top bar with a dedicated Music feed tab",
-      "insight": "On Android and iOS, Subscriptions leaves the bottom bar and sits in a Home top bar next to Live, Music and Movies & TV feeds; US users can also save custom feeds. Sunverse should check how its uploads surface in the Music feed and keep metadata clearly music-labelled.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube removing 'Subscriptions' bottom bar tab on Android, iOS after nearly a decade",
-          "url": "https://9to5google.com/2026/10/22/youtube-subscriptions-android-ios/?ct=1792764407351",
-          "source": "9to5Google",
-          "retrievedAt": "2026-10-31T02:20:00Z"
-        },
-        {
-          "title": "Your YouTube App is About to Look a Lot Different",
-          "url": "https://www.droid-life.com/2026/10/23/youtube-app-getting-2-major-changes/",
-          "source": "Droid Life",
-          "retrievedAt": "2026-10-31T02:20:00Z"
-        },
-        {
-          "title": "YouTube creator news October 2026",
-          "url": "https://tubebuddy.com/blog/youtube-creator-news-october-2026",
-          "source": "TubeBuddy",
-          "retrievedAt": "2026-10-31T02:18:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-31T02:25:35Z"
-    },
-    {
-      "id": "f_20261031T022535Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Framer's Asset Panel refresh lets AI agents sort components, colours and styles into folders",
-      "insight": "Framer (Oct 26) added custom folders for components, colours, text styles and vectors, with its Agents able to organise them. Foliocraft could offer a simple, agent-assisted way to keep a user's brand colours, fonts and media tidy as a premium editor convenience.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Changelog — Asset Panel Refresh",
-          "url": "https://www.framer.com/changelog",
-          "source": "Framer",
-          "retrievedAt": "2026-10-31T02:23:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-10-31T02:25:35Z"
     }
   ]
 }

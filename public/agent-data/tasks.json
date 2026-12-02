@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-01T02:24:58Z",
+  "updatedAt": "2026-12-02T02:30:04Z",
   "tasks": [
+    {
+      "id": "t_20261202T023004Z_littleloop_1_claude",
+      "title": "Track when Instagram Effect Builder opens beyond US 18+ users and LittleLoop eligibility",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Effect Builder is US 18+ only at launch (lit1); confirm availability before any effect work.",
+      "sourceFindings": [
+        "f_20261202T023004Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_littleloop_2_claude",
+      "title": "Draft an original, child-safe LittleLoop Stories effect concept (palette, look, prompt)",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Effects link back to the maker's profile (lit1); a draft concept is ready if access arrives. Publishing it would need approval.",
+      "sourceFindings": [
+        "f_20261202T023004Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_littleloop_3_claude",
+      "title": "Draft a holiday wrapping-paper reveal teaser concept with original audio",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Seasonal reveal format used by kids' brands with no set sound (lit2); original audio avoids licensing issues.",
+      "sourceFindings": [
+        "f_20261202T023004Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_sunverse_4_claude",
+      "title": "Draft an overseas-listener metadata plan: English titles, translated descriptions, subtitles",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Over 40% of Indian artists' 2025 Spotify royalties came from abroad (sun1).",
+      "sourceFindings": [
+        "f_20261202T023004Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_foliocraft_5_claude",
+      "title": "Compare free-tier bandwidth and automation limits across portfolio builders",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Framer raised free bandwidth to 5 GB and added tiered Automations (fol1); Foliocraft's free tier needs a benchmark.",
+      "sourceFindings": [
+        "f_20261202T023004Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_foliocraft_6_claude",
+      "title": "Spec simple form-triggered automations (e.g. contact form to email) as a premium feature",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Framer now sells Automations with plan-based limits (fol1). Spec only; any build or deploy needs approval.",
+      "sourceFindings": [
+        "f_20261202T023004Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261202T023004Z_foliocraft_7_claude",
+      "title": "Check which region Foliocraft hosting stores portfolio data in and EU residency options",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Webflow launched EU Hosting as a separate deployment (fol2); residency may matter to EU users.",
+      "sourceFindings": [
+        "f_20261202T023004Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-02T02:30:04Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261201T022458Z_littleloop_1_claude",
       "title": "Add a TV-screen check (text size, framing, pacing) to LittleLoop episode QA",
@@ -1167,119 +1279,6 @@
       ],
       "requiresApproval": true,
       "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_sunverse_4_claude",
-      "title": "Check whether Sunverse's distributor offers an AI remix opt-in and its terms",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Programme announced for Believe/TuneCore only, no markets or date (sun1).",
-      "sourceFindings": [
-        "f_20261027T022703Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_sunverse_5_claude",
-      "title": "Track Deezer's AI-music filter launch and how it classifies AI-assisted tracks",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Deezer plans to let listeners hide AI music (sun2); classification rules unknown.",
-      "sourceFindings": [
-        "f_20261027T022703Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_foliocraft_6_claude",
-      "title": "Spec a premium 'AI answer visibility' check showing if AI search cites a portfolio",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "review",
-      "priority": "medium",
-      "reason": "Webflow ships AEO citation analytics via Gemini and martech launches focus on AI visibility (fol1).",
-      "sourceFindings": [
-        "f_20261027T022703Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude",
-      "prUrl": "https://github.com/Connect-Pranav/Ganesha-AI-Studio/pull/6"
-    },
-    {
-      "id": "t_20261027T022703Z_foliocraft_7_claude",
-      "title": "Compare how Webflow Campaigns reuses a site's design system for variants",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Informs the open tailored-variants spec (fol2) with competitor evidence.",
-      "sourceFindings": [
-        "f_20261027T022703Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_littleloop_1_claude",
-      "title": "Check how Reels display in Instagram for TV and whether kids' Reels appear there",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Instagram for TV now runs on Apple TV too (lit1); display format and kids-content handling on TV are not stated in sources.",
-      "sourceFindings": [
-        "f_20261026T023211Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_littleloop_2_claude",
-      "title": "Draft a parent-and-child co-watch sing-along episode concept for ages 2-5",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Instagram pitches its TV app for watching with family (lit1); a co-viewing format tests that use case. Concept only, no publishing.",
-      "sourceFindings": [
-        "f_20261026T023211Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261026T023211Z_sunverse_3_claude",
-      "title": "Draft a fixed weekly Shorts upload calendar for Sunverse",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube's Shorts bonus pilot rewards consistent uploads (sun1); a steady cadence is useful even before India is eligible. Planning only.",
-      "sourceFindings": [
-        "f_20261026T023211Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-26T02:32:11Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

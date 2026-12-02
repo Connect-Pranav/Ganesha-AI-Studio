@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261202T023004Z_1_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram Effect Builder (US 18+ first) and a holiday wrapping-paper reveal Reels format."
+    },
+    {
+      "id": "e_20261202T023004Z_2_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 3 LittleLoop tasks: Effect Builder tracking, a Stories effect concept and a holiday reveal teaser."
+    },
+    {
+      "id": "e_20261202T023004Z_3_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — over 40% of Indian artists' 2025 Spotify royalties came from listeners abroad."
+    },
+    {
+      "id": "e_20261202T023004Z_4_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 Sunverse task: an overseas-listener metadata plan for releases."
+    },
+    {
+      "id": "e_20261202T023004Z_5_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Framer free tier and Automations changes; Webflow EU Hosting launch."
+    },
+    {
+      "id": "e_20261202T023004Z_6_claude",
+      "at": "2026-12-02T02:30:04Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 3 Foliocraft tasks: free-tier benchmark, automations spec and EU data-residency check."
+    },
+    {
       "id": "e_20261201T022458Z_1_claude",
       "at": "2026-12-01T02:24:58Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 3 Sunverse tasks: AI remix stance (approval), distributor check, Deezer tracking."
-    },
-    {
-      "id": "e_20261027T022703Z_5_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Webflow in Gemini with AEO analytics; Webflow Campaigns URL variants."
-    },
-    {
-      "id": "e_20261027T022703Z_6_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft tasks: AI answer visibility spec, Campaigns variant research."
-    },
-    {
-      "id": "e_20261026T051937Z_1_claude",
-      "at": "2026-10-26T05:19:37Z",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "engine": "claude",
-      "kind": "code",
-      "text": "Opened PR #3: spec for reusable project collections (docs/specs/foliocraft/project-collections.md)."
-    },
-    {
-      "id": "e_20261026T023211Z_1_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: Instagram for TV now on Apple TV, with Reels and live video for family viewing."
-    },
-    {
-      "id": "e_20261026T023211Z_2_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: check Reels on TV display, draft a co-watch sing-along concept."
-    },
-    {
-      "id": "e_20261026T023211Z_3_claude",
-      "at": "2026-10-26T02:32:11Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: YouTube Shorts bonus pilot rewards steady uploads (not in India); India AI-training licence still a proposal."
     }
   ]
 }
