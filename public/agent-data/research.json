@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-02T02:30:04Z",
+  "updatedAt": "2026-12-03T02:30:39Z",
   "findings": [
+    {
+      "id": "f_20261203T023039Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram's Edits is testing a copyrighted-music check before a video is published",
+      "insight": "Spotted 27 Nov as a test (a creator shared it on Threads); wider rollout not confirmed. LittleLoop should keep clearing audio before export and, if the check reaches its account, run it on every episode before posting rather than relying on post-publish flags.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout (Matt Navarra)",
+          "retrievedAt": "2026-12-03T02:27:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
+    {
+      "id": "f_20261203T023039Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Meta tuned Instagram recommendations in India to show less suggestive and violent content",
+      "insight": "Live since around 20 Nov per a Reuters report cited by the tracker. Edgy hooks and thumbnails may reach fewer Indian viewers; LittleLoop's gentle, child-safe style fits, so keep opening frames and covers calm and clearly family-friendly.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout (Matt Navarra)",
+          "retrievedAt": "2026-12-03T02:27:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
+    {
+      "id": "f_20261203T023039Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Recap 2026 launched 1 Dec with shareable badges for a creator's top fans",
+      "insight": "Viewers among a creator's top 5,000 fans or early subscribers get a badge in their Recap they can share socially; YouTube Music Recap adds playlist sharing. Sunverse can invite fans this month to share badges and Sunverse tracks from their Recaps.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube launches year-end recaps for videos and music",
+          "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+          "source": "TechCrunch",
+          "retrievedAt": "2026-12-03T02:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
+    {
+      "id": "f_20261203T023039Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube's 2026 top Shorts songs are ranked by Shorts creations and skew international",
+      "insight": "YouTube's 1 Dec year-end list ranks Shorts songs by in-country Shorts created with them, and it mixes non-English and older catalog tracks. For Sunverse, getting fans to create Shorts with a track is the signal to aim for: offer a clear, reusable hook segment per release.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube 2026 top creators, songs, podcasts, and trends in the U.S.",
+          "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+          "source": "YouTube Official Blog",
+          "retrievedAt": "2026-12-03T02:30:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
+    {
+      "id": "f_20261203T023039Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Mozilla shut down its Solo AI site builder on 30 Nov; exports left images and forms behind",
+      "insight": "Solo's export was an HTML ZIP plus form data and a CSV of image links; images had to be downloaded separately and live forms did not carry over. Foliocraft can win trust with a complete export (assets included) and a stated notice period if a plan or product ends.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Mozilla leaves Solo website owners to go it alone as hosting shuts down",
+          "url": "https://www.theregister.com/a/5309632",
+          "source": "The Register",
+          "retrievedAt": "2026-12-03T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
+    {
+      "id": "f_20261203T023039Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Wix adds NLWeb for Premium: visitors and AI agents can query a site's content (30 Nov)",
+      "insight": "Wix lists NLWeb as a Premium feature for English sites, letting people and AI agents ask questions answered from the site's content. A Foliocraft premium option could let recruiters or their AI assistants ask about a portfolio's projects and skills.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "New Releases & Updates",
+          "url": "https://www.wix.com/updates",
+          "source": "Wix",
+          "retrievedAt": "2026-12-03T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-03T02:30:39Z"
+    },
     {
       "id": "f_20261202T023004Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1038,120 +1146,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-02T02:25:57Z"
-    },
-    {
-      "id": "f_20261102T022557Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube Music's visual AI labels may not match India's audio-disclosure rule for synthetic audio",
-      "insight": "MediaNama notes India's IT Amendment Rules 2026 call for an audible disclosure at the start of synthetic audio, while YouTube Music shows a visual label driven by distributor declarations. Scope for fully AI songs is unsettled. Sunverse should declare AI use accurately to its distributor and track how the rule is applied.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube Music starts labelling AI-generated songs. Do its labels meet India's synthetic audio rules?",
-          "url": "https://www.medianama.com/2026/10/223-youtube-music-ai-labels-india-rules/",
-          "source": "MediaNama",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-02T02:25:57Z"
-    },
-    {
-      "id": "f_20261102T022557Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Wix Studio lists AI-generated client intake forms built from a project description (Oct 28)",
-      "insight": "Wix's updates page lists Client Intake Forms that draft tailored onboarding forms from a project description, plus an AI Submissions Board that charts form responses (Oct 25); some items may not be live yet. A client intake form on freelancer portfolios could be a Foliocraft premium feature next to invoicing.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "New Releases & Updates",
-          "url": "https://www.wix.com/updates",
-          "source": "Wix",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-02T02:25:57Z"
-    },
-    {
-      "id": "f_20261101T022542Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram's Edits app now builds photo+video carousels on one canvas (iOS; Android later)",
-      "insight": "Edits' carousel editor lets an image or headline span several slides, offers layouts and cutout stickers, and reuses saved fonts, colours and presets from other Edits projects. LittleLoop can make swipe-through carousels (e.g. a character lineup across slides) that match the episode look without a separate design tool. Android support is still pending.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram Adds Carousel Editor to Its Edits App",
-          "url": "https://www.netinfluencer.com/instagram-adds-carousel-editor-to-its-edits-app/",
-          "source": "Net Influencer",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        },
-        {
-          "title": "Instagram Edits gets carousel creation with photos, videos and text",
-          "url": "https://www.fonearena.com/blog/494470/instagram-edits-carousel-creation-photos-videos-text.html/amp",
-          "source": "FoneArena",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-01T02:25:42Z"
-    },
-    {
-      "id": "f_20261101T022542Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Late-Oct Reels formats: '1% to 100% recharged' glow-ups and 'toggle on' series teasers",
-      "insight": "Later's Oct 30 trend update lists a before/after 'Recharged' format (low to full energy) and a switch-style 'Toggle on' transition for teasing a new series. Both translate easily to animation (a sleepy character waking up; teasing the next episode). The listed audios are mashups or creator mixes, so LittleLoop should use its own or royalty-free audio and check lyrics for age-fit.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-01T02:25:42Z"
-    },
-    {
-      "id": "f_20261101T022542Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Feed controls on Meta, TikTok and YouTube shift music discovery toward user choice",
-      "insight": "Hypebot (Oct 26) notes users can now pick topics or reset history on YouTube, refresh/filter feeds on TikTok and use Show More/Less and Favorites on Meta. It suggests asking core fans to 'train' their feeds, using descriptive genre keywords in titles, captions and spoken audio, and moving fans to owned channels. Sunverse can test a fan ask plus keyword-rich descriptions.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Fans Now Control Their Feeds: How Music Marketers Must Adapt",
-          "url": "https://www.hypebot.com/fans-now-control-their-feeds-how-music-marketers-must-adapt/",
-          "source": "Hypebot",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-01T02:25:42Z"
-    },
-    {
-      "id": "f_20261101T022542Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "Free visualizer tools can make full-length YouTube music videos; some add watermarks",
-      "insight": "A Hypebot roundup (Oct 26) lists free options such as Music Visualizer Lab and SoundTools (no account or watermark, landscape or portrait) for full-song YouTube visualizers, while Tuneform's free full-length exports carry a watermark and others need paid credits. Sunverse can trial a free tool for low-cost long-form uploads, after checking each tool's commercial-use terms.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "9 Free or Cheap Tools for Music Visualizers and Spotify Canvas Loops",
-          "url": "https://www.hypebot.com/9-free-or-cheap-tools-for-music-visualizers-and-spotify-canvas-loops/",
-          "source": "Hypebot",
-          "retrievedAt": "2026-11-01T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-01T02:25:42Z"
     }
   ]
 }

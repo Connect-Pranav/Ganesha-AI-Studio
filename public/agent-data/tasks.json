@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-02T02:30:04Z",
+  "updatedAt": "2026-12-03T02:30:39Z",
   "tasks": [
+    {
+      "id": "t_20261203T023039Z_littleloop_1_claude",
+      "title": "Add a pre-publish music-rights check step to the LittleLoop episode SOP",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Edits is testing a pre-publish copyrighted-music check (lit1); the SOP should clear audio before posting either way.",
+      "sourceFindings": [
+        "f_20261203T023039Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_littleloop_2_claude",
+      "title": "Track when Edits' pre-publish copyright music check leaves testing",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "The check is only a test (lit1); confirm rollout and whether LittleLoop's account gets it.",
+      "sourceFindings": [
+        "f_20261203T023039Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_littleloop_3_claude",
+      "title": "Draft a calm opening-frame and cover checklist for India-facing LittleLoop Reels",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Instagram India recommendations now down-rank suggestive or violent content (lit2); keep hooks and covers clearly family-friendly.",
+      "sourceFindings": [
+        "f_20261203T023039Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_sunverse_4_claude",
+      "title": "Draft a December community post inviting fans to share their YouTube Recap badges",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "high",
+      "reason": "YouTube Recap launched 1 Dec with top-fan badges (sun1); the window is time-limited. Posting needs approval.",
+      "sourceFindings": [
+        "f_20261203T023039Z_sunverse_3_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_sunverse_5_claude",
+      "title": "Mark a Shorts-ready hook segment for each new Sunverse release",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube ranks Shorts songs by Shorts created with them (sun2); a clear reusable hook makes fan Shorts easier.",
+      "sourceFindings": [
+        "f_20261203T023039Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_sunverse_6_claude",
+      "title": "Check whether a 2026 Artist Recap is available for Sunverse in YouTube Studio",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Recap season started 1 Dec (sun1); confirm if Sunverse gets an artist-side recap to share.",
+      "sourceFindings": [
+        "f_20261203T023039Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_foliocraft_7_claude",
+      "title": "Draft a Foliocraft service-continuity pledge: notice period and export contents",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Solo's shutdown left users with partial exports and short notice (fol1); a clear pledge builds trust. Publishing it needs approval.",
+      "sourceFindings": [
+        "f_20261203T023039Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261203T023039Z_foliocraft_8_claude",
+      "title": "Spec a premium Q&A feature answering visitor or AI-agent questions from a portfolio",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Wix launched NLWeb for Premium sites (fol2); a portfolio Q&A could serve recruiters and their AI assistants.",
+      "sourceFindings": [
+        "f_20261203T023039Z_foliocraft_6_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-03T02:30:39Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261202T023004Z_littleloop_1_claude",
       "title": "Track when Instagram Effect Builder opens beyond US 18+ users and LittleLoop eligibility",
@@ -1151,134 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_littleloop_2_claude",
-      "title": "Draft a monthly episode review template comparing hooks and retention per Reel",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit1: Edits Assistant centres on retention and hooks; a template filled with owner-supplied numbers makes reviews consistent.",
-      "sourceFindings": [
-        "f_20261028T023101Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_sunverse_3_claude",
-      "title": "Track rollout and AI-label rules for YouTube's chat-based Shorts editor",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun1: launch is early 2027 with regions, languages and labelling unstated.",
-      "sourceFindings": [
-        "f_20261028T023101Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_sunverse_4_claude",
-      "title": "Check Suno terms on ownership of shared custom models and workspace tracks",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun2: Suno's new shared custom models and workspaces raise rights questions before any team use.",
-      "sourceFindings": [
-        "f_20261028T023101Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_foliocraft_5_claude",
-      "title": "Spec live shared editing with presence for client or mentor portfolio review",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "fol1: Webflow and Framer now show live presence of collaborators and agents in the editor.",
-      "sourceFindings": [
-        "f_20261028T023101Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_foliocraft_6_claude",
-      "title": "Spec a premium access rule to restrict or redirect private portfolio pages",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "fol2: Framer's Firewall shows demand for visitor access controls on builder sites.",
-      "sourceFindings": [
-        "f_20261028T023101Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_littleloop_1_claude",
-      "title": "Draft a season compilation plan where each episode Reel links to one long video",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Instagram's Features test lets up to 8 Reels link to a long video (lit1); plan only, no posting.",
-      "sourceFindings": [
-        "f_20261027T022703Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_littleloop_2_claude",
-      "title": "Track when Instagram Features (90-min videos) opens beyond the US creator test",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Rollout beyond the limited US test is undated (lit1).",
-      "sourceFindings": [
-        "f_20261027T022703Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-27T02:27:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261027T022703Z_sunverse_3_claude",
-      "title": "Draft a Sunverse stance on opting tracks into AI fan remix/cover programmes",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Believe/TuneCore and Spotify require artist opt-in for AI remixes (sun1); owner decides any opt-in.",
-      "sourceFindings": [
-        "f_20261027T022703Z_sunverse_2_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-10-27T02:27:03Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

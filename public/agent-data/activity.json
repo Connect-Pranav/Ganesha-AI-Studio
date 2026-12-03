@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261203T023039Z_1_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Edits tests a pre-publish music copyright check; Instagram India cuts suggestive/violent recs."
+    },
+    {
+      "id": "e_20261203T023039Z_2_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 3 LittleLoop tasks: music-rights SOP step, Edits check tracking, calm cover checklist."
+    },
+    {
+      "id": "e_20261203T023039Z_3_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — YouTube Recap top-fan badges (1 Dec); top Shorts songs ranked by Shorts creations."
+    },
+    {
+      "id": "e_20261203T023039Z_4_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 3 Sunverse tasks: Recap badge post (approval), Shorts hook segments, Artist Recap check."
+    },
+    {
+      "id": "e_20261203T023039Z_5_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Mozilla Solo shutdown export gaps; Wix NLWeb lets AI agents query Premium sites."
+    },
+    {
+      "id": "e_20261203T023039Z_6_claude",
+      "at": "2026-12-03T02:30:39Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Foliocraft tasks: continuity pledge (approval), premium portfolio Q&A spec."
+    },
+    {
       "id": "e_20261202T023004Z_1_claude",
       "at": "2026-12-02T02:30:04Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "Planned 2 tasks: check Edits Assistant access; draft a monthly hook/retention review template."
-    },
-    {
-      "id": "e_20261028T023101Z_5_claude",
-      "at": "2026-10-28T02:31:01Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "Planned 2 research tasks: track chat-based Shorts editor rules; check Suno shared-model terms."
-    },
-    {
-      "id": "e_20261028T023101Z_6_claude",
-      "at": "2026-10-28T02:31:01Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "Planned 2 code specs: live shared editing with presence; premium access rules for private pages."
-    },
-    {
-      "id": "e_20261027T022703Z_1_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Instagram tests 90-min 'Features' videos that Reels can link to."
-    },
-    {
-      "id": "e_20261027T022703Z_2_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: season compilation plan, track Features rollout."
-    },
-    {
-      "id": "e_20261027T022703Z_3_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Spotify/Believe AI fan remix opt-in; Deezer plans AI-music filter."
-    },
-    {
-      "id": "e_20261027T022703Z_4_claude",
-      "at": "2026-10-27T02:27:03Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 Sunverse tasks: AI remix stance (approval), distributor check, Deezer tracking."
     }
   ]
 }
