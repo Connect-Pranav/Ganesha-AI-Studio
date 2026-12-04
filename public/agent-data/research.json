@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-03T02:30:39Z",
+  "updatedAt": "2026-12-04T02:30:38Z",
   "findings": [
+    {
+      "id": "f_20261204T023038Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram Stories can now be edited for 15 minutes after posting (text, music, stickers)",
+      "insight": "Typos, wrong music or stickers on a LittleLoop episode-teaser Story can be fixed within 15 minutes of posting without deleting it and losing views. Add a quick post-publish Story review inside that window to the episode routine.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram finally lets users edit Stories after publishing, but there's a catch",
+          "url": "https://9to5mac.com/2026/11/18/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch/",
+          "source": "9to5Mac",
+          "retrievedAt": "2026-12-04T02:26:00Z"
+        },
+        {
+          "title": "New Instagram features 2026: every update, test and leak",
+          "url": "https://geekout.mattnavarra.com/instagram-updates",
+          "source": "Geekout (Matt Navarra)",
+          "retrievedAt": "2026-12-04T02:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
+    {
+      "id": "f_20261204T023038Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Meta's Edits adds speed curves and automatic audio balancing across project elements",
+      "insight": "Edits now offers preset or custom speed curves and can auto-balance audio levels between voice, music and effects. LittleLoop could use auto-balancing to keep dialogue clear over music, and use gentle speed curves sparingly to fit a calm style. Rollout timing was not stated.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Meta's Edits App Gets Speed Curves and Auto Audio Balancing",
+          "url": "https://socialmediatoday.com/news/metas-edits-app-gets-speed-curves-and-auto-audio-balancing/874586",
+          "source": "Social Media Today",
+          "retrievedAt": "2026-12-04T02:26:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
+    {
+      "id": "f_20261204T023038Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Non-film songs took 7 of Spotify India's top 10 in 2026; Haryanvi 'Bairan' ranked No. 1",
+      "insight": "Spotify Wrapped 2026 India shows independent/non-film music and regional languages (Haryanvi, Punjabi) reaching the national top tier. Supports Sunverse testing original regional-language or non-film singles rather than film-style releases.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "India's Most Streamed Artists in 2026: Arijit Singh, Sachdev Shashwat, Banjaare",
+          "url": "https://rollingstoneindia.com/most-streamed-artists-songs-albums-2026-india",
+          "source": "Rolling Stone India",
+          "retrievedAt": "2026-12-04T02:27:00Z"
+        },
+        {
+          "title": "Spotify Wrapped 2026: 'Bairan' makes history, Arijit Singh reigns and your 'Audio Twin' awaits",
+          "url": "https://www.tribuneindia.com/news/trending/spotify-wrapped-2026-bairan-makes-history-arijit-singh-reigns-and-your-audio-twin-awaits/",
+          "source": "The Tribune",
+          "retrievedAt": "2026-12-04T02:27:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
+    {
+      "id": "f_20261204T023038Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube tests a 30-day lock instead of termination for channels flagged as mass-produced",
+      "insight": "YouTube is reportedly testing a 30-day grace lock for some channels flagged for mass-produced content; which channels qualify is unstated. A music channel posting many similar uploads should keep releases clearly distinct to avoid such flags.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "YouTube creator news November 2026 — views, payouts, AI",
+          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
+          "source": "TubeBuddy",
+          "retrievedAt": "2026-12-04T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
+    {
+      "id": "f_20261204T023038Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Framer lets site comments be sent to its AI agent, Automations and MCP clients (2 Dec)",
+      "insight": "Framer now routes review comments straight to its agent and automations, turning feedback into edits. For Foliocraft, a premium flow where client comments become suggested AI edits on a draft could be a differentiator for freelancers.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates: Features and improvements",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-04T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
+    {
+      "id": "f_20261204T023038Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Framer adds AI localization via its MCP server and improves built-in AI translation (2 Dec)",
+      "insight": "Competitors are making multilingual sites an AI-assisted, one-step job. Foliocraft should benchmark AI translation quality and plan limits before scoping its own multilingual portfolio feature.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates: Features and improvements",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-04T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-04T02:30:38Z"
+    },
     {
       "id": "f_20261203T023039Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1026,126 +1146,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261103T023604Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "Op-ed: AI labels may lower how listeners rate identical music; hiding AI use is riskier",
-      "insight": "An Inc. column (syndicated Nov 1) argues that YouTube Music's AI labels can reduce listener ratings even when audio is identical, citing a piano-perception study, but that concealment backfires. Sunverse should declare AI use accurately and explain the human roles (writing, vocals, mixing) in descriptions.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "YouTube just started labelling AI music. Have you been misled?",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/01/youtube-just-started-labelling-ai-music-have-you-been-misled",
-          "source": "The Star (Inc./Tribune News Service)",
-          "retrievedAt": "2026-11-03T02:31:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261103T023604Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer adds a localization Content panel with per-item opt-in across locales (Nov 2)",
-      "insight": "Framer's Nov 2 update lists all pages, collections and components per locale, letting users include, leave untranslated or hide each item, in bulk, and choose a default when adding a locale. Foliocraft could spec gradual multilingual portfolios (e.g. English + Hindi) as a premium option.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates: Features and improvements",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
-          "retrievedAt": "2026-11-03T02:31:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261103T023604Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace cuts ~19% of staff as prompt-built site tools reshape the market (Nov 2)",
-      "insight": "TechCrunch reports Squarespace is laying off about 19% of staff in a restructuring, amid competition from prompt-to-site tools (Wix/Base44, Lovable, Google Stitch); it has a waitlist for Forma, an AI-native platform. Signals that prompt-first creation is now the baseline Foliocraft is compared against.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Web host Squarespace lays off 19% of its employees",
-          "url": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/",
-          "source": "TechCrunch",
-          "retrievedAt": "2026-11-03T02:31:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261102T022557Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram is reportedly paying select YouTubers to post to Features, which has no ad share yet",
-      "insight": "Business Insider (via Dexerto, TNW) reports Meta funding some creators to post long videos to Features the same day as YouTube; Meta confirmed funding but not terms. Features still has no ad revenue share. LittleLoop should treat Features compilations as reach experiments, not income, until a payout programme exists.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram reportedly offering YouTubers up to $500,000 to post long-form videos",
-          "url": "https://www.dexerto.com/youtube/instagram-reportedly-offering-youtubers-up-to-500000-to-post-long-form-videos-3423177/",
-          "source": "Dexerto",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        },
-        {
-          "title": "Instagram is offering YouTubers up to $500K, Business Insider reports",
-          "url": "https://thenextweb.com/news/instagram-features-youtube-creators-paid-deals",
-          "source": "The Next Web",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-02T02:25:57Z"
-    },
-    {
-      "id": "f_20261102T022557Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Kidscreen: parents seek calmer preschool content as a reaction to algorithmic 'slop'",
-      "insight": "Kidscreen (Oct 19) reports rising parent demand for calm, cozy preschool entertainment and new buyers forming around it. Full article is paywalled; only the summary was read. LittleLoop could test slower-paced, low-stimulation episodes for ages 2-5 alongside its usual hooks.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Calm. Cozy. Curated. The surge in demand for gentle content",
-          "url": "https://kidscreen.com/2026/10/19/calm-cozy-curated-the-surge-in-demand-for-gentle-content/",
-          "source": "Kidscreen",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-02T02:25:57Z"
-    },
-    {
-      "id": "f_20261102T022557Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube now pauses uploads, livestreams and publishing on channels it suspects are hacked",
-      "insight": "Since Oct 21, flagged channels lose uploads, Private-to-Public changes, livestreams, playlists and custom thumbnails, typically for up to 24h during review; existing videos stay up. A pause on release day would block a scheduled premiere, so Sunverse should keep 2-Step Verification on and its recovery inbox secured.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube adds temporary pause for hacked accounts",
-          "url": "https://www.socialmediatoday.com/news/youtube-adds-temporary-pause-for-hacked-accounts/833651/",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        },
-        {
-          "title": "YouTube halts uploads on suspected hacked channels typically for 24 hours",
-          "url": "https://ppc.land/youtube-halts-uploads-on-suspected-hacked-channels-typically-for-24-hours/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-11-02T02:25:25Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-02T02:25:57Z"
     }
   ]
 }

@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-03T02:30:39Z",
+  "updatedAt": "2026-12-04T02:30:38Z",
   "tasks": [
+    {
+      "id": "t_20261204T023038Z_littleloop_1_claude",
+      "title": "Add a 15-minute post-publish Story check (text, music, stickers) to the episode SOP",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Stories can now be edited for 15 minutes after posting (lit1); fixes to live Stories need owner approval.",
+      "sourceFindings": [
+        "f_20261204T023038Z_littleloop_1_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_littleloop_2_claude",
+      "title": "Draft an Edits finishing spec: auto audio balance and gentle speed-curve limits",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Edits added auto audio balancing and speed curves (lit2); a spec keeps dialogue clear and pacing calm.",
+      "sourceFindings": [
+        "f_20261204T023038Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_littleloop_3_claude",
+      "title": "Check whether Edits speed curves and auto audio balancing are live on LittleLoop's account",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Rollout timing for these Edits features was not stated (lit2).",
+      "sourceFindings": [
+        "f_20261204T023038Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_sunverse_4_claude",
+      "title": "Draft an original regional-language non-film single concept for Sunverse",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Non-film and Haryanvi/Punjabi songs led India's 2026 streaming charts (sun1).",
+      "sourceFindings": [
+        "f_20261204T023038Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_sunverse_5_claude",
+      "title": "Research release patterns shared by India's 2026 non-film breakout songs",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Understand how non-film hits reached Spotify India's top 10 (sun1) before planning releases.",
+      "sourceFindings": [
+        "f_20261204T023038Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_sunverse_6_claude",
+      "title": "Add a distinct-upload check (no near-duplicate tracks or visuals) to the release checklist",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "YouTube is testing locks for channels flagged as mass-produced (sun2); low-confidence single source.",
+      "sourceFindings": [
+        "f_20261204T023038Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_foliocraft_7_claude",
+      "title": "Spec turning client review comments into suggested AI edits on a draft (premium)",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Framer now routes site comments to its AI agent and automations (fol1).",
+      "sourceFindings": [
+        "f_20261204T023038Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261204T023038Z_foliocraft_8_claude",
+      "title": "Compare AI translation features and plan limits across portfolio builders",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Framer added AI localization via MCP (fol2); benchmark before scoping multilingual portfolios.",
+      "sourceFindings": [
+        "f_20261204T023038Z_foliocraft_6_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-04T02:30:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261203T023039Z_littleloop_1_claude",
       "title": "Add a pre-publish music-rights check step to the LittleLoop episode SOP",
@@ -1151,134 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-10-30T02:36:07Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261030T023607Z_foliocraft_4_claude",
-      "title": "Compare Foliocraft project editing with Figma Make + Payload's admin panel",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Figma Make sites now get CMS, login and admin panel (fol1); document gaps and what Foliocraft should keep premium.",
-      "sourceFindings": [
-        "f_20261030T023607Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-30T02:36:07Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261030T023607Z_foliocraft_5_claude",
-      "title": "Spec a CMS-style project collection editor with role-based access for portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Competitors now pair sites with an admin panel and roles (fol1). Spec only; merge and deploy need approval.",
-      "sourceFindings": [
-        "f_20261030T023607Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-10-30T02:36:07Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261029T022636Z_littleloop_1_claude",
-      "title": "Check whether the Edits desktop version is available to LittleLoop's account",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Edits desktop is in testing for selected creators (lit1); confirm access before planning a desktop edit workflow.",
-      "sourceFindings": [
-        "f_20261029T022636Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-29T02:26:36Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261029T022636Z_littleloop_2_claude",
-      "title": "Track Australia's algorithmic feed opt-out bill and its effect on creator reach",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Proposal is in consultation (lit2); follow-only default feeds would shift reach toward followers.",
-      "sourceFindings": [
-        "f_20261029T022636Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-29T02:26:36Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261029T022636Z_sunverse_3_claude",
-      "title": "Check Sunverse's AdSense payout settings for the $20 threshold test",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube is testing a $20 payout minimum in India from October payments (sun1).",
-      "sourceFindings": [
-        "f_20261029T022636Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-29T02:26:36Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261029T022636Z_sunverse_4_claude",
-      "title": "Add a TV-screen viewing check (16:9 framing, text legibility) to the release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Living-room TV viewing drives one-third of YouTube ad revenue (sun2).",
-      "sourceFindings": [
-        "f_20261029T022636Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-29T02:26:36Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261029T022636Z_foliocraft_5_claude",
-      "title": "Spec cookie-free built-in visitor analytics as a Foliocraft premium feature",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Carrd now bundles cookie-free analytics (fol1); spec only, no deploy.",
-      "sourceFindings": [
-        "f_20261029T022636Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-29T02:26:36Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261028T023101Z_littleloop_1_claude",
-      "title": "Check whether Edits Assistant is available for LittleLoop's account and region",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: Edits Assistant is US-first with no confirmed wider rollout; confirm access before planning around it.",
-      "sourceFindings": [
-        "f_20261028T023101Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-28T02:31:01Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }
