@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-05T02:29:56Z",
+  "updatedAt": "2026-12-05T08:02:45Z",
   "findings": [
+    {
+      "id": "f_20261205T075959Z_sunverse_1",
+      "brand": "sunverse",
+      "title": "India's Music Economy Grows 45% to Rs 17,400 Cr as Monetization Lags",
+      "insight": "An EY report reveals India's music market grew 45% to Rs 17,400 crore, though creators still face difficulties monetizing demand. Sunverse should counter standard ad-share limits by exploring diversified monetization streams like direct brand partnerships, sync licensing, and multi-platform monetization.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "India’s music economy grows 45% to Rs 17,400 cr, but creators struggle to monetise demand - Exchange4Media",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3Y3dUhmT0VTZGgtRVlHUm9oVDBuX2x4RkFXempxOFEyTFZ3TUx3ZFVsZUdfSXRDUUhHVDdTWXlTUEV5TERvRURLamFMWXo0d2tEVkFJdHp3MDJwMlNRRW9GTTFEN3YwSjlhbVFSRnpkdFRRUnBYa085WV94ZEIwQkxxR1dRS2tLQlduZlZzZnh3R2h6dFc1ZXY3MDN4Q0lBQ1NFMnBlOHMwa1ppMVRVZHIxb2RTcmpBOVg2dXlYYUNGNDc3dFVLby0wTVhaWlN4aHAwcmpraHlWY2M?oc=5",
+          "source": "Exchange4Media",
+          "retrievedAt": "2026-12-05T07:58:16Z"
+        },
+        {
+          "title": "India’s Music Economy Generates Rs 17,400 Cr In 2025, Grows 45%: EY Report - Everything Experiential",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkxOM0pESGw2dnQwZUEyVmJ1TWR6VGRxYUl5eGl3cXUwa2ktdkc5YXpDV1c5anhSWmdzMm1lVDdWQTFrYVVmVEs2RWVpTjJ1VFhuWU11VFFWQ1lteDVyMmhpeThkaGhCdURzemdKVUhkd3ZodVpHdThLTVNEVmdsaGNWbUppU3A3LVlySl9NMzZMb3REWW45eG1vb0kzQWRfV1BRN0dyNzE3Y1d4LV9IMVVaRHJaTTRMU3ItRWN3?oc=5",
+          "source": "Everything Experiential",
+          "retrievedAt": "2026-12-05T07:58:16Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-05T07:59:59Z"
+    },
+    {
+      "id": "f_20261205T075959Z_sunverse_2",
+      "brand": "sunverse",
+      "title": "AI Music Video Tools Rise for Independent Artists in 2026",
+      "insight": "New AI music video generation tools are expanding options for independent artists and creators. Sunverse can evaluate AI-assisted video workflows to accelerate visualizer and music video production for YouTube releases, effectively lowering visual production costs.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "7 Best AI Music Video Generators for Independent Artists and Content Creators in 2026 - Techloy",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlN6ZEFvNTNrQjh6UmxxX0xNeUFTQUhTSlJIZUtpcl9ibGh3S2RQelNYeXNTWmk0cmlzS2otNGdPQjVQQmphNjJCVGU4dmtTM2MtZFNlX0loMVJwU2JES2czRm9GUm9vWnVMRmVkWWF0S0hzZno1d05XVGF5TTNvQVFCTUJTQndUTDUzS1R0aEl2enlNNGtXUTJRaFB1ZWhma3NSV3pkT0t4WjZtRU44?oc=5",
+          "source": "Techloy",
+          "retrievedAt": "2026-12-05T07:58:16Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-05T07:59:59Z"
+    },
+    {
+      "id": "f_20261205T075959Z_sunverse_3",
+      "brand": "sunverse",
+      "title": "Regional Indian Music Gains Global Audiences Across Language Barriers",
+      "insight": "Regional Indian music is increasingly transcending language borders to reach listeners worldwide. Sunverse can capitalize on this trend by producing regional releases with modern appeal, supported by multi-language YouTube metadata and localized promotion to attract non-native audiences.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Beyond Language Barriers: How Regional Indian Music Is Finding a Global Audience - InterSpace Music Distribution",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHpQcktYMFNKTTRZZ3d4aHpNYWg4NHhTTThlSG5fd09UcUNWQkdJTFAyVGdiaDBNVkhZOFlTdjZvV2pveFg5eGk5a2t3aTRLZ21GbDMxcjBjWnI1bnZoWjRSNlJUcVhhREZZdTRmbDdiYUFQelIxd3pyOVpCVVNiYnh1cVljTUNGcGF6NHBZenNmekVtQlF0eVRFNktaU3FaTklSUy0tMjV5YmRmQXBTaGRvTQ?oc=5",
+          "source": "InterSpace Music Distribution",
+          "retrievedAt": "2026-12-05T07:58:16Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-05T07:59:59Z"
+    },
+    {
+      "id": "f_20261205T080245Z_foliocraft_4",
+      "brand": "foliocraft",
+      "title": "AI Capabilities and Template Quality Lead Portfolio and Builder Benchmarks",
+      "insight": "Industry coverage from Shopify and Techloy focuses heavily on AI website builder roundups for 2027 and Wix Portfolio's AI features, templates, and free plan. Foliocraft should benchmark its premium portfolio creation flow against Wix's free tier and ensure its AI tooling is prominently marketed.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Wix Portfolio Review: AI Builder, Templates and Free Plan - Techloy",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tT3BIYzZqdTQ3UkwzZzdneUgzRTFNVVB2dTlxSFVfalh0amVkZ0FxUnA4QWczMkV3SExuYXU0dUdaYnJUX0tad1hVcWlMS005MUl5V1owa3FqblZyU2hjaWt3dXI3Ymc?oc=5",
+          "source": "Techloy",
+          "retrievedAt": "2026-12-05T07:59:59Z"
+        },
+        {
+          "title": "16 Best AI Website Builders to Design Your Site in 2027 - Shopify",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZ3UtbE1Xc1B3dnpkRmU3RElvREtYSElpb1M1dFpDWjVBTWY4a29heXVKcks2RnE5SnFqRF9SRkI3azQ2UjVLWDRCdl8zZVhEYWN5WDZvOHBKS1E?oc=5",
+          "source": "Shopify",
+          "retrievedAt": "2026-12-05T07:59:59Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-05T08:02:45Z"
+    },
+    {
+      "id": "f_20261205T080245Z_foliocraft_5",
+      "brand": "foliocraft",
+      "title": "Demand for Web Developer Portfolio Inspiration Persists",
+      "insight": "Hostinger's showcase of 25 web developer portfolio examples demonstrates ongoing user interest in niche portfolio designs. Foliocraft can capture developer market share by offering curated templates and features tailored to technical showcases.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "25 web developer portfolio examples for your inspiration - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rVjBYOGl5Z2l6SndaMkx1c0FRSVluRTMxY2ViT0JsbHNadHZYN2g0eGUzYk5qbXYxSEg3MVprTzU4YzVJQzByWnZoSzVxLThBc2xqMWZ4LW5FNkY4UzZyMmFmQy1TYjZ1Y0FKNlE2SEI?oc=5",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-05T07:59:59Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-05T08:02:45Z"
+    },
     {
       "id": "f_20261205T022956Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1062,102 +1164,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Wix Studio Two (Nov 2): AI agent editor that imports and exports standard React projects",
-      "insight": "Studio Two pairs the Aria 2.0 agent and reusable 'Skills' with React export and deployment outside Wix; rolling out to partners first, pricing not stated. Portability is becoming a pro-tier selling point, so Foliocraft should define what a premium user can export and own.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Wix Introduces Studio Two, a Truly Open, AI-Native Visual Editor for Professional Web Creation",
-          "url": "https://globenewswire.com/news-release/2026/11/02/3393216/0/en/wix-introduces-studio-two-a-truly-open-ai-native-visual-editor-for-professional-web-creation.html",
-          "source": "GlobeNewswire (Wix.com Ltd.)",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace Circle Day (Nov 2): autosave drafts shareable with clients before publishing",
-      "insight": "Squarespace announced autosaving drafts that can be shared with clients pre-publish (coming soon), plus vertical video blocks and AI Image Studio (available now). A shareable draft-review link would suit Foliocraft users who get feedback before going live.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Circle Day 2026 Product Keynote Recap — Squarespace Circle",
-          "url": "https://pros.squarespace.com/blog/product-keynote-2026",
-          "source": "Squarespace",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261104T023002Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Early-Nov Reels trend lists favour calm formats; an autumn instrumental is business-cleared",
-      "insight": "Nuelink (Nov 3) lists an 'If You're Feeling Stressed' audio trend for calming, recharge moments; NewEngen (Nov 2) lists 'Autumn Colors', a relaxed acoustic instrumental cleared for business accounts. LittleLoop could test a gentle seasonal teaser, but must confirm audio clearance for its own account first.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "What's Trending on Instagram November 2026? Top Trending Reel (Updated November 3, 2026)",
-          "url": "https://blog.nuelink.com/trending-on-instagram-november-2026/",
-          "source": "Nuelink",
-          "retrievedAt": "2026-11-04T02:20:00Z"
-        },
-        {
-          "title": "Instagram Trends: November 2026 — Updated Weekly",
-          "url": "https://newengen.com/insights/instagram-trends/",
-          "source": "NewEngen",
-          "retrievedAt": "2026-11-04T02:12:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-04T02:30:02Z"
-    },
-    {
-      "id": "f_20261104T023002Z_sunverse_2_claude",
-      "brand": "sunverse",
-      "title": "YouTube's 'Replace song' AI tracks reach creators outside the US (Nov 3)",
-      "insight": "Creators with audio claims can swap the song for one of four AI-generated instrumentals in Studio (desktop only), auto-removing the Content ID claim; EEA excluded and ownership of the tracks is unclear. Sunverse should note this for claimed Shorts and as free competition for background-music use.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube gives creators 4 AI tracks to clear music copyright claims",
-          "url": "https://ppc.land/youtube-gives-creators-4-ai-tracks-to-clear-music-copyright-claims/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-11-04T02:13:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-04T02:30:02Z"
-    },
-    {
-      "id": "f_20261104T023002Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Believe and Spotify license AI fan remixes/covers; opt-in for Believe and TuneCore artists",
-      "insight": "Music Plus (Nov 2) reports a Believe-Spotify deal letting Believe/TuneCore artists opt in to Spotify's upcoming AI remix and cover tool for royalties. No launch date, India availability or payout terms yet. Relevant if Sunverse distributes via Believe or TuneCore.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Believe-Spotify deal could open new revenue opportunities for Indian independent artists",
-          "url": "https://www.musicplus.in/believe-spotify-deal-could-open-new-revenue-opportunities-for-indian-independent-artists/",
-          "source": "Music Plus",
-          "retrievedAt": "2026-11-04T02:16:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-04T02:30:02Z"
     }
   ]
 }

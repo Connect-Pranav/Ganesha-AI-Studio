@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "id": "e_20261205T075959Z_1_gemini",
+      "at": "2026-12-05T07:59:59Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "3 new findings for Sunverse from 18 sources"
+    },
+    {
+      "id": "e_20261205T080245Z_2_gemini",
+      "at": "2026-12-05T08:02:45Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Foliocraft from 15 sources"
+    },
+    {
       "id": "e_20261205T022956Z_1_claude",
       "at": "2026-12-05T02:29:56Z",
       "brand": "littleloop",
@@ -881,24 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: YouTube Music and Premium passed 150M subscribers in Q3 2026."
-    },
-    {
-      "id": "e_20261030T023607Z_4_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 Sunverse task: add a YouTube Music official-audio check to the release checklist."
-    },
-    {
-      "id": "e_20261030T023607Z_5_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: Figma Make sites now ship with Payload CMS, logins and an admin panel."
     }
   ]
 }
