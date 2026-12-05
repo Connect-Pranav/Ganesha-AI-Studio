@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-04T02:30:38Z",
+  "updatedAt": "2026-12-05T02:29:56Z",
   "tasks": [
+    {
+      "id": "t_20261205T022956Z_littleloop_1_claude",
+      "title": "Add a 'no shoppable or affiliate links in child-directed Reels' rule to the posting SOP",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Instagram now offers Amazon affiliate links in Reels (lit1); a kids' brand needs a clear rule before the tool reaches its account.",
+      "sourceFindings": [
+        "f_20261205T022956Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261205T022956Z_littleloop_2_claude",
+      "title": "Draft a hot-cocoa 'stir and the music stops' holiday gag concept with original music",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Trending holiday Reels gag on original audio (lit2) adapts well to a short animated episode; concept draft only, no publishing.",
+      "sourceFindings": [
+        "f_20261205T022956Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261205T022956Z_sunverse_3_claude",
+      "title": "Add a Fully/Partly/No Gen AI declaration field to every Sunverse release sheet",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "high",
+      "reason": "YouTube now excludes fully AI tracks from subscription payouts and accepts Gen AI declarations from music partners (sun1).",
+      "sourceFindings": [
+        "f_20261205T022956Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261205T022956Z_sunverse_4_claude",
+      "title": "Check how YouTube treats partly-AI tracks for subscription payouts and AI labels",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "The 4 Dec announcement (sun1) covers fully AI tracks but does not say how AI-assisted songs are paid or labelled.",
+      "sourceFindings": [
+        "f_20261205T022956Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261205T022956Z_foliocraft_5_claude",
+      "title": "Spec a no-code swipeable project-gallery carousel section for portfolios",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Framer shipped a canvas carousel effect with paging and swipe (fol1); galleries are core to portfolios.",
+      "sourceFindings": [
+        "f_20261205T022956Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261205T022956Z_foliocraft_6_claude",
+      "title": "Spec in-chat style controls (spacing, colour, font) for AI editor suggestions",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Framer's agent now renders interactive design controls in chat (fol2); Foliocraft could let users fine-tune AI edits without re-prompting.",
+      "sourceFindings": [
+        "f_20261205T022956Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-05T02:29:56Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261204T023038Z_littleloop_1_claude",
       "title": "Add a 15-minute post-publish Story check (text, music, stickers) to the episode SOP",
@@ -1183,102 +1279,6 @@
       ],
       "requiresApproval": true,
       "createdAt": "2026-10-31T02:25:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261031T022535Z_littleloop_2_claude",
-      "title": "Review the new digital-first preschool YouTube series for format lessons",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Kidscreen reports new preschool series from established brands (lit2) but details are paywalled; study the public episodes to confirm format and length.",
-      "sourceFindings": [
-        "f_20261031T022535Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-31T02:25:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261031T022535Z_sunverse_3_claude",
-      "title": "Check how Sunverse uploads appear in YouTube's new Music feed tab",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube's app now has a dedicated Music feed in the Home top bar (sun1); verify Sunverse tracks show there and whether metadata affects it.",
-      "sourceFindings": [
-        "f_20261031T022535Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-31T02:25:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261031T022535Z_foliocraft_4_claude",
-      "title": "Spec agent-assisted asset folders (colours, fonts, media) in the editor",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Framer added asset folders that its AI agents can organise (fol1); a lightweight version could be a Foliocraft premium editor feature.",
-      "sourceFindings": [
-        "f_20261031T022535Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-31T02:25:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261030T023607Z_littleloop_1_claude",
-      "title": "Draft a dialogue-led hook test: 3 episode openings voiced by characters vs music-only",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Recent Reels sample (lit1) suggests family content performs with original spoken audio; test it as a draft before any posting.",
-      "sourceFindings": [
-        "f_20261030T023607Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-30T02:36:07Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261030T023607Z_littleloop_2_claude",
-      "title": "Draft an evergreen-episode list and a re-surfacing plan for older LittleLoop Reels",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Kids titles have long shelf lives (lit2); plan which episodes to keep evergreen. Any reposting needs approval.",
-      "sourceFindings": [
-        "f_20261030T023607Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-30T02:36:07Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261030T023607Z_sunverse_3_claude",
-      "title": "Add a YouTube Music Art Track/topic listing check to the Sunverse release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube Music and Premium reached 150M subscribers (sun1); confirm each release appears as official audio via the distributor.",
-      "sourceFindings": [
-        "f_20261030T023607Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-10-30T02:36:07Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

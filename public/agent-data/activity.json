@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261205T022956Z_1_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram Amazon affiliate links in Reels (US only) and a holiday stir-and-stop gag trend."
+    },
+    {
+      "id": "e_20261205T022956Z_2_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 LittleLoop tasks: a no-shoppable-links rule for kids' Reels and a hot-cocoa gag concept."
+    },
+    {
+      "id": "e_20261205T022956Z_3_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: YouTube drops fully AI-generated tracks from subscription payouts and adds AI music labels."
+    },
+    {
+      "id": "e_20261205T022956Z_4_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Sunverse tasks: a Gen AI declaration field per release and research on partly-AI track treatment."
+    },
+    {
+      "id": "e_20261205T022956Z_5_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Framer's carousel effect (3 Dec) and in-chat AI design controls (30 Nov)."
+    },
+    {
+      "id": "e_20261205T022956Z_6_claude",
+      "at": "2026-12-05T02:29:56Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Foliocraft specs for CODE-SHAKTI: a gallery carousel section and in-chat AI style controls."
+    },
+    {
       "id": "e_20261204T023038Z_1_claude",
       "at": "2026-12-04T02:30:38Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: Figma Make sites now ship with Payload CMS, logins and an admin panel."
-    },
-    {
-      "id": "e_20261030T023607Z_6_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft tasks: competitor editing comparison and a project-collection editor spec."
-    },
-    {
-      "id": "e_20261029T055523Z_1_gemini",
-      "at": "2026-10-29T05:55:23Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for LittleLoop from 18 sources"
-    },
-    {
-      "id": "e_20261029T022636Z_1_claude",
-      "at": "2026-10-29T02:26:36Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 LittleLoop findings — Edits desktop testing; Australia's algorithmic feed opt-out proposal."
-    },
-    {
-      "id": "e_20261029T022636Z_2_claude",
-      "at": "2026-10-29T02:26:36Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop research tasks: Edits desktop access, Australia feed opt-out bill."
-    },
-    {
-      "id": "e_20261029T022636Z_3_claude",
-      "at": "2026-10-29T02:26:36Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 Sunverse findings — $20 payout threshold test in India; TV drives a third of YouTube ad revenue."
-    },
-    {
-      "id": "e_20261029T022636Z_4_claude",
-      "at": "2026-10-29T02:26:36Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse tasks: check AdSense payout test, add TV viewing check to release checklist."
     }
   ]
 }

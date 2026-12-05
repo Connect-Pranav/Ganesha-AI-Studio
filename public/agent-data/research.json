@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-04T02:30:38Z",
+  "updatedAt": "2026-12-05T02:29:56Z",
   "findings": [
+    {
+      "id": "f_20261205T022956Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram adds Amazon affiliate links to Reels and posts (US creators only, 16 Nov)",
+      "insight": "US creators in Amazon's influencer program can attach shoppable product banners to Reels (up to 30) and feed posts; Instagram takes no cut. Not available in India yet. For a kids' brand, product links in child-directed Reels are a trust risk, so LittleLoop should set a written rule before such tools reach its account.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram creators can now add Amazon affiliate links to Reels, posts",
+          "url": "https://retaildive.com/news/instagram-creators-add-amazon-affiliate-links-reels-posts/874889",
+          "source": "Retail Dive",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        },
+        {
+          "title": "Instagram new features, December 2026: what is new and what matters",
+          "url": "https://postd.ai/blog/news/instagram-new-features-december-2026",
+          "source": "postd.ai",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-05T02:29:56Z"
+    },
+    {
+      "id": "f_20261205T022956Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Holiday 'stir and the music stops' Reels gag trends on original audio (Later, 27 Nov)",
+      "insight": "A trending Reel format: a character stirs a drink while a holiday tune plays, and the music cuts the moment the spoon comes out. It runs on original audio, so LittleLoop can adapt it as a short animated hot-cocoa gag with its own music, no licensed track needed.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
+          "url": "https://later.com/blog/instagram-reels-trends/",
+          "source": "Later",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-05T02:29:56Z"
+    },
+    {
+      "id": "f_20261205T022956Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube removes fully AI-generated tracks from subscription payouts and adds AI labels",
+      "insight": "On 4 Dec YouTube said fully AI-generated tracks leave the subscription royalty pool, recommendations will favour human-made music, and songs with major AI input get labels. Its help page lets music partners declare Fully, Partly or No Gen AI. Sunverse should declare AI use per release and document human creative input; treatment of partly-AI tracks is not yet stated.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube's New AI Guardrails Demonetize Fully AI-Generated Tracks While Protecting Human Artist Voices",
+          "url": "https://digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced",
+          "source": "Digital Music News",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        },
+        {
+          "title": "Disclose Gen AI usage for music content",
+          "url": "https://support.google.com/youtube/answer/17124251",
+          "source": "YouTube Help",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-05T02:29:56Z"
+    },
+    {
+      "id": "f_20261205T022956Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Framer adds a canvas Carousel Effect with paging, snapping and swipe (3 Dec)",
+      "insight": "Framer now turns a stack into a carousel or slideshow with automatic paging, snap and drag/swipe, plus custom controls via carousel variables. Swipeable project galleries are a core portfolio pattern, so Foliocraft should offer a no-code carousel section, possibly as a premium layout.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-05T02:29:56Z"
+    },
+    {
+      "id": "f_20261205T022956Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Framer's AI agent now shows in-chat design controls for spacing, colour and fonts (30 Nov)",
+      "insight": "Instead of only text replies, Framer's agent renders interactive controls in chat for visual tweaks and can build custom controls that change several layers at once. Foliocraft's AI editor could pair each AI suggestion with sliders and pickers so users fine-tune results without re-prompting.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-05T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-05T02:29:56Z"
+    },
     {
       "id": "f_20261204T023038Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1056,96 +1158,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-04T02:30:02Z"
-    },
-    {
-      "id": "f_20261104T023002Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Guide: Squarespace, Wix, Format, Readymag portfolios lose own-domain sites when unpaid",
-      "insight": "A Fast Web guide (Oct 16) says none of the four keeps a portfolio live on the user's domain after they stop paying, and exports are partial. Foliocraft could differentiate premium with full, usable portfolio export and clear downgrade behaviour.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Your portfolio on Squarespace, Wix, Format or Readymag: what happens to your site and your domain when you stop paying",
-          "url": "https://www.fast-web.es/en/blog/portfolio-what-happens-when-you-stop-paying",
-          "source": "Fast Web",
-          "retrievedAt": "2026-11-04T02:23:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-04T02:30:02Z"
-    },
-    {
-      "id": "f_20261104T023002Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer 'Harness 2' lets its AI agent run whole workflows in one program (Nov 2)",
-      "insight": "Framer rebuilt the Framer Agent harness to handle multi-step workflows in one program, showing progress sooner with fewer tool steps. Signals rivals moving from single AI edits to end-to-end site tasks; worth reviewing for Foliocraft's AI editing roadmap.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates",
-          "url": "https://www.framer.com/updates?page=1",
-          "source": "Framer",
-          "retrievedAt": "2026-11-04T02:16:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-04T02:30:02Z"
-    },
-    {
-      "id": "f_20261103T023604Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Edits adds 13 text animations, bulk caption editing and per-clip volume boost (Oct 27)",
-      "insight": "Meta's Oct 27 Edits update adds new text animations, more caption styles with bulk editing, per-clip volume up to 150% and auto colour fixes; the carousel editor now also works on Android. Bulk caption edits can speed up checking on-screen words for young viewers; reuse one approved text style rather than mixing animations.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram Edits Adds Halloween Effects, 13 Text Animations and New Editing Tools",
-          "url": "https://www.thereelstars.com/tech/instagram-edits-adds-halloween-effects-13-text-animations-and-new-editing-tools/",
-          "source": "The Reel Stars",
-          "retrievedAt": "2026-11-03T02:31:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261103T023604Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Later lists a 'small text zoom' Reels format (Oct 30): short text overlay plus zoom",
-      "insight": "Later's weekly trend list (Oct 30) describes a format pairing a small heartfelt or teaser line of text with a zoom effect, usable in any niche. LittleLoop could adapt it for parent-facing teasers (e.g. a new episode hint) using original or licensed audio instead of the trending mashup.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-11-03T02:29:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
-    },
-    {
-      "id": "f_20261103T023604Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Spotify India pushes artist-first programmes; RADAR India adds Malayalam (Nov 2)",
-      "insight": "Spotify says Indian artist-first releases are growing beyond film music and highlights Fresh Finds for new independent acts and RADAR (now incl. Punjabi, Tamil, Malayalam). Figures are Spotify's own. Sunverse could pitch upcoming tracks via Spotify for Artists alongside its YouTube-first releases.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Spotify doubles down on artist-first music in India as Indian creators' royalties climb",
-          "url": "https://www.varindia.com/news/Spotify-doubles-down-on-artist-first-music-in-India-as-Indian-creators%E2%80%99-royalties-climb",
-          "source": "VARINDIA",
-          "retrievedAt": "2026-11-03T02:34:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-03T02:36:04Z"
     }
   ]
 }
