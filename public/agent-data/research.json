@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-06T02:30:00Z",
+  "updatedAt": "2026-12-06T07:43:40Z",
   "findings": [
+    {
+      "id": "f_20261206T074244Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Demand Grows for CoComelon Alternatives and Meaningful Screen Learning",
+      "insight": "Parents are actively looking for alternatives to mainstream toddler staples like CoComelon while scrutinizing what kids actually learn from screen time. LittleLoop can position its short-form animations as mindful, high-value learning moments that address parental fatigue with repetitive content.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "If CoComelon Is Always on in Your House, These 9 Toddler Shows Could Be the Perfect Change of Pace - Parents",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQ2F3T0tjVVd5ZjZPYmdwV0QxU3FTRVpVN0NNanlsdC0yVmVDamthdV9Vb1FIVC1WVHB0SnM5VmFuYzQxbDB3QWhFWmo0RjFLS2YxQXEzVVBxOG9QNUlsbzhCZnAxQTUwaUFBQVV4UWRLal9zVXNvSDBn?oc=5",
+          "source": "Parents",
+          "retrievedAt": "2026-12-06T07:42:24Z"
+        },
+        {
+          "title": "Are we paying enough attention to what children learn from screens? - The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEdOeTRjQzlVQU9ZOU1fc1o5Y2hIeXdJbDhxVUExZ3dHbmtHUGRiZERZTWd5VHFvZ1BEN2xpbmE0X21sQkxQc04zUGkwdTY2SzU4ZzRYVV8xZV93SmlDSlptaDE0dXJDTlNhMXJPVVFmWHB1bmUxam5qUFl4aGQtRXVDVGtQT1dId3F0RzNsOE81bnR6b2ZWSC1LdW1Na3c2TUtrdG1BUVQ2eEZFWHBUZm11SnI?oc=5",
+          "source": "The Daily Star",
+          "retrievedAt": "2026-12-06T07:42:24Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-06T07:42:44Z"
+    },
+    {
+      "id": "f_20261206T074327Z_sunverse_2",
+      "brand": "sunverse",
+      "title": "Independent Music Secures 43% Share of Streaming in India",
+      "insight": "According to an EY report, independent music now captures 43% of streams in India's $1.8B music economy. For Sunverse, this highlights surging audience appetite for non-film tracks, validating increased production and promotional investment into original independent releases.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "India’s Music Economy Hits $1.8 Billion as Independent Music Claims 43% of Streams, EY Report Finds - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDBlQnBRLXZiZEVzVzViSVhSYS1fazBzdE5pVkhfT3IwM3V5TlJzdVdIQ195VTBsZWt0RjZsdDJFa1BEX1NVYkJDcHJRTUk5dkxYamF2OF9RekpkR2pYWmJZWDQ4OVpFM1lMME1RQl9YWDk5UFkyVmRiWEJlWm5mUFFLQkpGcVhXX1F3Q0R3cjljYmNHTUJlbmN3?oc=5",
+          "source": "Yahoo Finance",
+          "retrievedAt": "2026-12-06T07:42:45Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-06T07:43:27Z"
+    },
+    {
+      "id": "f_20261206T074327Z_sunverse_3",
+      "brand": "sunverse",
+      "title": "Arijit Singh Leads 2026 Streaming Charts on Both JioSaavn and Spotify",
+      "insight": "Year-end 2026 data shows Arijit Singh topping artist rankings across JioSaavn and Spotify India for an eighth consecutive year. Sunverse can leverage these listener preferences by producing heartfelt, melodic acoustic and pop tracks that align with mainstream streaming taste in India.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "JioSaavn unveils 2026 Music Trends, Arijit Singh tops Artist Rankings - MediaNews4U",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV19mLXE5MERIOXhOWkhwY0h5UmY2QzRGaldBM1pHUlJtNUVSenJlNWI5TGNqSWdnWW1BNEF4UjJWQjZoZTQwOFNfY09tTU9kSDhNeUM4eVp0d2RWc2JneW9JWlN5eVFwUHlPd2FRU1VrY0h1YVpwVWNLLXpiTktEQ19XSFQ0OWNxQS1waS1tRGVRdzRuNkxPR3F2MV95dw?oc=5",
+          "source": "MediaNews4U",
+          "retrievedAt": "2026-12-06T07:42:45Z"
+        },
+        {
+          "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped - India Today",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFBXdkFQYjRsQldycjJiUkFhUHY4MDdYRjd4NFdOUUNTMFVqV3Q2dmE2ME8zaHFiZkFsX3R6bk53VVptaGEtdGhFNXNMS0dhWUx1QXJYWGhYUTdzaGlfcXRkeFNjQk5Gc1VJS3hJcGZSeTNpSWVUcTN2WkYtRUFYZDhrR3QyVmJsRHdIMDYyTl82cXZoNTZjalQzTVhiZHEwM1JBYnlBNUk4ME51Rm5zU3BfeXBZWEVfVUhYZVp4bG0xSzgtTy1tay0yT3k1MmfSAdQBQVVfeXFMUG1WR21DRDBUQ1RQU3ExU0ROa1FpcmpTZFhnYUZNMmVrTGxxdGZRWjhGMjBKWUsyV1lBT2hXMGwtYlNmV3dUSXFGSjcyeTJabk9EaWd1ZG5xa3VHUlBCdm10MnJwWkMyMGhmdm5qaGdsWENXUldLSDNwaXpBelNPMVhBNEgxVDJXb3lyVnhFbXRoQV8xam1GMVJQTjY2ZzV4ZE1Ea2FWWTBlcWwtOU5EbFN5VExjb25sSWloRmxISWtTMXE2c3p6dHhhendlVVFYQnhRUDk?oc=5",
+          "source": "India Today",
+          "retrievedAt": "2026-12-06T07:42:45Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-06T07:43:27Z"
+    },
     {
       "id": "f_20261206T023000Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1104,72 +1170,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-11-17T08:00:29Z"
-    },
-    {
-      "id": "f_20261117T080049Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "YouTube Music and Premium Hit 150 Million Paid Subscribers Globally",
-      "insight": "With YouTube Music and Premium passing 150 million subscribers, paid streaming continues to expand rapidly. Sunverse should optimize its release pipeline for YouTube Music delivery and official catalog curation to capture higher per-stream royalties from premium users.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube Music and Premium Surpass 150 Million Subscribers Worldwide - RouteNote",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFo2QU5lMHh0bVB0UEV5MnBOMmpERm1CSmJ4YTlwSFlSalc2UHVkbkdlUFlMbWxvckJIeFdKQkNiZGFMalY3amFFMHRWRjNsLURNZk9RWHNNX0VQd2RoMmhPalNlZlh2QWp5eWNacDh4cXZhb1M2TUl1cUswaHR0V0V5RC1udzVsemJaWTJVanJ6T01DRTVNbnZqWDk?oc=5",
-          "source": "RouteNote",
-          "retrievedAt": "2026-11-17T08:00:29Z"
-        },
-        {
-          "title": "YouTube Music and Premium surpass 150 million subscribers globally - Music Business Worldwide",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmRWNEZBS1ZBb3JpUXhiX0VjZVluRm5jMkFKOVFvVE9VOWNfTzBnVVo5SGJpZzNiZUFta0Nyc1ZWU2VFVy1Obnp4UGNOMkZrUlpjb1h2SGViS3ltNHBWM2I3WFNjMllMYUY3QzNkdmxhcjloQVBTOXFLZUlqdTlUOW1sYk80d3BCMTZOaXVEWHNZRV9zeFdtSjlpRUV3WXdFTF9fUkZUajhQdw?oc=5",
-          "source": "Music Business Worldwide",
-          "retrievedAt": "2026-11-17T08:00:29Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-11-17T08:00:49Z"
-    },
-    {
-      "id": "f_20261117T080049Z_sunverse_3",
-      "brand": "sunverse",
-      "title": "YouTube Q3 Ad Revenue Growth Decelerates to 9% Reaching $11.2 Billion",
-      "insight": "YouTube ad revenue reached $11.2 billion with growth slowing to 9%. Sunverse should anticipate potential ad RPM volatility on standard video content and diversify channel earnings by actively promoting membership, sync opportunities, and streaming plays on subscription tiers.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube Q3 Ad Revenue Growth Slows, Rising 9% to $11.2 Billion, as Alphabet Misses Earnings Estimates - Variety",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEx2c3REaXRIMkZOVUhjOG1rZFNseDE4R2ZSY1ZEcWVOeno5dy12SmNXeDEwTHUzNGo3amFvM2hBaWp6dmx3OThwQ09RbnFyRzVmLXB4a0xJLU5OZWVGYW8xVHFRR2ZJUlBqc3lNd1c0OWJIQno5NmNZYUEtME9lNWJDWGhNSTBsTUJEV2l3OTNnWWlxQVdkZDF6WF9lM0Q2THVz?oc=5",
-          "source": "Variety",
-          "retrievedAt": "2026-11-17T08:00:29Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-11-17T08:00:49Z"
-    },
-    {
-      "id": "f_20261117T080105Z_foliocraft_4",
-      "brand": "foliocraft",
-      "title": "Surge in Developer Portfolio Demand Signals Need for Niche Tech Templates",
-      "insight": "Coverage of web developer portfolio examples and development learning roadmaps indicates steady interest from tech talent. Foliocraft should launch developer-centric portfolio templates with GitHub embeds and project demo capabilities to convert developers seeking professional portfolio sites.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Web Development Learning Roadmap: From Beginner to Expert (2026) - Coursera",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aQXd6S05lNVltcTlwSjE2YUVGcWhtcEM1UWZGal9QdGw2V3VwUVFEVm9iOXhJVW9jRTZoeTFwcUFEZWt4WUc0UDJfVFpJajd1a0ZWdnJpN1A1ejNmNFI5ZnhWb3pHR1FkcFNfQXRSd1V2Y3NZUUE?oc=5",
-          "source": "Coursera",
-          "retrievedAt": "2026-11-17T08:00:49Z"
-        },
-        {
-          "title": "25 web developer portfolio examples for your inspiration - Hostinger",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVUNnVmptTTB1akdUd0dEb3kzT3hfaXNrTTF3YnhabExPX2xkQ25iWHMxWHdLbkVubzNmVFVyUnRHSnJGQ1Rod2NueFZXV2lsLWFVNlExMFNRQVN0Q1QtLVZjNEJLdlA4b2ZyaFUyQzI?oc=5",
-          "source": "Hostinger",
-          "retrievedAt": "2026-11-17T08:00:49Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-11-17T08:01:05Z"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "runs": [
     {
+      "id": "run_20261206T074432Z_ganesha_gemini",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "startedAt": "2026-12-06T07:43:40Z",
+      "finishedAt": "2026-12-06T07:44:32Z",
+      "status": "success",
+      "summary": "6 new tasks planned"
+    },
+    {
+      "id": "run_20261206T074340Z_narada_gemini",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "startedAt": "2026-12-06T07:42:23Z",
+      "finishedAt": "2026-12-06T07:43:40Z",
+      "status": "partial",
+      "summary": "3 findings across 3 brands",
+      "error": "Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    },
+    {
       "id": "run_20261206T023000Z_narada_claude_1",
       "agent": "narada_market_intelligence",
       "engine": "claude",
@@ -942,26 +961,6 @@
       "finishedAt": "2026-11-01T02:25:42Z",
       "status": "success",
       "summary": "5 tasks queued: littleloop 2, sunverse 2, foliocraft 1"
-    },
-    {
-      "id": "run_20261031T055244Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-10-31T05:52:29Z",
-      "finishedAt": "2026-10-31T05:52:44Z",
-      "status": "failed",
-      "summary": "Planning failed",
-      "error": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
-    },
-    {
-      "id": "run_20261031T055229Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-10-31T05:51:47Z",
-      "finishedAt": "2026-10-31T05:52:29Z",
-      "status": "failed",
-      "summary": "0 findings across 3 brands",
-      "error": "LittleLoop: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
     }
   ]
 }

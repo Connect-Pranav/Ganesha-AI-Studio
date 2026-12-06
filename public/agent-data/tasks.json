@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-06T02:30:00Z",
+  "updatedAt": "2026-12-06T07:44:32Z",
   "tasks": [
+    {
+      "id": "t_20261206T074432Z_littleloop_1",
+      "title": "Draft a mindful toddler learning episode concept addressing parental fatigue",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Rising parental fatigue with hyper-stimulating toddler shows creates an opening for LittleLoop to demonstrate calm, intentional learning moments in short-form animation.",
+      "sourceFindings": [
+        "f_20261206T074244Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261206T074432Z_littleloop_2",
+      "title": "Research parent criteria for toddler screen time alternatives to CoComelon",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Understanding specific parental complaints about mainstream toddler content will help refine LittleLoop's narrative themes, visual pacing, and messaging strategy.",
+      "sourceFindings": [
+        "f_20261206T074244Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261206T074432Z_sunverse_3",
+      "title": "Draft an acoustic pop single concept reflecting Indian streaming chart trends",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Mainstream chart dominance by melodic acoustic pop across JioSaavn and Spotify highlights sustained listener preference that Sunverse can target with original indie singles.",
+      "sourceFindings": [
+        "f_20261206T074327Z_sunverse_3"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261206T074432Z_sunverse_4",
+      "title": "Research sync licensing and brand partnership opportunities for Indian indie music",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "With the Indian music market expanding rapidly while ad monetization lags, sync deals and brand partnerships offer crucial alternative revenue channels for independent catalogs.",
+      "sourceFindings": [
+        "f_20261205T075959Z_sunverse_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261206T074432Z_sunverse_5",
+      "title": "Benchmark AI music video generation tools for YouTube visualizer production",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "AI-assisted video workflows can reduce production costs and speed up delivery of compelling visualizers and video assets for Sunverse's YouTube releases.",
+      "sourceFindings": [
+        "f_20261205T075959Z_sunverse_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261206T074432Z_foliocraft_6",
+      "title": "Benchmark Wix Portfolio free tier features and AI tools against Foliocraft",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Industry focus on 2027 AI builder capabilities and Wix's free portfolio tier necessitates a comparative benchmark to ensure Foliocraft's premium value proposition remains competitive.",
+      "sourceFindings": [
+        "f_20261205T080245Z_foliocraft_4"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T07:44:32Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
     {
       "id": "t_20261206T023000Z_littleloop_1_claude",
       "title": "Draft a character holiday 'wish list' Reel concept (experiences, not products), original audio",
@@ -1183,102 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261102T022557Z_littleloop_1_claude",
-      "title": "Track whether Instagram adds ad revenue sharing for Features long-form videos",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Features has no ad share yet and paid deals go to select creators (lit1); compilation plans should not assume income.",
-      "sourceFindings": [
-        "f_20261102T022557Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-02T02:25:57Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261102T022557Z_littleloop_2_claude",
-      "title": "Draft a calm, low-stimulation episode style guide (pacing, sound, colour) for ages 2-5",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Kidscreen reports parent demand for gentle preschool content (lit2, low confidence); a style guide lets us test it cheaply.",
-      "sourceFindings": [
-        "f_20261102T022557Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-02T02:25:57Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261102T022557Z_sunverse_3_claude",
-      "title": "Check whether India's synthetic-audio disclosure rule applies to Sunverse AI tracks",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "India's rules may require an audible disclosure that YouTube Music's visual label does not provide (sun2); scope for AI songs is unsettled.",
-      "sourceFindings": [
-        "f_20261102T022557Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-02T02:25:57Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261102T022557Z_foliocraft_4_claude",
-      "title": "Spec an AI-drafted client intake form for Foliocraft freelancer portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Wix Studio lists AI intake forms from a project description (fol1); pairs with the queued invoicing spec as a premium client workflow.",
-      "sourceFindings": [
-        "f_20261102T022557Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-02T02:25:57Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261101T022542Z_littleloop_1_claude",
-      "title": "Draft a swipe-through character-introduction carousel concept using Edits presets",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Edits now builds multi-slide carousels reusing saved presets (lit1); a character lineup carousel can introduce the cast in the episode look. Draft only; posting needs approval.",
-      "sourceFindings": [
-        "f_20261101T022542Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-01T02:25:42Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261101T022542Z_littleloop_2_claude",
-      "title": "Draft a 'sleepy to recharged' character Reel concept with original or royalty-free audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "The 1%-to-100% Recharged format is trending (lit2) and suits an animated character; trend audios are mashups, so use own/royalty-free audio.",
-      "sourceFindings": [
-        "f_20261101T022542Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-01T02:25:42Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }
