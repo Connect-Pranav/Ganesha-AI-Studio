@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-05T02:29:56Z",
+  "updatedAt": "2026-12-06T02:30:00Z",
   "tasks": [
+    {
+      "id": "t_20261206T023000Z_littleloop_1_claude",
+      "title": "Draft a character holiday 'wish list' Reel concept (experiences, not products), original audio",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Later's 4 Dec 'Christmas list' trend runs on original audio (lit1 not tasked: open SOP and tracking tasks already cover it). Concept draft only; posting needs approval later.",
+      "sourceFindings": [
+        "f_20261206T023000Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T02:30:00Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261206T023000Z_sunverse_2_claude",
+      "title": "Add a custom Shorts thumbnail brief to the Sunverse release package",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Custom Shorts thumbnails are now open to all creators (sun1); a consistent thumbnail per Short improves how Sunverse's channel page looks. sun2 is covered by open regional-single tasks.",
+      "sourceFindings": [
+        "f_20261206T023000Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T02:30:00Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261206T023000Z_foliocraft_3_claude",
+      "title": "Spec a 9:16 vertical video block with fill and padding for portfolio projects",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Squarespace now supports portrait video with fill/padding (fol1); creators showing Reels/Shorts work need it in Foliocraft too.",
+      "sourceFindings": [
+        "f_20261206T023000Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T02:30:00Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261206T023000Z_foliocraft_4_claude",
+      "title": "Spec autosave and restorable version history for the Foliocraft editor",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Squarespace announced autosaved drafts with version history (fol1, coming soon); Foliocraft should match this baseline editor safety.",
+      "sourceFindings": [
+        "f_20261206T023000Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-06T02:30:00Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261205T022956Z_littleloop_1_claude",
       "title": "Add a 'no shoppable or affiliate links in child-directed Reels' rule to the posting SOP",
@@ -1215,70 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-11-01T02:25:42Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261101T022542Z_sunverse_3_claude",
-      "title": "Draft a 'train your feed' fan ask and keyword-rich description template for uploads",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Platforms now give viewers topic and feed controls (sun1); a clear fan ask plus genre keywords in titles, descriptions and spoken intros may aid discovery.",
-      "sourceFindings": [
-        "f_20261101T022542Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-01T02:25:42Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261101T022542Z_sunverse_4_claude",
-      "title": "Compare free visualizer tools' watermarks, export formats and commercial-use terms",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Free tools can render full-length YouTube visualizers (sun2) but watermark and licence terms differ; verify before using any for releases.",
-      "sourceFindings": [
-        "f_20261101T022542Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-01T02:25:42Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261101T022542Z_foliocraft_5_claude",
-      "title": "Spec sharing invoice payment links by SMS/WhatsApp in the invoicing feature",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Squarespace added SMS Pay Links, invoice taxes and custom numbering (fol1); messaging a pay link is a gap for Foliocraft's freelancer invoicing. Spec only; no deploy.",
-      "sourceFindings": [
-        "f_20261101T022542Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-01T02:25:42Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261031T022535Z_littleloop_1_claude",
-      "title": "Plan a pinned Part 1 and a series story highlight for each LittleLoop season",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Linked Reels were removed on Oct 28 (lit1); seasons need a non-link way to guide viewers to the next part. Changing the profile publishes, so approval is required.",
-      "sourceFindings": [
-        "f_20261031T022535Z_littleloop_1_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-10-31T02:25:35Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

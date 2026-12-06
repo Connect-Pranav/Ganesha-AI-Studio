@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-05T08:02:45Z",
+  "updatedAt": "2026-12-06T02:30:00Z",
   "findings": [
+    {
+      "id": "f_20261206T023000Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Edits now lists a 'Check copyright' tool for videos on iOS (SocialBee, Dec 2026)",
+      "insight": "A tracker updated 2 Dec lists a Check copyright tool for videos made in Edits on iOS, after it was reported as a test. LittleLoop can run each episode through it before posting, as a second check alongside its own music-rights step. Single source with no exact date, so confirm in the app first.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "(December 2, 2026) Instagram updates, news, and features",
+          "url": "https://socialbee.com/blog/instagram-updates-news-features/",
+          "source": "SocialBee",
+          "retrievedAt": "2026-12-06T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-06T02:30:00Z"
+    },
+    {
+      "id": "f_20261206T023000Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "'Christmas list' Reels trend runs on original audio with a text-overlay wishlist (Later, 4 Dec)",
+      "insight": "Later added a trend on 4 Dec: a text overlay about not knowing what to get, then a playful run of favourite things as a wishlist, on original audio. LittleLoop can adapt it as a character's holiday wish list of experiences (snow, friends, a cosy story) rather than products, with its own music.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
+          "url": "https://later.com/blog/instagram-reels-trends/",
+          "source": "Later",
+          "retrievedAt": "2026-12-06T02:26:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-06T02:30:00Z"
+    },
+    {
+      "id": "f_20261206T023000Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Custom Shorts thumbnails opened to all creators on desktop and mobile (announced 23 Nov)",
+      "insight": "Shorts custom thumbnails, earlier limited to Partner Program channels, are now available to every creator via YouTube Studio: upload an image or pick a frame. They matter mostly where Shorts are browsed on the channel page, so Sunverse should prepare a consistent thumbnail for each Short.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube Gives Every Shorts Creator Custom Thumbnail Control",
+          "url": "https://wersm.com/youtube-gives-every-shorts-creator-custom-thumbnail-control/",
+          "source": "WeRSM",
+          "retrievedAt": "2026-12-06T02:26:00Z"
+        },
+        {
+          "title": "YouTube Shorts Now Let Every Creator Customise Thumbnails",
+          "url": "https://www.thereelstars.com/creator-resources/youtube-shorts-now-let-every-creator-customise-thumbnails/",
+          "source": "The Reel Stars",
+          "retrievedAt": "2026-12-06T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-06T02:30:00Z"
+    },
+    {
+      "id": "f_20261206T023000Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube India's top 10 songs of 2026 span six languages; Haryanvi 'Bairan' also No. 3 on Shorts",
+      "insight": "YouTube's 2026 India song list mixes Hindi, Punjabi, Haryanvi, Malayalam, Bhojpuri and Tamil, with three Haryanvi tracks; 'Bairan' also ranked third on the Shorts songs chart. This backs the Spotify signal on YouTube itself: regional-language originals can compete with film songs on Sunverse's main platform.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube India's top 10 songs of 2026 span six different languages",
+          "url": "https://routenote.com/radar/youtube-indias-top-10-songs-of-2026-span-six-different-languages/",
+          "source": "RouteNote",
+          "retrievedAt": "2026-12-06T02:27:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-06T02:30:00Z"
+    },
+    {
+      "id": "f_20261206T023000Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Squarespace shipped portrait video aspect ratios and announced autosaved drafts with history",
+      "insight": "Squarespace's Circle Day updates added vertical video with background fill and padding (available now) and announced drafts with autosave and version history (coming soon). Foliocraft could offer a 9:16 video block for creators showing Reels/Shorts work, and autosave with restorable versions in its editor.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Circle Day 2026 Product Keynote Recap",
+          "url": "https://pros.squarespace.com/blog/product-keynote-2026",
+          "source": "Squarespace Circle",
+          "retrievedAt": "2026-12-06T02:28:00Z"
+        },
+        {
+          "title": "Circle Day 2026: Reshaping Web Design",
+          "url": "https://www.squarestylist.com/blog/circleday-2026",
+          "source": "Squarestylist",
+          "retrievedAt": "2026-12-06T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-06T02:30:00Z"
+    },
     {
       "id": "f_20261205T075959Z_sunverse_1",
       "brand": "sunverse",
@@ -1068,102 +1170,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-11-17T08:01:05Z"
-    },
-    {
-      "id": "f_20261117T080105Z_foliocraft_5",
-      "brand": "foliocraft",
-      "title": "Ease of Use Drives Website Builder Benchmarks Amid Heavy Competition",
-      "insight": "TechRadar's evaluation of over 80 website building platforms emphasizes that ease of use is a core selection criterion for users in 2026. Foliocraft should prioritize intuitive onboarding and seamless editing flows, while pitching for inclusion in prominent builder comparison roundups.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "The best website builders of 2026: 80+ platforms tested to find the easiest ways to build a site - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16VzdoUlYxWVdUR0g4ZHpjYUJ1S2N2N2VkemFBb3RncnlIZ2ZoMjFLV2dRZ3VHaGI0dzhVOGNSQVFfTll2bEZkTVJMcUJPeFRKM2ZMeVBZaHZObWwxcWlaNlZwZzNzZw?oc=5",
-          "source": "TechRadar",
-          "retrievedAt": "2026-11-17T08:00:49Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-11-17T08:01:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram is developing Reels 'Series' to group Reels by topic or story (Nov 2 roundup)",
-      "insight": "After linked Reels were removed on Oct 28, a Series grouping is reported in development. It is not live, so LittleLoop should keep numbered titles and pinned Part 1 for now, and be ready to group each season into a Series if it ships.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "(November 2, 2026) Instagram updates, news, and features",
-          "url": "https://socialbee.com/blog/instagram-updates/",
-          "source": "SocialBee",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Reels 'Use as reference' keeps a trend clip on screen while recording (iOS only)",
-      "insight": "A movable, pausable reference window with a countdown helps match a trend's timing (Reels under 90s; Android promised, no date). For LittleLoop it could help time voice or live-action reference takes against a trend before animating; check it on the account first.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram lança cola para reproduzir vídeos virais sem precisar decorar",
-          "url": "https://canaltech.com.br/apps/instagram-lanca-cola-para-reproduzir-videos-virais-sem-precisar-decorar/",
-          "source": "Canaltech",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        },
-        {
-          "title": "Instagram Updates & News 2026",
-          "url": "https://metricool.com/instagram-news/",
-          "source": "Metricool",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Cubase 16 (Nov 4) adds Yamaha-engine vocal synthesis, lyrics entry and Instrument Stacks",
-      "insight": "Omnivocal Basic generates singing from MIDI with two voicebanks and a Lyrics function in the Key Editor; Instrument Stacks layer instruments. Sunverse could use it for guide vocals and demos, but must check voicebank commercial-use terms before any release.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Steinberg Releases Cubase 16 with New MIDI Tools, Instrument Stacking and Yamaha Vocal Synthesis",
-          "url": "https://yamahamusicians.com/steinberg-releases-cubase-16-with-new-midi-tools-instrument-stacking-and-yamaha-vocal-synthesis/",
-          "source": "YamahaMusicians.com",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
-    },
-    {
-      "id": "f_20261105T023105Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube Android code references 'Tamba', an Instagram-like app with DMs and group chats",
-      "insight": "Unconfirmed code findings (Nov 4) mention followers, DMs and group chats that may carry Shorts. Nothing is live and it may be an internal sandbox; worth watching only as a possible future fan-messaging channel for Sunverse.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "The code for YouTube's Android app reveals a testing ground for Instagram-style social features",
-          "url": "https://www.tubefilter.com/2026/11/04/youtube-android-app-tamba-social-media-platform/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-11-05T02:30:50Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-05T02:31:05Z"
     }
   ]
 }

@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261206T023000Z_1_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Edits 'Check copyright' tool listed on iOS; 'Christmas list' Reels trend on original audio."
+    },
+    {
+      "id": "e_20261206T023000Z_2_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 1 task — draft a character holiday wish-list Reel concept with original audio."
+    },
+    {
+      "id": "e_20261206T023000Z_3_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — custom Shorts thumbnails for all creators; YouTube India 2026 top songs span six languages."
+    },
+    {
+      "id": "e_20261206T023000Z_4_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 1 task — add a custom Shorts thumbnail brief to the release package."
+    },
+    {
+      "id": "e_20261206T023000Z_5_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — Squarespace added portrait video ratios and announced autosaved drafts with history."
+    },
+    {
+      "id": "e_20261206T023000Z_6_claude",
+      "at": "2026-12-06T02:30:00Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 2 code tasks — 9:16 video block spec and editor autosave/version history spec."
+    },
+    {
       "id": "e_20261205T075959Z_1_gemini",
       "at": "2026-12-05T07:59:59Z",
       "brand": "sunverse",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 1 task: check how Sunverse uploads appear in YouTube's new Music feed."
-    },
-    {
-      "id": "e_20261031T022535Z_5_claude",
-      "at": "2026-10-31T02:25:35Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Framer's Asset Panel refresh lets AI agents organise assets into folders."
-    },
-    {
-      "id": "e_20261031T022535Z_6_claude",
-      "at": "2026-10-31T02:25:35Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task for CODE-SHAKTI: spec agent-assisted asset folders in the editor."
-    },
-    {
-      "id": "e_20261030T055711Z_1_gemini",
-      "at": "2026-10-30T05:57:11Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for Sunverse from 18 sources"
-    },
-    {
-      "id": "e_20261030T023607Z_1_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 low-confidence LittleLoop findings — dialogue-led family Reels and long shelf life of kids titles."
-    },
-    {
-      "id": "e_20261030T023607Z_2_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop drafts: dialogue hook test and evergreen-episode plan."
-    },
-    {
-      "id": "e_20261030T023607Z_3_claude",
-      "at": "2026-10-30T02:36:07Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: YouTube Music and Premium passed 150M subscribers in Q3 2026."
     }
   ]
 }
