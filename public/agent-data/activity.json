@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261207T051921Z_1_claude",
+      "at": "2026-12-07T05:19:21Z",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "engine": "claude",
+      "kind": "code",
+      "text": "Opened PR #7: spec for full portfolio export and downgrade behaviour (docs only)."
+    },
+    {
       "id": "e_20261207T022854Z_1_claude",
       "at": "2026-12-07T02:28:54Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 2 tasks: track Features monetisation; draft a calm episode style guide for ages 2-5."
-    },
-    {
-      "id": "e_20261102T022557Z_5_claude",
-      "at": "2026-11-02T02:25:57Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: check India's synthetic-audio rule for AI tracks. Security finding covered by an open checklist task."
     }
   ]
 }
