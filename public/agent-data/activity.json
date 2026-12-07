@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261207T022854Z_1_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "1 finding: Instagram's 90-minute Features test and the three-minute reach limit on Reels."
+    },
+    {
+      "id": "e_20261207T022854Z_2_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "2 findings: YouTube singing-voice detection; lyricists in Spotify India's Top 10 Artists."
+    },
+    {
+      "id": "e_20261207T022854Z_3_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "2 findings: Pixieset niche templates; case studies in design job ads."
+    },
+    {
+      "id": "e_20261207T022854Z_4_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "1 task queued: episode master spec (under 3 min, 16:9-safe)."
+    },
+    {
+      "id": "e_20261207T022854Z_5_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "2 tasks queued: no-voice-imitation rule; lyric-led video concept."
+    },
+    {
+      "id": "e_20261207T022854Z_6_claude",
+      "at": "2026-12-07T02:28:54Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "2 tasks queued: profession templates with sidebar; guided case-study section."
+    },
+    {
       "id": "e_20261206T074432Z_3_gemini",
       "at": "2026-12-06T07:44:32Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 1 task: check India's synthetic-audio rule for AI tracks. Security finding covered by an open checklist task."
-    },
-    {
-      "id": "e_20261102T022557Z_6_claude",
-      "at": "2026-11-02T02:25:57Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: spec an AI-drafted client intake form for freelancer portfolios (CODE-SHAKTI)."
-    },
-    {
-      "id": "e_20261101T022542Z_1_claude",
-      "at": "2026-11-01T02:25:42Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 LittleLoop findings: Edits carousel editor; Recharged and Toggle-on Reels formats."
-    },
-    {
-      "id": "e_20261101T022542Z_2_claude",
-      "at": "2026-11-01T02:25:42Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: character carousel concept and a sleepy-to-recharged Reel concept."
-    },
-    {
-      "id": "e_20261101T022542Z_3_claude",
-      "at": "2026-11-01T02:25:42Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 Sunverse findings: user feed controls change discovery; free full-length visualizer tools."
-    },
-    {
-      "id": "e_20261101T022542Z_4_claude",
-      "at": "2026-11-01T02:25:42Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse tasks: train-your-feed template and a visualizer tool terms comparison."
-    },
-    {
-      "id": "e_20261101T022542Z_5_claude",
-      "at": "2026-11-01T02:25:42Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 Foliocraft finding: Squarespace adds invoice taxes, custom numbering and SMS pay links."
     }
   ]
 }

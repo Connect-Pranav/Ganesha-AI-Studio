@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-06T07:44:32Z",
+  "updatedAt": "2026-12-07T02:28:54Z",
   "tasks": [
+    {
+      "id": "t_20261207T022854Z_littleloop_1_claude",
+      "title": "Draft an episode master spec: under 3 min, with 16:9-safe framing for future compilations",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "f_20261207T022854Z_littleloop_1_claude: long Reels reportedly lose new-audience reach, and Features is widescreen. Keeps LittleLoop ready without depending on a limited beta.",
+      "sourceFindings": [
+        "f_20261207T022854Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-07T02:28:54Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261207T022854Z_sunverse_2_claude",
+      "title": "Add a no-voice-imitation rule and voice-source record to the Sunverse release checklist",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "high",
+      "reason": "f_20261207T022854Z_sunverse_2_claude: YouTube now detects AI imitations of enrolled artists' singing voices and they can request removal. Differs from the open no-AI-covers check, which covers songs, not voices.",
+      "sourceFindings": [
+        "f_20261207T022854Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-07T02:28:54Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261207T022854Z_sunverse_3_claude",
+      "title": "Draft a lyric-led video format concept for one original Sunverse track",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "f_20261207T022854Z_sunverse_3_claude: lyricists reached Spotify India's Top 10 Artists, suggesting interest in writing. Concept only; nothing is published.",
+      "sourceFindings": [
+        "f_20261207T022854Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-07T02:28:54Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261207T022854Z_foliocraft_4_claude",
+      "title": "Spec profession-named templates with a one-click sidebar navigation option",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "f_20261207T022854Z_foliocraft_4_claude: Pixieset now ships niche-specific portfolio templates and switchable side navigation.",
+      "sourceFindings": [
+        "f_20261207T022854Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-07T02:28:54Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261207T022854Z_foliocraft_5_claude",
+      "title": "Spec a guided case-study section (problem, rationale, testing, handoff)",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "f_20261207T022854Z_foliocraft_5_claude: case-study storytelling appeared in most of the design job ads sampled; low confidence because the sample is one course provider's partners.",
+      "sourceFindings": [
+        "f_20261207T022854Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-07T02:28:54Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261206T074432Z_littleloop_1",
       "title": "Draft a mindful toddler learning episode concept addressing parental fatigue",
@@ -632,7 +712,7 @@
       "agent": "ganesha_orchestrator",
       "status": "queued",
       "priority": "medium",
-      "reason": "lit1: Instagram for TV is coming to India, so episodes may be co-watched on large screens.",
+      "reason": "f_20261207T022854Z_littleloop_1_claude: Instagram for TV is coming to India, so episodes may be co-watched on large screens.",
       "sourceFindings": [
         "f_20261201T022458Z_littleloop_1_claude"
       ],
@@ -664,7 +744,7 @@
       "agent": "ganesha_orchestrator",
       "status": "queued",
       "priority": "medium",
-      "reason": "sun1: public view counts now include Co-Views, which are not qualified views, so old/new counts are not comparable.",
+      "reason": "f_20261207T022854Z_sunverse_2_claude: public view counts now include Co-Views, which are not qualified views, so old/new counts are not comparable.",
       "sourceFindings": [
         "f_20261201T022458Z_sunverse_3_claude"
       ],
@@ -680,7 +760,7 @@
       "agent": "narada_market_intelligence",
       "status": "queued",
       "priority": "low",
-      "reason": "sun2: Hype with Jewels expanded to 9 markets on 6 Nov; India not included.",
+      "reason": "f_20261207T022854Z_sunverse_3_claude: Hype with Jewels expanded to 9 markets on 6 Nov; India not included.",
       "sourceFindings": [
         "f_20261201T022458Z_sunverse_4_claude"
       ],
@@ -696,7 +776,7 @@
       "agent": "code_shakti",
       "status": "queued",
       "priority": "medium",
-      "reason": "fol1: 10Web now builds sites from social profile links; an import could shorten Foliocraft onboarding.",
+      "reason": "f_20261207T022854Z_foliocraft_4_claude: 10Web now builds sites from social profile links; an import could shorten Foliocraft onboarding.",
       "sourceFindings": [
         "f_20261201T022458Z_foliocraft_5_claude"
       ],
@@ -712,7 +792,7 @@
       "agent": "code_shakti",
       "status": "queued",
       "priority": "low",
-      "reason": "fol2: Relume added saved custom components reusable on every site (17 Nov); candidate premium feature.",
+      "reason": "f_20261207T022854Z_foliocraft_5_claude: Relume added saved custom components reusable on every site (17 Nov); candidate premium feature.",
       "sourceFindings": [
         "f_20261201T022458Z_foliocraft_6_claude"
       ],
@@ -856,7 +936,7 @@
       "agent": "ganesha_orchestrator",
       "status": "queued",
       "priority": "medium",
-      "reason": "lit1: Edits on iPad supports custom .cube LUT import, letting one saved grade keep episode colour consistent. Complements, not duplicates, the open Edits Kit task.",
+      "reason": "f_20261207T022854Z_littleloop_1_claude: Edits on iPad supports custom .cube LUT import, letting one saved grade keep episode colour consistent. Complements, not duplicates, the open Edits Kit task.",
       "sourceFindings": [
         "f_20261128T022544Z_littleloop_1_claude"
       ],
@@ -888,7 +968,7 @@
       "agent": "ganesha_orchestrator",
       "status": "queued",
       "priority": "medium",
-      "reason": "sun1: Saregama tracks AI covers/remakes and takes down or claims unlicensed ones; each release should confirm it uses no label catalogue melodies or lyrics.",
+      "reason": "f_20261207T022854Z_sunverse_2_claude: Saregama tracks AI covers/remakes and takes down or claims unlicensed ones; each release should confirm it uses no label catalogue melodies or lyrics.",
       "sourceFindings": [
         "f_20261128T022544Z_sunverse_3_claude"
       ],
@@ -904,7 +984,7 @@
       "agent": "ganesha_orchestrator",
       "status": "queued",
       "priority": "medium",
-      "reason": "sun2: IPRS-EY report says 10-12% of songs go unmatched due to poor metadata; a per-release sheet reduces lost royalties. Builds on the Nov 25 India music economy finding.",
+      "reason": "f_20261207T022854Z_sunverse_3_claude: IPRS-EY report says 10-12% of songs go unmatched due to poor metadata; a per-release sheet reduces lost royalties. Builds on the Nov 25 India music economy finding.",
       "sourceFindings": [
         "f_20261128T022544Z_sunverse_4_claude",
         "f_20261125T084609Z_sunverse_1"
@@ -921,7 +1001,7 @@
       "agent": "code_shakti",
       "status": "queued",
       "priority": "medium",
-      "reason": "fol1: Framer's MCP keeps agent edits unpublished by default and recommends branch review; Foliocraft should match that safety default. Spec only; any deploy needs approval.",
+      "reason": "f_20261207T022854Z_foliocraft_4_claude: Framer's MCP keeps agent edits unpublished by default and recommends branch review; Foliocraft should match that safety default. Spec only; any deploy needs approval.",
       "sourceFindings": [
         "f_20261128T022544Z_foliocraft_5_claude"
       ],
@@ -1196,86 +1276,6 @@
       "reason": "Edits now supports bulk caption editing and more caption styles (lit1); a single QA pass keeps on-screen words age-appropriate.",
       "sourceFindings": [
         "f_20261103T023604Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_littleloop_2_claude",
-      "title": "Draft a parent-facing 'small text zoom' episode teaser concept with original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Later lists a small-text-plus-zoom Reels format (lit2); low confidence, so draft one concept only. Posting needs owner approval.",
-      "sourceFindings": [
-        "f_20261103T023604Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_sunverse_3_claude",
-      "title": "Check Spotify Fresh Finds/RADAR India pitching steps and eligibility for Sunverse",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Spotify highlights Fresh Finds and RADAR India for independent acts (sun1); confirm eligibility and pitch timing from Spotify's own pages.",
-      "sourceFindings": [
-        "f_20261103T023604Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_sunverse_4_claude",
-      "title": "Draft a description note template explaining human creative roles and AI use",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "AI labels may affect listener perception and concealment is risky (sun2); a clear, accurate note supports honest disclosure. Draft only.",
-      "sourceFindings": [
-        "f_20261103T023604Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_foliocraft_5_claude",
-      "title": "Spec per-locale content opt-in for multilingual portfolios (premium)",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Framer shipped per-item locale include/untranslated/hide controls (fol1); spec a gradual multilingual option before any build.",
-      "sourceFindings": [
-        "f_20261103T023604Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_foliocraft_6_claude",
-      "title": "Track Squarespace Forma's launch and its portfolio-creation features",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Squarespace is restructuring around AI and has a Forma waitlist (fol2); monitor what it offers portfolio users once launched.",
-      "sourceFindings": [
-        "f_20261103T023604Z_foliocraft_6_claude"
       ],
       "requiresApproval": false,
       "createdAt": "2026-11-03T02:36:04Z",
