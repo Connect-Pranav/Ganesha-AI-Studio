@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-07T05:19:21Z",
+  "updatedAt": "2026-12-08T02:29:38Z",
   "tasks": [
+    {
+      "id": "t_20261208T022938Z_littleloop_1_claude",
+      "title": "Check outcomes of the 7 and 10 Dec Supreme Court child-safety hearings and any draft IT Rules",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: an under-18 account bar is proposed but not in force; LittleLoop needs the hearing outcomes and any treatment of parent-run accounts.",
+      "sourceFindings": [
+        "f_20261208T022938Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-08T02:29:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261208T022938Z_foliocraft_2_claude",
+      "title": "Spec a slide-style presentation view generated from a portfolio case study",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "fol1: vendor survey shows websites preferred, with about a quarter of reviewers also liking slides; a view of the same content could serve both.",
+      "sourceFindings": [
+        "f_20261208T022938Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-08T02:29:38Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261207T022854Z_littleloop_1_claude",
       "title": "Draft an episode master spec: under 3 min, with 16:9-safe framing for future compilations",
@@ -1250,38 +1282,6 @@
       "createdBy": "ganesha_orchestrator",
       "engine": "claude",
       "prUrl": "https://github.com/Connect-Pranav/Ganesha-AI-Studio/pull/7"
-    },
-    {
-      "id": "t_20261104T023002Z_foliocraft_5_claude",
-      "title": "Review Framer Harness 2 for multi-step AI workflow ideas in Foliocraft's editor",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Framer's agent now runs whole workflows in one program (fol2); assess what this means for Foliocraft's AI roadmap.",
-      "sourceFindings": [
-        "f_20261104T023002Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-04T02:30:02Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261103T023604Z_littleloop_1_claude",
-      "title": "Add a bulk caption review (spelling, simple words, placement) step to episode QA",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Edits now supports bulk caption editing and more caption styles (lit1); a single QA pass keeps on-screen words age-appropriate.",
-      "sourceFindings": [
-        "f_20261103T023604Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-03T02:36:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
     }
   ]
 }

@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-07T02:28:54Z",
+  "updatedAt": "2026-12-08T02:29:38Z",
   "findings": [
+    {
+      "id": "f_20261208T022938Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "India's Centre plans to bar under-18s from social media accounts; nothing is in force yet",
+      "insight": "The Centre told the Supreme Court it plans to amend IT Rules to stop under-18s opening accounts (Inc42, 30 Sep). Related child-safety cases were listed for 7 and 10 Dec; outcomes were not found in this run, and coverage does not address parent-run accounts. LittleLoop should keep treating parents as its account-holding audience and watch the rule text.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Will Amend IT Rules To Bar Under-18s From Social Media: Centre To SC",
+          "url": "https://inc42.com/buzz/will-amend-it-rules-to-bar-under-18s-from-social-media-centre-to-sc/",
+          "source": "Inc42",
+          "retrievedAt": "2026-12-08T02:29:00Z"
+        },
+        {
+          "title": "As petitions seek social media curbs for children, what courts said?",
+          "url": "https://www.medianama.com/2026/11/223-petitions-social-media-children-india-courts/",
+          "source": "MediaNama",
+          "retrievedAt": "2026-12-08T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-08T02:29:38Z"
+    },
+    {
+      "id": "f_20261208T022938Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "India's No. 1 Shorts song of 2026 is by a musician also 7th in creator subscriber gains",
+      "insight": "'Dil Lagana Mana Tha' by Krish and Kishore Mondal led YouTube India's 2026 Shorts songs, ranked by Shorts made with the track; Kishore Mondal Official was 7th among creators by Indian subscribers gained. This suggests, but does not prove, that a reusable song can also grow its artist's channel. Sunverse could publish Shorts from its own original hooks and track subscribers gained.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube India trends 2026: MrBeast tops creator list as FIFA, Tamil Nadu polls, IPL and GTA VI feature among trending topics",
+          "url": "https://www.businesstoday.in/amp/technology/news/story/youtube-india-trends-2026-mrbeast-tops-creator-list-as-fifa-tamil-nadu-polls-ipl-and-gta-vi-feature-among-trending-topics-571034-2026-12-03",
+          "source": "Business Today",
+          "retrievedAt": "2026-12-08T02:29:00Z"
+        },
+        {
+          "title": "Sport, cinema and GTA VI dominate YouTube India's trending topics for 2026",
+          "url": "https://t2online.in/tech/tech-news/sport--cinema-and-gta-vi-dominate-youtube-india-s-trending-topics-for-2026/2009603",
+          "source": "t2ONLINE",
+          "retrievedAt": "2026-12-08T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-08T02:29:38Z"
+    },
+    {
+      "id": "f_20261208T022938Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "UXfolio survey: 72% of design hiring reviewers prefer a portfolio website; 26% like slides",
+      "insight": "UXfolio's 2026 report (100+ hiring decision-makers, no exact date) found 72% prefer a portfolio website, versus 30% Figma prototypes, 27% PDFs and 26% slides; 71% said no AI is used in portfolio review. UXfolio sells a portfolio builder, so treat it as vendor data. Foliocraft could lead with the website and offer a slide-style presentation view of case studies.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "State of UX Portfolios 2026 Report",
+          "url": "https://uxfol.io/state-of-ux-portfolios-2026",
+          "source": "UXfolio",
+          "retrievedAt": "2026-12-08T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-08T02:29:38Z"
+    },
     {
       "id": "f_20261207T022854Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1105,66 +1171,6 @@
           "url": "https://betanews.com/article/instagram-ai-age-checks/",
           "source": "BetaNews",
           "retrievedAt": "2026-11-28T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-28T02:25:44Z"
-    },
-    {
-      "id": "f_20261128T022544Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Saregama tracks AI covers and remakes, licensing or removing them; adds safeguards to deals",
-      "insight": "Saregama's MD told analysts the label sees AI as a cost and speed opportunity but will act on unlicensed use: it tracks AI covers/remakes and either acquires rights or gets them taken down, and new digital licences add anti-dilution and fraud safeguards. Sunverse should avoid AI covers of label catalogue and keep its releases fully original.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Saregama sees AI boosting efficiency, but vows action against unlicensed use of its music",
-          "url": "https://theprint.in/feature/saregama-sees-ai-boosting-efficiency-but-vows-action-against-unlicensed-use-of-its-music/3097224/",
-          "source": "ThePrint (PTI)",
-          "retrievedAt": "2026-11-28T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-28T02:25:44Z"
-    },
-    {
-      "id": "f_20261128T022544Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "IPRS-EY report: weak metadata leaves 10-12% of songs unmatched for royalties in India",
-      "insight": "The IPRS and EY creator economy report (covered Nov 17) says 10-12% of songs go unmatched due to inadequate metadata and flags a draft DPIIT proposal for a mandatory AI-training royalty framework still under consultation. Sunverse should fill complete writer, composer and ISRC metadata on every release and register works with its collecting society.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "From royalty gaps to AI risks: India's music industry flags key challenges facing creators",
-          "url": "https://www.exchange4media.com/marketing-news/from-royalty-gaps-to-ai-risks-indias-music-industry-flags-key-challenges-facing-creators-160363.html",
-          "source": "exchange4media",
-          "retrievedAt": "2026-11-28T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-28T02:25:44Z"
-    },
-    {
-      "id": "f_20261128T022544Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer's official MCP lets outside AI agents edit sites; nothing goes live until publish",
-      "insight": "Framer's remote MCP (reported Oct 22) lets agents like Claude or Cursor edit pages, CMS and SEO with the account's permissions; changes stay unpublished by default, the agent publishes only when asked, and branch review is recommended. Localization is unsupported at launch. Foliocraft could offer a similar agent-edit mode that always lands on a reviewable draft.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Framer Launches Official MCP Server, Letting Outside AI Agents Build and Edit Websites",
-          "url": "https://agilebrandguide.com/framer-launches-official-mcp-server-letting-outside-ai-agents-build-and-edit-websites/",
-          "source": "The Agile Brand Guide",
-          "retrievedAt": "2026-11-28T02:25:00Z"
-        },
-        {
-          "title": "How to connect Claude, Cursor, Grok Bot and more to Framer with MCP",
-          "url": "https://www.framer.com/blog/how-to-connect-claude-cursor-grok-bot-and-more-to-framer-with-mcp/",
-          "source": "Framer",
-          "retrievedAt": "2026-11-28T02:25:00Z"
         }
       ],
       "agent": "narada_market_intelligence",

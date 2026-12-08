@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261208T022938Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-08T02:22:38Z",
+      "finishedAt": "2026-12-08T02:29:38Z",
+      "status": "success",
+      "summary": "3 findings: LittleLoop 1, Sunverse 1, Foliocraft 1. Framer, Wix and Webflow update pages could not be opened."
+    },
+    {
+      "id": "run_20261208T022938Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-08T02:29:00Z",
+      "finishedAt": "2026-12-08T02:29:38Z",
+      "status": "success",
+      "summary": "2 tasks: LittleLoop 1, Foliocraft 1. Sunverse 0 (already covered). Kept small: the 80-task cap would otherwise drop the task under review (PR #7)."
+    },
+    {
       "id": "run_20261207T083155Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -943,24 +961,6 @@
       "status": "failed",
       "summary": "0 findings across 3 brands",
       "error": "LittleLoop: This operation was aborted | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
-    },
-    {
-      "id": "run_20261102T051949Z_code_claude_1",
-      "agent": "code_shakti",
-      "engine": "claude",
-      "startedAt": "2026-11-02T05:19:49Z",
-      "finishedAt": "2026-11-02T05:19:49Z",
-      "status": "success",
-      "summary": "Opened PR #4 (spec: Foliocraft portfolio SEO health check) for t_20261026T023211Z_foliocraft_6_claude; npm run build passed."
-    },
-    {
-      "id": "run_20261102T022557Z_narada_claude_1",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "startedAt": "2026-11-02T02:25:57Z",
-      "finishedAt": "2026-11-02T02:25:57Z",
-      "status": "success",
-      "summary": "5 findings: littleloop 2, sunverse 2, foliocraft 1"
     }
   ]
 }
