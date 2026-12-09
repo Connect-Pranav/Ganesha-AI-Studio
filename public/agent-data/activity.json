@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "id": "e_20261209T113723Z_1_gemini",
+      "at": "2026-12-09T11:37:23Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Sunverse from 18 sources"
+    },
+    {
+      "id": "e_20261209T113901Z_2_gemini",
+      "at": "2026-12-09T11:39:01Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "0 new findings for Foliocraft from 15 sources"
+    },
+    {
       "id": "e_20261209T022905Z_1_claude",
       "at": "2026-12-09T02:29:05Z",
       "brand": "littleloop",
@@ -881,24 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — rival portfolios go offline on own domain when unpaid; Framer agent Harness 2."
-    },
-    {
-      "id": "e_20261104T023002Z_4_claude",
-      "at": "2026-11-04T02:30:02Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 tasks: audio clearance check and an autumn calm teaser concept."
-    },
-    {
-      "id": "e_20261104T023002Z_5_claude",
-      "at": "2026-11-04T02:30:02Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: check Replace song AI tracks in India. Distributor AI-remix task already open."
     }
   ]
 }
