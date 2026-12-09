@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-08T02:29:38Z",
+  "updatedAt": "2026-12-09T02:29:05Z",
   "findings": [
+    {
+      "id": "f_20261209T022905Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram stops recommending unlabelled realistic AI posts; animation is exempt (2 Dec)",
+      "insight": "Since 2 Dec, realistic AI posts without a label reach followers only. Two reports say cartoons and animation need no label, so LittleLoop episodes should be unaffected. Highly realistic 3D is unclear. Keep the style plainly animated, label any realistic AI scene or voice, and request a review if a post is wrongly flagged.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram Stops Recommending Unlabelled Realistic AI Posts",
+          "url": "https://www.thekeyword.co/news/instagram-ai-label-recommendations",
+          "source": "The Keyword",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        },
+        {
+          "title": "Instagram AI Label: Skip It and Your Reels Lose Reach",
+          "url": "https://www.geekman.in/instagram-ai-label/",
+          "source": "Geekman",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-09T02:29:05Z"
+    },
+    {
+      "id": "f_20261209T022905Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Big Shot Pictures buys 212 YouTube channels and 18 preschool properties from Amuse (8 Dec)",
+      "insight": "TheWrap reports the bundle draws about 250 million views a month; the price was not disclosed. Preschool buyers are consolidating owned characters and channels. LittleLoop could keep recurring original characters and clear ownership records for every episode.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Brian Robbins' Big Shot Pictures Adds Over 200 YouTube Channels From Amuse Animation",
+          "url": "https://thewrap.com/industry-news/business/brian-robbins-big-shot-pictures-amuse-animation-youtube-channel-acquisition",
+          "source": "TheWrap",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-09T02:29:05Z"
+    },
+    {
+      "id": "f_20261209T022905Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube is testing a $20 payout minimum, down from $100, for some creators in India",
+      "insight": "Reported 28 Oct and still listed in a tracker read today: a random group of Partner Program creators in the US, India and Indonesia can be paid from $20. If Sunverse is in the Partner Program, check its AdSense payment threshold; the owner should approve any change. No end date was given.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube tests reduced payout thresholds to aid creators in developing economies",
+          "url": "https://www.tubefilter.com/2026/10/28/youtube-partner-program-lower-payout-threshold-test/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        },
+        {
+          "title": "2026 YouTube updates, news, and features",
+          "url": "https://socialbee.com/blog/youtube-updates-news-features/",
+          "source": "SocialBee",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-09T02:29:05Z"
+    },
+    {
+      "id": "f_20261209T022905Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Webflow for Slack is generally available, with form-submission alerts (2 Dec)",
+      "insight": "The app is free to install and posts form submissions to Slack; site edits through Webflow's agent use AI credits. Foliocraft could include a Slack alert for new portfolio enquiries in its already planned form automations, keeping alerts separate from any metered AI editing.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Latest updates and features",
+          "url": "https://webflow.com/updates",
+          "source": "Webflow",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        },
+        {
+          "title": "Webflow Release Notes - December 2026",
+          "url": "https://releasebot.io/updates/webflow",
+          "source": "Releasebot",
+          "retrievedAt": "2026-12-09T02:29:05Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-09T02:29:05Z"
+    },
     {
       "id": "f_20261208T022938Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1104,78 +1194,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-11-29T02:25:25Z"
-    },
-    {
-      "id": "f_20261129T022525Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Believe licenses Spotify's AI remix/cover tool with a two-step artist opt-in",
-      "insight": "Believe and TuneCore artists can opt in to Spotify's upcoming AI remix and cover tool and earn royalties on fan-made versions; consent is two-step and payout terms and India availability are not yet disclosed. Relevant if Sunverse distributes via Believe or TuneCore.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Believe-Spotify deal could open new revenue opportunities for Indian independent artists",
-          "url": "https://www.musicplus.in/believe-spotify-deal-could-open-new-revenue-opportunities-for-indian-independent-artists/",
-          "source": "Music Plus",
-          "retrievedAt": "2026-11-29T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-29T02:25:25Z"
-    },
-    {
-      "id": "f_20261129T022525Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Big builders skipped Black Friday; budget AI builders sold long prepaid terms",
-      "insight": "A deal check on Nov 26 found no Black Friday offers on Wix, Squarespace, Webflow or Framer pricing pages, while budget AI builders cut intro prices on multi-year prepaid terms that renew much higher. Foliocraft can compete on transparent renewal pricing rather than deep intro discounts.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "AI Black Friday Deals 2026: Which AI Tools Are Actually on Sale",
-          "url": "https://wpos.ai/blog/ai-black-friday-deals/",
-          "source": "WPOS",
-          "retrievedAt": "2026-11-29T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-29T02:25:25Z"
-    },
-    {
-      "id": "f_20261128T022544Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram's Edits editor reaches iPad with custom LUTs and background captions (Nov 23)",
-      "insight": "Edits now runs on iPad, shortly after its Mac release, with pre-import trimming, background caption generation and custom .cube LUT import (in Labs). LittleLoop could save one LUT for its episode palette so colour stays consistent across Reels, and use the larger canvas for caption and safe-zone review before posting.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram's Edits lands on iPad with a larger canvas, and a native Threads app is rolling out soon",
-          "url": "https://www.digitaltrends.com/social-media/instagrams-edits-app-is-now-on-ipad-and-it-gives-you-a-larger-canvas-to-edit-on-the-go/",
-          "source": "Digital Trends",
-          "retrievedAt": "2026-11-28T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-28T02:25:44Z"
-    },
-    {
-      "id": "f_20261128T022544Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Meta extends AI age estimation on Instagram worldwide, moving suspected teens to Teen Accounts",
-      "insight": "Meta said on Nov 9 that AI age estimation now applies to Instagram users globally; accounts judged to be teens are placed in Teen Accounts even with an adult birthday. LittleLoop's real viewers reach it through parents' accounts, so captions and hooks should speak to parents, and reach assumptions should be rechecked rather than assumed.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Instagram takes AI age checks global to catch teens using adult birthdays",
-          "url": "https://betanews.com/article/instagram-ai-age-checks/",
-          "source": "BetaNews",
-          "retrievedAt": "2026-11-28T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-28T02:25:44Z"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "runs": [
     {
+      "id": "run_20261209T022905Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-09T02:22:38Z",
+      "finishedAt": "2026-12-09T02:29:05Z",
+      "status": "success",
+      "summary": "4 findings: LittleLoop 2, Sunverse 1, Foliocraft 1. Some pages were read from stored copies; Variety and Symphonic could not be opened."
+    },
+    {
+      "id": "run_20261209T022905Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-09T02:29:05Z",
+      "finishedAt": "2026-12-09T02:29:05Z",
+      "status": "partial",
+      "summary": "0 tasks planned for all 3 brands.",
+      "error": "tasks.json is at its 80-task cap with the in-review PR #7 task oldest, so any new task would remove it. Close out finished or stale tasks, or raise the cap, to resume planning."
+    },
+    {
       "id": "run_20261208T110108Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -943,24 +962,6 @@
       "status": "failed",
       "summary": "0 findings across 3 brands",
       "error": "LittleLoop: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
-    },
-    {
-      "id": "run_20261103T023604Z_narada_claude_1",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "startedAt": "2026-11-03T02:23:06Z",
-      "finishedAt": "2026-11-03T02:36:04Z",
-      "status": "success",
-      "summary": "6 findings across 3 brands (2 each)"
-    },
-    {
-      "id": "run_20261103T023604Z_ganesha_claude_2",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "startedAt": "2026-11-03T02:23:06Z",
-      "finishedAt": "2026-11-03T02:36:04Z",
-      "status": "success",
-      "summary": "6 tasks planned across 3 brands (2 each), no duplicates of open tasks"
     }
   ]
 }
