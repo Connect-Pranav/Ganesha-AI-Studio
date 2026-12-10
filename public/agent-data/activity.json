@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261210T022435Z_1_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram for TV reaches India; low-cost AI kids' video studio (vendor claims)."
+    },
+    {
+      "id": "e_20261210T022435Z_2_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Amazon Music India regional/indie results; no India date yet for YouTube's AI royalty cut."
+    },
+    {
+      "id": "e_20261210T022435Z_3_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Wix SEO page suggestions and Wixel social Reels/Stories (2 Dec)."
+    },
+    {
+      "id": "e_20261210T022435Z_4_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 2 research tasks — Instagram for TV display check and ReadKidz terms review."
+    },
+    {
+      "id": "e_20261210T022435Z_5_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 2 tasks — Amazon Music playlist pitch (approval required) and human-contribution log."
+    },
+    {
+      "id": "e_20261210T022435Z_6_claude",
+      "at": "2026-12-10T02:24:35Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 2 code specs — missing-page SEO check and portfolio share kit."
+    },
+    {
       "id": "e_20261209T113723Z_1_gemini",
       "at": "2026-12-09T11:37:23Z",
       "brand": "sunverse",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — Cubase 16 vocal synthesis (Nov 4); unconfirmed YouTube 'Tamba' social code."
-    },
-    {
-      "id": "e_20261105T023105Z_4_claude",
-      "at": "2026-11-05T02:31:05Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA: 2 research tasks queued — Omnivocal commercial terms, track Tamba."
-    },
-    {
-      "id": "e_20261105T023105Z_5_claude",
-      "at": "2026-11-05T02:31:05Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Wix Studio Two React export; Squarespace client-shareable drafts."
-    },
-    {
-      "id": "e_20261105T023105Z_6_claude",
-      "at": "2026-11-05T02:31:05Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA: 2 tasks queued — spec draft review link (CODE-SHAKTI), compare Wix export."
-    },
-    {
-      "id": "e_20261104T023002Z_1_claude",
-      "at": "2026-11-04T02:30:02Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — calm and autumn Reels formats trending in early November; audio clearance varies."
-    },
-    {
-      "id": "e_20261104T023002Z_2_claude",
-      "at": "2026-11-04T02:30:02Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — YouTube AI replacement tracks expand outside US; Believe-Spotify AI remix opt-in deal."
-    },
-    {
-      "id": "e_20261104T023002Z_3_claude",
-      "at": "2026-11-04T02:30:02Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — rival portfolios go offline on own domain when unpaid; Framer agent Harness 2."
     }
   ]
 }

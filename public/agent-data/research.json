@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-09T11:39:01Z",
+  "updatedAt": "2026-12-10T02:24:35Z",
   "findings": [
+    {
+      "id": "f_20261210T022435Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram for TV expands to India on Apple TV, Fire TV and Google TV (8 Dec)",
+      "insight": "Reels now autoplay on supported TVs in India in interest-based channels, with widescreen horizontal Reels and phone casting; the TV app follows general-audience 13+ standards and is built for shared viewing. LittleLoop episodes may be watched by families on a big screen, so check legibility and framing on TV.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram wants your TV screen next: Reels are coming to India on Apple TV, Fire TV and more",
+          "url": "https://www.businesstoday.in/technology/news/story/instagram-wants-your-tv-screen-next-reels-are-coming-to-india-on-apple-tv-fire-tv-and-more-572094-2026-12-09",
+          "source": "Business Today",
+          "retrievedAt": "2026-12-10T02:18:00Z"
+        },
+        {
+          "title": "Instagram is Bringing Short Videos to More Living Rooms",
+          "url": "https://www.analyticsinsight.net/news/instagram-is-bringing-short-videos-to-more-living-rooms",
+          "source": "Analytics Insight",
+          "retrievedAt": "2026-12-10T02:18:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
+    {
+      "id": "f_20261210T022435Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "ReadKidz pitches a low-cost AI studio for kids' music videos and 9:16 cartoons (8 Dec)",
+      "insight": "A company press release describes AI-generated kids' songs in 25 languages, reusable multi-view character sheets and 9:16 cartoon output from a $10/month plan. Cheap AI tools lower the barrier for rival kids' channels; LittleLoop should differentiate on locked original characters and human safety review. Claims are the vendor's own.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Readkidz Expands All-In-One AI Studio For Kids' Music Videos And Cartoons",
+          "url": "https://menafn.com/1112082225/Readkidz-Expands-All-In-One-AI-Studio-For-Kids-Music-Videos-And-Cartoons",
+          "source": "MENAFN (EIN Presswire press release)",
+          "retrievedAt": "2026-12-10T02:21:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
+    {
+      "id": "f_20261210T022435Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Amazon Music India 2026: Malayalam top regional scene; three indie singles in top 20",
+      "insight": "Amazon Music's Delivered 2026 named Malayalam the strongest regional scene by engagement and placed self-released and independent singles (Khat, Udi Udi, Pavazha Malli) in its 20 most-streamed songs, alongside 15 language-edition Best of 2026 playlists. Sunverse could target language-specific editorial playlists beyond Spotify and YouTube.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Amazon Music Delivered 2026: Regional sounds, indie hits reshape India's streaming landscape",
+          "url": "https://www.medianews4u.com/amazon-music-delivered-2026-regional-sounds-indie-hits-reshape-indias-streaming-landscape/",
+          "source": "MediaNews4U",
+          "retrievedAt": "2026-12-10T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
+    {
+      "id": "f_20261210T022435Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "No India date or detection method yet for YouTube's fully-AI royalty cut (as of 6 Dec)",
+      "insight": "IBTimes India reports YouTube has not set an India implementation date or explained how it decides a track is fully AI-generated; human-led songs using AI for arrangement are not automatically excluded from subscription payouts. Sunverse should keep records of human contributions per track until criteria are published.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube AI music monetisation rules: Will Indian music creators lose royalties? What changes for AI-generated songs",
+          "url": "https://www.ibtimes.co.in/youtube-ai-music-monetisation-rules-will-indian-music-creators-lose-royalties-what-changes-908953",
+          "source": "IBTimes India",
+          "retrievedAt": "2026-12-10T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
+    {
+      "id": "f_20261210T022435Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Wix SEO panel now suggests missing pages and builds them in one click (2 Dec)",
+      "insight": "Wix's Growth Opportunities tool proposes pages a site lacks, explains why each could bring traffic, and creates them with its AI assistant. Foliocraft could offer a premium SEO check that suggests portfolio pages (services, about, case studies) that users are missing.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Wix Updates",
+          "url": "https://www.wix.com/updates",
+          "source": "Wix",
+          "retrievedAt": "2026-12-10T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
+    {
+      "id": "f_20261210T022435Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Wix's Wixel now creates brand-styled Reels and Stories and posts them (2 Dec)",
+      "insight": "Wix added a feature that generates on-trend Stories and Reels in a site's brand style and posts them to linked social accounts. Foliocraft could offer a premium share kit that turns a portfolio project into social-ready assets, with posting left to the user's explicit approval.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Wix Updates",
+          "url": "https://www.wix.com/updates",
+          "source": "Wix",
+          "retrievedAt": "2026-12-10T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-10T02:24:35Z"
+    },
     {
       "id": "f_20261209T113723Z_sunverse_1",
       "brand": "sunverse",
@@ -1086,114 +1200,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261201T022458Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Relume adds custom components saved to a library for reuse on every site (17 Nov)",
-      "insight": "Relume's 17 Nov update lets users build their own components, save them to a library and reuse them across sites, with export to Figma, Webflow or code. For Foliocraft, letting users save a custom section once and reuse it across their portfolios is a candidate premium feature.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "What's New — Relume AI Website Builder Updates",
-          "url": "https://www.relume.ai/whats-new",
-          "source": "Relume",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261130T022423Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram adds a tool for creators to find copied Reels and block them or add credit",
-      "insight": "Instagram now detects copies of a creator's Reels, including AI-edited ones, and lets the creator block them or require credit. Original animated episodes are easy to re-upload, so LittleLoop should check this tool after each post and keep a dated record of originals to support claims.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout (Matt Navarra)",
-          "retrievedAt": "2026-11-30T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-30T02:24:23Z"
-    },
-    {
-      "id": "f_20261130T022423Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Instagram is testing carousels of up to 30 slides, up from 20",
-      "insight": "A test raises the carousel limit from 20 to 30 photos and videos. If it reaches LittleLoop's account, longer swipe-through formats (episode storyboards, character galleries) become possible. Still a test, so treat as unconfirmed until it appears in the app.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout (Matt Navarra)",
-          "retrievedAt": "2026-11-30T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-30T02:24:23Z"
-    },
-    {
-      "id": "f_20261130T022423Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "TIDAL will remove fully AI-generated tracks from 9 Dec and reject new ones; AI-assisted allowed",
-      "insight": "TIDAL's updated AI policy removes wholly AI-generated music and blocks new uploads of it, while still accepting tracks made with AI assistance. Sunverse should document the human contribution (composition, lyrics, vocals, mixing) on every release so tracks are not classed as fully AI-generated on stricter platforms.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "TIDAL bans AI-generated music",
-          "url": "https://djmag.com/news/tidal-bans-ai-generated-music",
-          "source": "DJ Mag",
-          "retrievedAt": "2026-11-30T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-30T02:24:23Z"
-    },
-    {
-      "id": "f_20261130T022423Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube's AI music tool expanded globally, but its tracks are licensed for YouTube use only",
-      "insight": "YouTube's AI music generator now works outside the EEA and avoids copyright claims, but generated tracks carry a YouTube-only licence and the tool is desktop-only. Sunverse should not use these tracks in releases distributed to other streaming services.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube's global AI music tool solves copyright claims but locks creators into platform-only use",
-          "url": "https://socialday.live/features/youtubes-global-ai-music-tool-solves-copyright-claims-but-locks-creators-into",
-          "source": "SocialDay",
-          "retrievedAt": "2026-11-30T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-30T02:24:23Z"
-    },
-    {
-      "id": "f_20261130T022423Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "AI builders now split manual vs agentic modes and bill AI use with credits",
-      "insight": "A November-updated builder roundup notes Hostinger renamed its builder Hostinger AI Builder with separate manual and agentic modes, and calls out credit-based billing at Hostinger and 10Web. Foliocraft could consider metering premium AI features by credits rather than unlimited use; verify on vendor pages before pricing.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "10 Best AI Website Builders (November 2026)",
-          "url": "https://www.unite.ai/best-ai-website-builders/",
-          "source": "Unite.AI",
-          "retrievedAt": "2026-11-30T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-11-30T02:24:23Z"
     }
   ]
 }
