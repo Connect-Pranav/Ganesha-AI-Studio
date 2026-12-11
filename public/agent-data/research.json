@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-11T02:35:03Z",
+  "updatedAt": "2026-12-11T15:17:36Z",
   "findings": [
+    {
+      "id": "f_20261211T151713Z_sunverse_1",
+      "brand": "sunverse",
+      "title": "YouTube Music Hits 150M Subscribers and $8B Payout",
+      "insight": "With YouTube Music reaching 150 million subscribers, an $8 billion payout pool, and higher subscription prices, Sunverse should optimize its release strategy on YouTube Music to capture growing streaming royalties and premium tier payouts.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube Music Statistics: 150 Million Subscribers, an $8 Billion Payout and Higher Prices - SQ Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUb0RXeXNtZVBvMC01QmlQVGFDY0oyMWVnYmRaWnRwS3BwNUtXOHI0NXhubEVsTWdGcG44bE1JZlRuZjVTOFY1Z3RFNWQwRVJfbjdzTjcwY01YS0NsRDhv?oc=5",
+          "source": "SQ Magazine",
+          "retrievedAt": "2026-12-11T15:16:48Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-11T15:17:13Z"
+    },
+    {
+      "id": "f_20261211T151713Z_sunverse_2",
+      "brand": "sunverse",
+      "title": "Tidal Bans AI Music and Removes 27 Million Tracks",
+      "insight": "Tidal's decision to ban AI-generated music and purge 27 million synthetic songs confirms an industry-wide pivot toward protecting human artists. Sunverse should emphasize its genuine human production and acoustic credits across digital distribution channels to safeguard catalog positioning.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Tidal Announces Ban on AI-Generated Music, 27 Million Tracks to Be Removed From Platform - TechStory",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbk9nN0hlak4waE5zRzAtbXRSRnFpVGIwLWxpbjlZTVNibWpiakxXMWNabURjd01sTHY0dkF6c1R3VDVleTZvc0p1QkJqNEFoMkRtbVhKQjdOWFlHaEQtQU12dHI0cm1BX2F5UXB4MHcxcmhwVmVLNGp5ZXBickFqRGVGMlZzY2Z0S2FYMFlhcnNkZk9PSEd4eVo2NWZBcGx5c3RILWxpR2R0YWVIUHc?oc=5",
+          "source": "TechStory",
+          "retrievedAt": "2026-12-11T15:16:48Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-11T15:17:13Z"
+    },
     {
       "id": "f_20261211T023503Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1164,42 +1200,6 @@
           "title": "Spotify doubles down on artist-first music in India as Indian creators' royalties climb",
           "url": "https://www.varindia.com/news/Spotify-doubles-down-on-artist-first-music-in-India-as-Indian-creators%E2%80%99-royalties-climb",
           "source": "VARINDIA",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-02T02:30:04Z"
-    },
-    {
-      "id": "f_20261202T023004Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Framer raises free bandwidth to 5 GB, adds Automations, drops 0 content-editor seat",
-      "insight": "Pricing-page tracking (24-28 Nov) shows Framer's free plan bandwidth up from 1 GB to 5 GB, a new Automations feature with tiered limits (Free 1, Basic 3, Pro 10), and the 0 Pro content-editor seat removed. Foliocraft should benchmark its free-tier limits and consider automations as a premium lever.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer drops Content editor seat, adds Automations, boosts free bandwidth 5x — Nov 30, 2026",
-          "url": "https://pricingsaas.com/companies/framer/diffs/2026W49",
-          "source": "PricingSaaS Pulse",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-02T02:30:04Z"
-    },
-    {
-      "id": "f_20261202T023004Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Webflow launches EU Hosting with site data stored at rest in the EU (17 Nov)",
-      "insight": "Webflow's EU Hosting runs as a separate deployment with its own login and APIs, and it added a WAF to newer Scale/Enterprise plans on 18 Nov. Data residency is becoming a plan differentiator; Foliocraft should check what region its hosting stores portfolio data in before targeting EU users.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Latest updates and features",
-          "url": "https://webflow.com/updates",
-          "source": "Webflow",
           "retrievedAt": "2026-12-02T02:40:00Z"
         }
       ],

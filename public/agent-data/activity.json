@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261211T151713Z_1_gemini",
+      "at": "2026-12-11T15:17:13Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Sunverse from 17 sources"
+    },
+    {
       "id": "e_20261211T023503Z_1_claude",
       "at": "2026-12-11T02:35:03Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "gemini",
       "kind": "task",
       "text": "Planned 2 task(s) for Sunverse"
-    },
-    {
-      "id": "e_20261117T080150Z_6_gemini",
-      "at": "2026-11-17T08:01:50Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "kind": "task",
-      "text": "Planned 2 task(s) for Foliocraft"
     }
   ]
 }
