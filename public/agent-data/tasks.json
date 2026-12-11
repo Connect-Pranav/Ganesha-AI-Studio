@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-10T02:24:35Z",
+  "updatedAt": "2026-12-11T02:35:03Z",
   "tasks": [
+    {
+      "id": "t_20261211T023503Z_littleloop_1_claude",
+      "title": "Draft a 'give me a sign' winter Reel concept for a LittleLoop character, original audio",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Format trending 2-10 Dec per lit1; many trending songs may be unusable on business accounts, so use original audio.",
+      "sourceFindings": [
+        "f_20261211T023503Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261211T023503Z_littleloop_2_claude",
+      "title": "Draft a 'let's make it' paper-craft episode concept with no unsafe tools",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Netflix's preschool slate keeps renewing hands-on making themes (lit2); test whether a craft episode suits LittleLoop.",
+      "sourceFindings": [
+        "f_20261211T023503Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261211T023503Z_sunverse_3_claude",
+      "title": "Confirm with the distributor that no Sunverse release uses Vevo, and check OAC status",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Vevo winds down in Q1 2027 with reported Feb/Mar 2027 deadlines (sun1); check exposure and Official Artist Channel eligibility.",
+      "sourceFindings": [
+        "f_20261211T023503Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261211T023503Z_sunverse_4_claude",
+      "title": "Add an upload-control line (title, thumbnail, schedule owner) to the release checklist",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "WallMag advises agreeing who controls each upload before announcing a release (sun1).",
+      "sourceFindings": [
+        "f_20261211T023503Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261211T023503Z_sunverse_5_claude",
+      "title": "Track whether YouTube publishes criteria for low-quality AI music in recommendations",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "YouTube says recommendations will favour human-made music but gave no criteria or date (sun2).",
+      "sourceFindings": [
+        "f_20261211T023503Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261211T023503Z_foliocraft_6_claude",
+      "title": "Spec account-level style rules the AI editor applies across all of a user's portfolios",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Framer Workspace Skills (fol1) share brand rules with its agent across projects; a comparable premium feature for Foliocraft.",
+      "sourceFindings": [
+        "f_20261211T023503Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-11T02:35:03Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261210T022435Z_littleloop_1_claude",
       "title": "Check Instagram for TV availability in India and how LittleLoop Reels display on it",
@@ -1185,102 +1281,6 @@
       "createdAt": "2026-11-17T08:01:50Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "gemini"
-    },
-    {
-      "id": "t_20261117T080150Z_foliocraft_4",
-      "title": "Spec a developer portfolio template featuring GitHub embeds and live demos",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Surging demand for developer portfolios creates an opportunity to convert tech talent via dedicated templates supporting GitHub repositories and project demos.",
-      "sourceFindings": [
-        "f_20261117T080105Z_foliocraft_4"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-17T08:01:50Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261117T080150Z_foliocraft_5",
-      "title": "Audit Foliocraft onboarding flow friction against ease-of-use benchmarks",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Ease of use remains the top selection factor in website builder roundups, necessitating a review of Foliocraft's onboarding and editing steps.",
-      "sourceFindings": [
-        "f_20261117T080105Z_foliocraft_5"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-17T08:01:50Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261105T023105Z_littleloop_1_claude",
-      "title": "Track Instagram's Reels Series rollout and whether it can group LittleLoop seasons",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Series is reported in development, not live (lit1); confirms if it replaces removed linked Reels.",
-      "sourceFindings": [
-        "f_20261105T023105Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-05T02:31:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261105T023105Z_littleloop_2_claude",
-      "title": "Check if 'Use as reference' is on LittleLoop's account and fits animation timing tests",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "iOS-only reference recording tool (lit2); verify availability and usefulness for timing reference takes.",
-      "sourceFindings": [
-        "f_20261105T023105Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-05T02:31:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261105T023105Z_sunverse_3_claude",
-      "title": "Check Cubase 16 Omnivocal voicebank terms for commercial release use",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "New vocal synthesis could speed guide vocals (sun1); terms must allow commercial use. Research only, no purchase.",
-      "sourceFindings": [
-        "f_20261105T023105Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-05T02:31:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261105T023105Z_sunverse_4_claude",
-      "title": "Track whether YouTube's 'Tamba' social features launch and support fan messaging",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Unconfirmed code findings only (sun2); revisit if YouTube confirms.",
-      "sourceFindings": [
-        "f_20261105T023105Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-05T02:31:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
     }
   ]
 }

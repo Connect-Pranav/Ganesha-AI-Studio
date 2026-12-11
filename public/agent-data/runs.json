@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261211T023503Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-11T02:22:45Z",
+      "finishedAt": "2026-12-11T02:35:03Z",
+      "status": "success",
+      "summary": "5 findings: littleloop 2, sunverse 2, foliocraft 1"
+    },
+    {
+      "id": "run_20261211T023503Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-11T02:22:45Z",
+      "finishedAt": "2026-12-11T02:35:03Z",
+      "status": "success",
+      "summary": "6 tasks queued: littleloop 2, sunverse 3, foliocraft 1"
+    },
+    {
       "id": "run_20261210T143342Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -944,24 +962,6 @@
       "status": "failed",
       "summary": "0 findings across 3 brands",
       "error": "LittleLoop: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota ex"
-    },
-    {
-      "id": "run_20261105T023105Z_narada_claude_1",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "startedAt": "2026-11-05T02:22:49Z",
-      "finishedAt": "2026-11-05T02:31:05Z",
-      "status": "success",
-      "summary": "6 findings across 3 brands (2 each)"
-    },
-    {
-      "id": "run_20261105T023105Z_ganesha_claude_2",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "startedAt": "2026-11-05T02:30:00Z",
-      "finishedAt": "2026-11-05T02:31:05Z",
-      "status": "success",
-      "summary": "6 tasks planned across 3 brands"
     }
   ]
 }

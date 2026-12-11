@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-10T02:24:35Z",
+  "updatedAt": "2026-12-11T02:35:03Z",
   "findings": [
+    {
+      "id": "f_20261211T023503Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "'Give me a sign' Reels format: ask for a sign, then reveal the answer on screen (2-10 Dec)",
+      "insight": "SocialPilot's 2-10 Dec trend list includes a simple template: a character asks for a sign and the answer appears on screen. It is easy to animate as a 10-15s winter gag. The same list warns many trending songs may be unusable on business accounts, so LittleLoop should use the format with its own original audio.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Instagram Reels Trends: Trending Audio and Songs This Week",
+          "url": "https://www.socialpilot.co/es/blog/instagram-reels-trends",
+          "source": "SocialPilot",
+          "retrievedAt": "2026-12-11T01:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-11T02:35:03Z"
+    },
+    {
+      "id": "f_20261211T023503Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Netflix's 7 Dec kids slate leans on hands-on making, nature and holiday preschool shorts",
+      "insight": "Netflix's kids slate adds more Gabby's Dollhouse 'Makers and Bakers' episodes, a third Puffin Rock season and holiday shorts. Making-things and gentle nature themes keep getting renewed for preschoolers. LittleLoop could test a short 'let's make it' episode built on safe paper-craft play. This is one slate, not audience data.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Netflix Kids Unveils 'Eddie and the Beanstalk' Animated Movie, 'Steps' & 'Sing' Spinoffs, 'Motel Transylvania' and More",
+          "url": "https://www.animationmagazine.net/2026/12/netflix-kids-unveils-eddie-and-the-beanstalk-animated-movie-steps-sing-spinoffs-motel-transylvania-and-more/",
+          "source": "Animation Magazine",
+          "retrievedAt": "2026-12-10T21:38:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-11T02:35:03Z"
+    },
+    {
+      "id": "f_20261211T023503Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Vevo winds down in Q1 2027; videos move to artists' official YouTube channels (8 Dec)",
+      "insight": "Vevo will phase out operations through Q1 2027, and artists' videos stay on their official YouTube channels. WallMag cites YouTube guidance with deadlines of 12 Feb and 12 Mar 2027. Sunverse should confirm with its distributor that no release sits on Vevo and ask about Official Artist Channel status.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Music video network Vevo to wind down operations in 2027",
+          "url": "https://www.musicweek.com/digital/read/music-video-network-vevo-to-wind-down-operations-in-2027/095695",
+          "source": "Music Week",
+          "retrievedAt": "2026-12-11T02:35:00Z"
+        },
+        {
+          "title": "Vevo shutdown in 2027: what Indian indie musicians should check before the handover",
+          "url": "https://magazine.wallmag.io/vevo-shutdown-2027-indian-independent-musicians-youtube/",
+          "source": "WallMag",
+          "retrievedAt": "2026-12-10T14:54:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-11T02:35:03Z"
+    },
+    {
+      "id": "f_20261211T023503Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube says recommendations will favour human-made music over low-quality AI tracks (7 Dec)",
+      "insight": "YouTube says it is extending anti-spam systems to music recommendations on YouTube and YouTube Music to surface quality human-made music and reduce low-quality AI tracks. No effective date was given. Sunverse should keep human vocals, lyrics and composition clearly credited and avoid bulk low-effort uploads.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube wants people to stop uploading AI music slop, but it won't ban generated tracks",
+          "url": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-10T23:11:00Z"
+        },
+        {
+          "title": "YouTube introduces new updates for music artists as AI changes music",
+          "url": "https://www.thetechoutlook.com/news/apps/youtube-introduces-new-updates-for-music-artists-as-ai-changes-music/",
+          "source": "The Tech Outlook",
+          "retrievedAt": "2026-12-11T02:35:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-11T02:35:03Z"
+    },
+    {
+      "id": "f_20261211T023503Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Framer Workspace Skills share brand rules with its AI agent across every project (8 Dec)",
+      "insight": "Framer now lets teams write an agent 'skill' once (brand rules, design system, tone, handoff checklist) and apply it in every project in a workspace. Plan availability is not stated. Foliocraft could spec account-level style rules its AI editor applies across all of a user's portfolios.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Workspace Skills",
+          "url": "https://www.framer.com/updates/workspace-skills",
+          "source": "Framer",
+          "retrievedAt": "2026-12-10T22:33:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-11T02:35:03Z"
+    },
     {
       "id": "f_20261210T022435Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1104,102 +1206,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-02T02:30:04Z"
-    },
-    {
-      "id": "f_20261201T022458Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Meta announced Instagram for TV for India on 27 Nov; Reels play on TV with 13+ rules kept",
-      "insight": "Instagram for TV was announced in Mumbai for India 'in the coming days' on Apple TV, Fire TV and Google TV; Reels play back-to-back, horizontal Reels are supported and Teen Account/13+ rules apply. LittleLoop episodes may be co-watched by families on a big screen, so check on-screen text size and framing at TV scale.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "No More Small Screens! Watch Instagram Reels on TV; Meta To Launch New Feature",
-          "url": "https://www.dynamitenews.com/technology/no-more-small-screens-watch-instagram-reels-on-tv-meta-to-launch-new-feature",
-          "source": "Dynamite News",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261201T022458Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Instagram profiles can now show several songs instead of one (Geekout, 20 Nov)",
-      "insight": "A tracker of Instagram changes lists adding multiple songs to a profile as live on 20 Nov, previously limited to one. LittleLoop could showcase a small set of its own original theme tunes on the profile, using only original or cleared audio.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout Newsletter",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261201T022458Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube adds TV 'Co-Views' to public view counts from 17 Nov; not counted for payouts",
-      "insight": "Public view counts now include an estimate of people watching together on TVs (long-form, Shorts, live), applied going forward only. TubeBuddy reports Co-Views are not qualified views and do not change payouts. Sunverse should not compare post-17 Nov public view counts directly with older uploads or treat them as revenue signals.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube creator news November 2026 — what counts as a view?",
-          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
-          "source": "TubeBuddy",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261201T022458Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "Hype with Jewels expanded on 6 Nov to 9 markets for 500-500k-sub YPP channels; India not listed",
-      "insight": "Fans can pay to boost videos for creators in the Partner Program with 500 to 500,000 subscribers, but only in the US, Canada, UK, Germany, Ireland, Italy, Poland, Spain and Turkey. India is not among them, so Sunverse cannot rely on it yet; worth tracking for a later fan-support option.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube creator news November 2026 — what counts as a view?",
-          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
-          "source": "TubeBuddy",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        },
-        {
-          "title": "YouTube Creator Updates November 2026: Feeds, Shopping, and Hype",
-          "url": "https://arwriterai.com/en/blog/youtube-feed-shopping-ask-studio-updates-2026/",
-          "source": "ARWriter",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
-    },
-    {
-      "id": "f_20261201T022458Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "10Web's 'Start from Anything' builds a site from an Instagram, TikTok or Etsy link (24 Nov)",
-      "insight": "10Web turns content from 30+ sources (Instagram, TikTok, Etsy, Google profiles) into a site: media becomes galleries, captions become descriptions, then the user edits by chatting. Building and launching is free per the report; long-term charges were not stated. Foliocraft could cut onboarding time by importing a draft portfolio from a creator's existing profile link.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "10Web turns social media profiles into working commercial websites",
-          "url": "https://siliconangle.com/2026/11/24/10web-turns-social-media-profiles-into-working-commercial-websites/",
-          "source": "SiliconANGLE",
-          "retrievedAt": "2026-12-01T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-01T02:24:58Z"
     }
   ]
 }
