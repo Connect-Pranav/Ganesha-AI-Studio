@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-11T15:17:36Z",
+  "updatedAt": "2026-12-12T02:24:45Z",
   "findings": [
+    {
+      "id": "f_20261212T022445Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Search Console now reports Google Search clicks to Instagram accounts as platform properties",
+      "insight": "Google added Instagram, TikTok, X and YouTube accounts as Search Console 'platform properties' with clicks, impressions, CTR and AI-feature data from Google surfaces only (not in-app views). Rolling out gradually. LittleLoop could verify its Instagram account to see which episode Reels parents find via Google.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "About platform properties in Search Console",
+          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
+          "source": "Google Search Console Help",
+          "retrievedAt": "2026-12-12T02:15:00Z"
+        },
+        {
+          "title": "Google now shows websites how many clicks its AI answers send",
+          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-12T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-12T02:24:45Z"
+    },
+    {
+      "id": "f_20261212T022445Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "'The sun is the same' Reels trend pairs early work with recent work as an origin story (4 Dec)",
+      "insight": "Later lists a 4 Dec trend pairing throwback images with recent ones to show how early passions led to current work; the trending version uses a licensed rock track. LittleLoop could adapt the format as a parent-facing 'first sketch to finished character' post with original audio only.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
+          "url": "https://later.com/blog/instagram-reels-trends/",
+          "source": "Later",
+          "retrievedAt": "2026-12-12T02:19:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-12T02:24:45Z"
+    },
+    {
+      "id": "f_20261212T022445Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Hype now on desktop and in 99 countries; only recent long-form uploads qualify (4 Dec)",
+      "insight": "Free Hype expanded from 39 to 99 countries and gained a desktop button. Eligible: YPP channels with 500-500,000 subscribers; public long-form videos uploaded in the last 7 days (Shorts and Made for Kids excluded). If Sunverse is in YPP, ask fans to hype each new long-form release in its first week.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube fans in 60 more countries can push small creators up its charts",
+          "url": "https://ppc.land/youtube-fans-in-60-more-countries-can-push-small-creators-up-its-charts/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-12T02:10:00Z"
+        },
+        {
+          "title": "YouTube's Hype help pages list 99 countries for fans, 39 for creators",
+          "url": "https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-12T02:10:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-12T02:24:45Z"
+    },
+    {
+      "id": "f_20261212T022445Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "YouTube channels can be added to Search Console to see Google Search and Discover clicks (1 Dec)",
+      "insight": "Search Console platform properties now cover YouTube channels, reporting clicks, impressions and CTR from Google Search, Discover and AI features (not YouTube views). Sunverse could verify its channel to learn which songs people reach from Google and tune titles accordingly.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "About platform properties in Search Console",
+          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
+          "source": "Google Search Console Help",
+          "retrievedAt": "2026-12-12T02:15:00Z"
+        },
+        {
+          "title": "Google now shows websites how many clicks its AI answers send",
+          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-12T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-12T02:24:45Z"
+    },
+    {
+      "id": "f_20261212T022445Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Search Console adds AI-feature clicks/CTR and property groups joining a site with social accounts",
+      "insight": "Since 1 Dec, Search Console reports clicks and CTR from AI Overviews, AI Mode and Discover AI features, plus AI query groups; property groups combining a website with social accounts are rolling out gradually. Foliocraft could guide users to verify their portfolio domain and linked socials.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Google now shows websites how many clicks its AI answers send",
+          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-12T02:16:00Z"
+        },
+        {
+          "title": "About platform properties in Search Console",
+          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
+          "source": "Google Search Console Help",
+          "retrievedAt": "2026-12-12T02:15:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-12T02:24:45Z"
+    },
     {
       "id": "f_20261211T151713Z_sunverse_1",
       "brand": "sunverse",
@@ -1110,102 +1224,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261203T023039Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Mozilla shut down its Solo AI site builder on 30 Nov; exports left images and forms behind",
-      "insight": "Solo's export was an HTML ZIP plus form data and a CSV of image links; images had to be downloaded separately and live forms did not carry over. Foliocraft can win trust with a complete export (assets included) and a stated notice period if a plan or product ends.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Mozilla leaves Solo website owners to go it alone as hosting shuts down",
-          "url": "https://www.theregister.com/a/5309632",
-          "source": "The Register",
-          "retrievedAt": "2026-12-03T02:29:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261203T023039Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Wix adds NLWeb for Premium: visitors and AI agents can query a site's content (30 Nov)",
-      "insight": "Wix lists NLWeb as a Premium feature for English sites, letting people and AI agents ask questions answered from the site's content. A Foliocraft premium option could let recruiters or their AI assistants ask about a portfolio's projects and skills.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "New Releases & Updates",
-          "url": "https://www.wix.com/updates",
-          "source": "Wix",
-          "retrievedAt": "2026-12-03T02:29:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261202T023004Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram's Effect Builder lets creators make Stories effects from a text prompt (US 18+ first)",
-      "insight": "Effects pass a Meta safety review (usually under 24h), appear in the Stories effects browser and link back to the maker's profile. Launch is US-only for 18+ users. LittleLoop could prepare an original, child-safe branded effect for parents to use once it reaches the account's region.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram launches visual effects creator for Edits",
-          "url": "https://www.socialmediatoday.com/news/instagram-launches-visual-effects-creator-for-edits/874205/",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        },
-        {
-          "title": "Instagram Effect Builder for Edits",
-          "url": "https://betanews.com/article/meta-effect-builder-instagram-stories/",
-          "source": "BetaNews",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-02T02:30:04Z"
-    },
-    {
-      "id": "f_20261202T023004Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Holiday 'wrapping paper reveal' Reels trend is being used by kids' brands with no fixed sound",
-      "insight": "A trend tracker updated 30 Nov lists a 6-12s tear-through-wrapping-paper reveal format, noting kids' brands use it and it has no set sound. LittleLoop could reveal a new episode or character this way using original audio, avoiding licensed-track restrictions.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Instagram Trends: November 2026 — Updated Weekly",
-          "url": "https://newengen.com/insights/instagram-trends/",
-          "source": "NewEngen",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-02T02:30:04Z"
-    },
-    {
-      "id": "f_20261202T023004Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Spotify: over 40% of Indian artists' 2025 royalties came from listeners abroad",
-      "insight": "Spotify India's Loud & Clear data (reported 2 Nov) says over 40% of Indian artists' 2025 royalties came from overseas listeners and 11 of the 15 most-exported Indian tracks were independent. Sunverse should make releases discoverable abroad: English title variants, translated descriptions and subtitles.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Spotify doubles down on artist-first music in India as Indian creators' royalties climb",
-          "url": "https://www.varindia.com/news/Spotify-doubles-down-on-artist-first-music-in-India-as-Indian-creators%E2%80%99-royalties-climb",
-          "source": "VARINDIA",
-          "retrievedAt": "2026-12-02T02:40:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-02T02:30:04Z"
     }
   ]
 }
