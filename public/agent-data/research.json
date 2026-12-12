@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-12T02:24:45Z",
+  "updatedAt": "2026-12-12T14:54:16Z",
   "findings": [
+    {
+      "id": "f_20261212T145306Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Dinosaur Themes Anchor Preschool Counting and Movement Songs",
+      "insight": "Toddler media continues highlighting dinosaur concepts for active engagement, from counting with dinos to movement songs like 'Wiggle Like a Dino'. LittleLoop should create short animated Reels pairing dinosaur characters with interactive physical actions and counting games to engage ages 2-4.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "13 ‘CoComelon’ Videos That Help Toddlers Learn To Count With Dinos, Ducks, and More - Parents",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVHl4b0hfTTkyVEI4WmFfcEdZRkE4WHIxSGFESGZXbXpORjZUeEttMnZpQ01zcHhkdnVPM2hTU1VsSDFUcWdnLTNMZkZ4UTYwY1EyMnpKbHo1cXBNUmM1bTNyV3B1dmJpdW5rd25XZ2g?oc=5",
+          "source": "Parents",
+          "retrievedAt": "2026-12-12T14:52:30Z"
+        },
+        {
+          "title": "Can You Wiggle Like a Dino? 🦖 Fun Family Song for Kids - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpdVVBRDgxWG1CX0dBWE05QlVQVkdNd2w0V1BLbW92ZE8wXzhqX0wyX2t3aDRrVl9EZnRIY1U5U0VXNWxWUXhfVE9MdzJKaDVDSHlsLThzNnBOanVT?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-12T14:52:30Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-12T14:53:06Z"
+    },
+    {
+      "id": "f_20261212T145306Z_littleloop_2",
+      "brand": "littleloop",
+      "title": "Preschool Brands Integrate With Family Utilities via Partnerships",
+      "insight": "Bluey and Citymapper introduced a 'For Kids' route feature across 40-plus locations, showcasing brand extension into family navigation. LittleLoop can evaluate creative partnerships or real-world utility tie-ins to build parent affinity beyond native Instagram content.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Family Transit Features: Bluey and Citymapper Add a For Kids Route Option in 40-Plus… - Trend Hunter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRnotWjhvS0Z4ZEtSdmpRTF9xMTFGSW9uTHJDQUZPSjBZT3BMZ1pDTTh1QjFrQWtUZWE0c2dBbTFXUkZVeHJzdkViMnFNQUVRaEZlcWZDYS1BWTZ6cEMwOG0wWF8tTVRrWGc?oc=5",
+          "source": "Trend Hunter",
+          "retrievedAt": "2026-12-12T14:52:29Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-12T14:53:06Z"
+    },
+    {
+      "id": "f_20261212T145348Z_sunverse_3",
+      "brand": "sunverse",
+      "title": "India's Music Economy Surges 45% to Rs 17,400 Cr Amid Monetisation Hurdles",
+      "insight": "India's music economy reached Rs 17,400 crore after 45% growth, though creators still face hurdles monetising demand. Sunverse should build diversified revenue models, including brand collaborations and direct-to-consumer offerings, alongside digital production releases.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "India’s music economy grows 45% to Rs 17,400 cr, but creators struggle to monetise demand - Exchange4Media",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3Y3dUhmT0VTZGgtRVlHUm9oVDBuX2x4RkFXempxOFEyTFZ3TUx3ZFVsZUdfSXRDUUhHVDdTWXlTUEV5TERvRURLamFMWXo0d2tEVkFJdHp3MDJwMlNRRW9GTTFEN3YwSjlhbVFSRnpkdFRRUnBYa085WV94ZEIwQkxxR1dRS2tLQlduZlZzZnh3R2h6dFc1ZXY3MDN4Q0lBQ1NFMnBlOHMwa1ppMVRVZHIxb2RTcmpBOVg2dXlYYUNGNDc3dFVLby0wTVhaWlN4aHAwcmpraHlWY2M?oc=5",
+          "source": "Exchange4Media",
+          "retrievedAt": "2026-12-12T14:53:07Z"
+        },
+        {
+          "title": "India’s Music Economy Generates Rs 17,400 Cr In 2025, Grows 45%: EY Report - Everything Experiential",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkxOM0pESGw2dnQwZUEyVmJ1TWR6VGRxYUl5eGl3cXUwa2ktdkc5YXpDV1c5anhSWmdzMm1lVDdWQTFrYVVmVEs2RWVpTjJ1VFhuWU11VFFWQ1lteDVyMmhpeThkaGhCdURzemdKVUhkd3ZodVpHdThLTVNEVmdsaGNWbUppU3A3LVlySl9NMzZMb3REWW45eG1vb0kzQWRfV1BRN0dyNzE3Y1d4LV9IMVVaRHJaTTRMU3ItRWN3?oc=5",
+          "source": "Everything Experiential",
+          "retrievedAt": "2026-12-12T14:53:07Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-12T14:53:48Z"
+    },
+    {
+      "id": "f_20261212T145348Z_sunverse_4",
+      "brand": "sunverse",
+      "title": "Twitch Recap 2026 Highlights Music Growth and Dedicated DJ Monetisation",
+      "insight": "With Twitch's 2026 recap highlighting expanding music viewership and monetization for DJs, Sunverse can evaluate live-streaming music creation and DJ performances to capture alternative live audience monetization.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Inside Twitch Recap 2026: Music Growth & DJ Monetization - Hypebot",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaElURWcyMHBJb3hoSl9ndHM4S2ZCeHNGZ0oxVVBSUkJCaGozZVFrTjNrNHJuSlZmc2tNdnIzSTFuVzhHUWZZZ0w0bWRnU3A1UU1hdDVseTRReDIwbklzMEUzd25oVjEtRFJDWGZrNE1RVFY4b25lZ3c5a1hfZFM3TU9QejFiNGFrTVE?oc=5",
+          "source": "Hypebot",
+          "retrievedAt": "2026-12-12T14:53:07Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-12T14:53:48Z"
+    },
+    {
+      "id": "f_20261212T145416Z_foliocraft_5",
+      "brand": "foliocraft",
+      "title": "Website Builder Comparisons Focus on Ease of Use and Wix Alternatives",
+      "insight": "TechRadar tested over 80 website builder platforms prioritizing the easiest site-building methods, while Hostinger published 10 Wix alternatives. Foliocraft should monitor benchmark criteria and pitch its portfolio builder as a simplified alternative to capture creators seeking easier site creation tools.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "The best website builders of 2026: 80+ platforms tested to find the easiest ways to build a site - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16VzdoUlYxWVdUR0g4ZHpjYUJ1S2N2N2VkemFBb3RncnlIZ2ZoMjFLV2dRZ3VHaGI0dzhVOGNSQVFfTll2bEZkTVJMcUJPeFRKM2ZMeVBZaHZObWwxcWlaNlZwZzNzZw?oc=5",
+          "source": "TechRadar",
+          "retrievedAt": "2026-12-12T14:53:49Z"
+        },
+        {
+          "title": "Best Wix alternatives in 2026: 10 options compared - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zN0ozb2xPdWRJVXA1QktVVzZKMVhuZjFzS3p1QTI4STlEamVhQXZSV21kVUZ6TElSaFgwMnJ0LTNXb2JDX1U3dmhWS1pwTmIwZndKRUpLRjZPRk5rYzRzUG5SakZmdw?oc=5",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-12T14:53:49Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-12T14:54:16Z"
+    },
     {
       "id": "f_20261212T022445Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1134,96 +1242,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261204T023038Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Framer adds AI localization via its MCP server and improves built-in AI translation (2 Dec)",
-      "insight": "Competitors are making multilingual sites an AI-assisted, one-step job. Foliocraft should benchmark AI translation quality and plan limits before scoping its own multilingual portfolio feature.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates: Features and improvements",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
-          "retrievedAt": "2026-12-04T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261203T023039Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram's Edits is testing a copyrighted-music check before a video is published",
-      "insight": "Spotted 27 Nov as a test (a creator shared it on Threads); wider rollout not confirmed. LittleLoop should keep clearing audio before export and, if the check reaches its account, run it on every episode before posting rather than relying on post-publish flags.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout (Matt Navarra)",
-          "retrievedAt": "2026-12-03T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261203T023039Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Meta tuned Instagram recommendations in India to show less suggestive and violent content",
-      "insight": "Live since around 20 Nov per a Reuters report cited by the tracker. Edgy hooks and thumbnails may reach fewer Indian viewers; LittleLoop's gentle, child-safe style fits, so keep opening frames and covers calm and clearly family-friendly.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout (Matt Navarra)",
-          "retrievedAt": "2026-12-03T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261203T023039Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube Recap 2026 launched 1 Dec with shareable badges for a creator's top fans",
-      "insight": "Viewers among a creator's top 5,000 fans or early subscribers get a badge in their Recap they can share socially; YouTube Music Recap adds playlist sharing. Sunverse can invite fans this month to share badges and Sunverse tracks from their Recaps.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube launches year-end recaps for videos and music",
-          "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
-          "source": "TechCrunch",
-          "retrievedAt": "2026-12-03T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
-    },
-    {
-      "id": "f_20261203T023039Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube's 2026 top Shorts songs are ranked by Shorts creations and skew international",
-      "insight": "YouTube's 1 Dec year-end list ranks Shorts songs by in-country Shorts created with them, and it mixes non-English and older catalog tracks. For Sunverse, getting fans to create Shorts with a track is the signal to aim for: offer a clear, reusable hook segment per release.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube 2026 top creators, songs, podcasts, and trends in the U.S.",
-          "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
-          "source": "YouTube Official Blog",
-          "retrievedAt": "2026-12-03T02:30:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-03T02:30:39Z"
     }
   ]
 }

@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-12T02:24:45Z",
+  "updatedAt": "2026-12-12T14:55:01Z",
   "tasks": [
+    {
+      "id": "t_20261212T145501Z_littleloop_1",
+      "title": "Draft an interactive dinosaur counting and movement Reel concept for toddlers",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Toddler media trends highlight strong engagement with dinosaur themes pairing counting and physical movement. Creating an animated dino Reel addresses parent demand for active learning content.",
+      "sourceFindings": [
+        "f_20261212T145306Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_littleloop_2",
+      "title": "Research family utility and navigation partnership opportunities for LittleLoop",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Preschool brands like Bluey are expanding parent affinity via family utility partnerships like navigation apps. Researching viable utility integrations helps evaluate brand extensions beyond Instagram.",
+      "sourceFindings": [
+        "f_20261212T145306Z_littleloop_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_littleloop_3",
+      "title": "Establish an IP ownership and recurring character registry for all episodes",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Industry buyers are actively consolidating preschool character IP. Maintaining formal IP ownership records and locked recurring character assets protects brand value for potential licensing or acquisition.",
+      "sourceFindings": [
+        "f_20261209T022905Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_sunverse_4",
+      "title": "Evaluate live-stream music production and DJ streaming monetization on Twitch",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Twitch's 2026 recap highlights strong growth and monetization for live music and DJ performances. Evaluating live-streaming formats can offer alternative direct monetization for Sunverse music creation.",
+      "sourceFindings": [
+        "f_20261212T145348Z_sunverse_4"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_sunverse_5",
+      "title": "Scout regional indie rock acts for collaborative YouTube showcase releases",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Grassroots indie showcases like Kolkata Rock Revival demonstrate strong audience interest in authentic indie rock, offering Sunverse collaboration opportunities with emerging regional talent.",
+      "sourceFindings": [
+        "f_20261209T113723Z_sunverse_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_sunverse_6",
+      "title": "Draft a high-resolution 4K visualizer spec tailored for connected TV viewing",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube's living-room expansion requires visual formats optimized for TV screens, allowing Sunverse to capture co-viewing audiences with high-definition music visualizers.",
+      "sourceFindings": [
+        "f_20261209T113723Z_sunverse_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_foliocraft_7",
+      "title": "Analyze ease-of-use evaluation criteria used by major website builder reviews",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Major tech review publications are prioritizing ease of use and Wix alternatives; analyzing their benchmark criteria helps align Foliocraft's feature set and messaging for reviews.",
+      "sourceFindings": [
+        "f_20261212T145416Z_foliocraft_5"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_foliocraft_8",
+      "title": "Spec a Slack notification integration for portfolio contact form submissions",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Webflow launched Slack alerts for form submissions. Offering a native Slack notification option for incoming portfolio enquiries provides creators immediate lead alerts.",
+      "sourceFindings": [
+        "f_20261209T022905Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261212T145501Z_foliocraft_9",
+      "title": "Spec Search Console property group guidance linking portfolio domains and socials",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Search Console now supports property groups joining a website domain with social profiles to track aggregate AI and search performance; Foliocraft can guide users through setup.",
+      "sourceFindings": [
+        "f_20261212T022445Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-12T14:55:01Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
     {
       "id": "t_20261212T022445Z_littleloop_1_claude",
       "title": "Check if Search Console platform properties are available for LittleLoop's Instagram",
@@ -1134,150 +1278,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-11-30T02:24:23Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261130T022423Z_sunverse_3_claude",
-      "title": "Check if Sunverse's distributor delivers to TIDAL and how AI-assisted tracks are classed",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "TIDAL removes fully AI-generated tracks from 9 Dec (sun1); confirm Sunverse releases are not affected.",
-      "sourceFindings": [
-        "f_20261130T022423Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-30T02:24:23Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261130T022423Z_sunverse_4_claude",
-      "title": "Add a 'no YouTube-only AI tracks in distributed releases' rule to the release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube's AI music tool output is licensed for YouTube only (sun2); using it in DSP releases would breach terms.",
-      "sourceFindings": [
-        "f_20261130T022423Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-30T02:24:23Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261130T022423Z_foliocraft_5_claude",
-      "title": "Compare credit-based AI billing at Hostinger and 10Web from their own pricing pages",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Competitors meter AI features with credits (fol1); verify details before deciding Foliocraft premium AI limits.",
-      "sourceFindings": [
-        "f_20261130T022423Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-30T02:24:23Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261129T022525Z_littleloop_1_claude",
-      "title": "Plan in-app Edits links chaining each LittleLoop episode Reel to the next in its season",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Finding lit1: Edits links can target other reels at no cost; outbound website links need a paid plan. Plan only; adding links to posted Reels needs approval.",
-      "sourceFindings": [
-        "f_20261129T022525Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-29T02:25:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261129T022525Z_sunverse_2_claude",
-      "title": "Draft a long-form-first upload plan for Sunverse ahead of the Feb 2027 Shorts threshold",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Finding sun1: from Feb 1, 2027 Shorts revenue share needs 10M qualified Shorts views/90 days; long-form earnings are unaffected.",
-      "sourceFindings": [
-        "f_20261129T022525Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-29T02:25:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261129T022525Z_foliocraft_3_claude",
-      "title": "Compare competitor intro vs renewal prices to set Foliocraft premium pricing",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Finding fol1: major builders ran no Black Friday deals while budget AI builders used long prepaid intro terms with higher renewals. Research only; any price change needs approval.",
-      "sourceFindings": [
-        "f_20261129T022525Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-29T02:25:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261128T022544Z_littleloop_1_claude",
-      "title": "Draft a LittleLoop colour LUT spec (palette, contrast) for reuse in Edits on every episode",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "f_20261207T022854Z_littleloop_1_claude: Edits on iPad supports custom .cube LUT import, letting one saved grade keep episode colour consistent. Complements, not duplicates, the open Edits Kit task.",
-      "sourceFindings": [
-        "f_20261128T022544Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-28T02:25:44Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261128T022544Z_littleloop_2_claude",
-      "title": "Rewrite the LittleLoop caption template to address parents, not child viewers",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit2: Meta's global AI age estimation pushes suspected teens into Teen Accounts; LittleLoop's audience arrives via parents, so captions should target them. Low-confidence single source.",
-      "sourceFindings": [
-        "f_20261128T022544Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-28T02:25:44Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261128T022544Z_sunverse_3_claude",
-      "title": "Add a no-AI-covers originality check to the Sunverse release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "f_20261207T022854Z_sunverse_2_claude: Saregama tracks AI covers/remakes and takes down or claims unlicensed ones; each release should confirm it uses no label catalogue melodies or lyrics.",
-      "sourceFindings": [
-        "f_20261128T022544Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-11-28T02:25:44Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }
