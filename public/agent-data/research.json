@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-13T02:25:48Z",
+  "updatedAt": "2026-12-13T13:35:49Z",
   "findings": [
+    {
+      "id": "f_20261213T133421Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Scrutiny on Screen Learning Fuels Demand for CoComelon Alternatives",
+      "insight": "With ongoing scrutiny over what children learn from screens and parents actively seeking alternatives to CoComelon, LittleLoop can position its animated shorts as intentional, high-quality micro-learning that reassures mindful caregivers looking for a change of pace.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Are we paying enough attention to what children learn from screens? - The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEdOeTRjQzlVQU9ZOU1fc1o5Y2hIeXdJbDhxVUExZ3dHbmtHUGRiZERZTWd5VHFvZ1BEN2xpbmE0X21sQkxQc04zUGkwdTY2SzU4ZzRYVV8xZV93SmlDSlptaDE0dXJDTlNhMXJPVVFmWHB1bmUxam5qUFl4aGQtRXVDVGtQT1dId3F0RzNsOE81bnR6b2ZWSC1LdW1Na3c2TUtrdG1BUVQ2eEZFWHBUZm11SnI?oc=5",
+          "source": "The Daily Star",
+          "retrievedAt": "2026-12-13T13:32:47Z"
+        },
+        {
+          "title": "If CoComelon Is Always on in Your House, These 9 Toddler Shows Could Be the Perfect Change of Pace - Parents",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQ2F3T0tjVVd5ZjZPYmdwV0QxU3FTRVpVN0NNanlsdC0yVmVDamthdV9Vb1FIVC1WVHB0SnM5VmFuYzQxbDB3QWhFWmo0RjFLS2YxQXEzVVBxOG9QNUlsbzhCZnAxQTUwaUFBQVV4UWRLal9zVXNvSDBn?oc=5",
+          "source": "Parents",
+          "retrievedAt": "2026-12-13T13:32:47Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-13T13:34:21Z"
+    },
+    {
+      "id": "f_20261213T133501Z_sunverse_2",
+      "brand": "sunverse",
+      "title": "Haryanvi Song Bairan Tops Spotify Wrapped in India",
+      "insight": "Arijit Singh securing India's top artist spot for an eighth year alongside Haryanvi track Bairan topping Spotify Wrapped demonstrates the power of regional sounds. Sunverse should integrate regional vernacular styles and collaborations into its production lineup to capture high-velocity domestic streaming demand.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped - India Today",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFBXdkFQYjRsQldycjJiUkFhUHY4MDdYRjd4NFdOUUNTMFVqV3Q2dmE2ME8zaHFiZkFsX3R6bk53VVptaGEtdGhFNXNMS0dhWUx1QXJYWGhYUTdzaGlfcXRkeFNjQk5Gc1VJS3hJcGZSeTNpSWVUcTN2WkYtRUFYZDhrR3QyVmJsRHdIMDYyTl82cXZoNTZjalQzTVhiZHEwM1JBYnlBNUk4ME51Rm5zU3BfeXBZWEVfVUhYZVp4bG0xSzgtTy1tay0yT3k1MmfSAdQBQVVfeXFMUG1WR21DRDBUQ1RQU3ExU0ROa1FpcmpTZFhnYUZNMmVrTGxxdGZRWjhGMjBKWUsyV1lBT2hXMGwtYlNmV3dUSXFGSjcyeTJabk9EaWd1ZG5xa3VHUlBCdm10MnJwWkMyMGhmdm5qaGdsWENXUldLSDNwaXpBelNPMVhBNEgxVDJXb3lyVnhFbXRoQV8xam1GMVJQTjY2ZzV4ZE1Ea2FWWTBlcWwtOU5EbFN5VExjb25sSWloRmxISWtTMXE2c3p6dHhhendlVVFYQnhRUDk?oc=5",
+          "source": "India Today",
+          "retrievedAt": "2026-12-13T13:34:22Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-13T13:35:01Z"
+    },
+    {
+      "id": "f_20261213T133549Z_foliocraft_3",
+      "brand": "foliocraft",
+      "title": "AI website builders become a distinct evaluation category for 2027",
+      "insight": "Shopify highlighted the 16 best AI website builders for 2027, signaling that AI-first creation is now a distinct consideration for users selecting site platforms. Foliocraft should market its automated portfolio setup and AI layout features to capture users seeking rapid site generation.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "16 Best AI Website Builders to Design Your Site in 2027 - Shopify",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZ3UtbE1Xc1B3dnpkRmU3RElvREtYSElpb1M1dFpDWjVBTWY4a29heXVKcks2RnE5SnFqRF9SRkI3azQ2UjVLWDRCdl8zZVhEYWN5WDZvOHBKS1E?oc=5",
+          "source": "Shopify",
+          "retrievedAt": "2026-12-13T13:35:01Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-13T13:35:49Z"
+    },
     {
       "id": "f_20261213T022548Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1194,66 +1254,6 @@
           "title": "Instagram new features, December 2026: what is new and what matters",
           "url": "https://postd.ai/blog/news/instagram-new-features-december-2026",
           "source": "postd.ai",
-          "retrievedAt": "2026-12-05T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-05T02:29:56Z"
-    },
-    {
-      "id": "f_20261205T022956Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Holiday 'stir and the music stops' Reels gag trends on original audio (Later, 27 Nov)",
-      "insight": "A trending Reel format: a character stirs a drink while a holiday tune plays, and the music cuts the moment the spoon comes out. It runs on original audio, so LittleLoop can adapt it as a short animated hot-cocoa gag with its own music, no licensed track needed.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-12-05T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-05T02:29:56Z"
-    },
-    {
-      "id": "f_20261205T022956Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube removes fully AI-generated tracks from subscription payouts and adds AI labels",
-      "insight": "On 4 Dec YouTube said fully AI-generated tracks leave the subscription royalty pool, recommendations will favour human-made music, and songs with major AI input get labels. Its help page lets music partners declare Fully, Partly or No Gen AI. Sunverse should declare AI use per release and document human creative input; treatment of partly-AI tracks is not yet stated.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube's New AI Guardrails Demonetize Fully AI-Generated Tracks While Protecting Human Artist Voices",
-          "url": "https://digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced",
-          "source": "Digital Music News",
-          "retrievedAt": "2026-12-05T02:28:00Z"
-        },
-        {
-          "title": "Disclose Gen AI usage for music content",
-          "url": "https://support.google.com/youtube/answer/17124251",
-          "source": "YouTube Help",
-          "retrievedAt": "2026-12-05T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-05T02:29:56Z"
-    },
-    {
-      "id": "f_20261205T022956Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Framer adds a canvas Carousel Effect with paging, snapping and swipe (3 Dec)",
-      "insight": "Framer now turns a stack into a carousel or slideshow with automatic paging, snap and drag/swipe, plus custom controls via carousel variables. Swipeable project galleries are a core portfolio pattern, so Foliocraft should offer a no-code carousel section, possibly as a premium layout.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
           "retrievedAt": "2026-12-05T02:28:00Z"
         }
       ],
