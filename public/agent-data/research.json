@@ -1,6 +1,144 @@
 {
-  "updatedAt": "2026-12-12T14:54:16Z",
+  "updatedAt": "2026-12-13T02:25:48Z",
   "findings": [
+    {
+      "id": "f_20261213T022548Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Disney Jr.'s YouTube-first routine-song series Ozzy Fox moved to Disney+ on 5 Dec",
+      "insight": "A short, music-driven preschool show that turns brushing teeth and getting dressed into songs launched on YouTube first, kept weekly YouTube drops and then reached Disney+. Its AI-assisted look drew public criticism. LittleLoop could test daily-routine song shorts, with hand-checked, detailed backgrounds so they don't look generic.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Disney Jr.'s \"Ozzy Fox\" Heads to Disney+ Following YouTube Success",
+          "url": "https://www.laughingplace.com/disney-entertainment/disney-jr-ozzy-fox-disney-plus-premiere/",
+          "source": "Laughing Place",
+          "retrievedAt": "2026-12-13T02:18:00Z"
+        },
+        {
+          "title": "New preschool series 'Ozzy Fox' is now streaming on Disney+",
+          "url": "https://bckonline.com/2026/12/08/new-preschool-series-ozzy-fox-is-now-streaming-on-disney/",
+          "source": "BCK Online",
+          "retrievedAt": "2026-12-13T02:17:00Z"
+        },
+        {
+          "title": "Disney has started feeding your kids AI slop",
+          "url": "https://kotaku.com/disney-has-started-feeding-your-kids-ai-slop-2000717222",
+          "source": "Kotaku",
+          "retrievedAt": "2026-12-13T02:18:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
+    {
+      "id": "f_20261213T022548Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Song-led and sign-language shorts are among Children's Emmy short-form nominees (8 Dec)",
+      "insight": "The 2027 Children's & Family Emmy nominees for short-form animation include a sign-language songs series and a holiday-songs short. That suggests inclusive, song-based shorts are valued in kids' short form. LittleLoop could explore a simple sign gesture in a song episode, reviewed for accuracy before use.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "2027 Children's & Family Emmy Awards Nominees Announced",
+          "url": "https://www.animationmagazine.net/2026/12/2027-childrens-family-emmy-awards-nominees-announced/",
+          "source": "Animation Magazine",
+          "retrievedAt": "2026-12-13T02:17:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
+    {
+      "id": "f_20261213T022548Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Music on Android now shows lyrics in a split view beside playback controls (11 Dec)",
+      "insight": "A server-side update makes lyrics share the Now Playing screen with the cover art and controls, so more listeners see them during playback. iOS has no date yet. Sunverse should check that every release reaches YouTube Music with accurate, ideally time-synced, lyrics through its distributor.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
+          "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
+          "source": "9to5Google",
+          "retrievedAt": "2026-12-13T02:22:00Z"
+        },
+        {
+          "title": "YouTube Music lyrics finally stop hogging your whole screen while a song plays",
+          "url": "https://www.digitaltrends.com/social-media/youtube-music-lyrics-may-finally-stop-hogging-your-whole-screen-while-a-song-plays/",
+          "source": "Digital Trends",
+          "retrievedAt": "2026-12-13T02:23:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
+    {
+      "id": "f_20261213T022548Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "JioSaavn Replay 2026: devotional tracks lead JioTunes caller tunes; Bairan in top 10",
+      "insight": "JioSaavn's 2026 recap says devotional songs topped its JioTunes caller-tune chart and an indie Haryanvi track made its top 10 songs. Caller tunes are a separate way listeners use a song. Sunverse could check whether its distributor offers caller-tune delivery, and whether a short, clean hook section suits it.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "JioSaavn Replay 2026 Goes Live with Top India's Charts and Raga-Inspired Recap",
+          "url": "https://gadgets.beebom.com/news/jiosaavn-replay-2026-launches-android-ios",
+          "source": "Beebom",
+          "retrievedAt": "2026-12-13T02:21:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
+    {
+      "id": "f_20261213T022548Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Squarespace and Webflow sell AI-answer visibility tracking, metered by AI credits",
+      "insight": "Squarespace's AI Visibility shows when a site appears in ChatGPT and Gemini answers and which competitors appear. Webflow AEO tracks ChatGPT citations and suggests technical fixes; its Recommendations API changed on 9 Dec. Foliocraft could scope a premium check of whether a portfolio has the basics AI answers use: clear name, role, schema and an about page.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "AI Visibility",
+          "url": "https://www.squarespace.com/ai-visibility",
+          "source": "Squarespace",
+          "retrievedAt": "2026-12-13T02:24:00Z"
+        },
+        {
+          "title": "Webflow AEO is now available: an agentic, closed-loop system for AI discovery",
+          "url": "https://webflow.com/blog/introducing-webflow-aeo",
+          "source": "Webflow",
+          "retrievedAt": "2026-12-13T02:24:00Z"
+        },
+        {
+          "title": "Webflow Release Notes - December 2026",
+          "url": "https://releasebot.io/updates/webflow",
+          "source": "Releasebot",
+          "retrievedAt": "2026-12-13T02:19:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
+    {
+      "id": "f_20261213T022548Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Nine-builder portfolio comparison: no free plan includes a custom domain (18 Nov)",
+      "insight": "A comparison updated in November found that none of the free plans it reviewed includes a custom domain. Some free plans are also private-only or non-commercial. Custom domains stay the common paid gate. Foliocraft could stand out with a generous, public free tier and keep the domain as the main premium upgrade. Any price change needs approval.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Best Portfolio Website Builders in 2026 (9 Compared)",
+          "url": "https://bootstrap.build/articles/best-portfolio-website-builders/",
+          "source": "bootstrap.build",
+          "retrievedAt": "2026-12-13T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-13T02:25:48Z"
+    },
     {
       "id": "f_20261212T145306Z_littleloop_1",
       "brand": "littleloop",
@@ -1122,126 +1260,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-05T02:29:56Z"
-    },
-    {
-      "id": "f_20261205T022956Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer's AI agent now shows in-chat design controls for spacing, colour and fonts (30 Nov)",
-      "insight": "Instead of only text replies, Framer's agent renders interactive controls in chat for visual tweaks and can build custom controls that change several layers at once. Foliocraft's AI editor could pair each AI suggestion with sliders and pickers so users fine-tune results without re-prompting.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
-          "retrievedAt": "2026-12-05T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-05T02:29:56Z"
-    },
-    {
-      "id": "f_20261204T023038Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram Stories can now be edited for 15 minutes after posting (text, music, stickers)",
-      "insight": "Typos, wrong music or stickers on a LittleLoop episode-teaser Story can be fixed within 15 minutes of posting without deleting it and losing views. Add a quick post-publish Story review inside that window to the episode routine.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram finally lets users edit Stories after publishing, but there's a catch",
-          "url": "https://9to5mac.com/2026/11/18/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch/",
-          "source": "9to5Mac",
-          "retrievedAt": "2026-12-04T02:26:00Z"
-        },
-        {
-          "title": "New Instagram features 2026: every update, test and leak",
-          "url": "https://geekout.mattnavarra.com/instagram-updates",
-          "source": "Geekout (Matt Navarra)",
-          "retrievedAt": "2026-12-04T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261204T023038Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Meta's Edits adds speed curves and automatic audio balancing across project elements",
-      "insight": "Edits now offers preset or custom speed curves and can auto-balance audio levels between voice, music and effects. LittleLoop could use auto-balancing to keep dialogue clear over music, and use gentle speed curves sparingly to fit a calm style. Rollout timing was not stated.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Meta's Edits App Gets Speed Curves and Auto Audio Balancing",
-          "url": "https://socialmediatoday.com/news/metas-edits-app-gets-speed-curves-and-auto-audio-balancing/874586",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-12-04T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261204T023038Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Non-film songs took 7 of Spotify India's top 10 in 2026; Haryanvi 'Bairan' ranked No. 1",
-      "insight": "Spotify Wrapped 2026 India shows independent/non-film music and regional languages (Haryanvi, Punjabi) reaching the national top tier. Supports Sunverse testing original regional-language or non-film singles rather than film-style releases.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "India's Most Streamed Artists in 2026: Arijit Singh, Sachdev Shashwat, Banjaare",
-          "url": "https://rollingstoneindia.com/most-streamed-artists-songs-albums-2026-india",
-          "source": "Rolling Stone India",
-          "retrievedAt": "2026-12-04T02:27:00Z"
-        },
-        {
-          "title": "Spotify Wrapped 2026: 'Bairan' makes history, Arijit Singh reigns and your 'Audio Twin' awaits",
-          "url": "https://www.tribuneindia.com/news/trending/spotify-wrapped-2026-bairan-makes-history-arijit-singh-reigns-and-your-audio-twin-awaits/",
-          "source": "The Tribune",
-          "retrievedAt": "2026-12-04T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261204T023038Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube tests a 30-day lock instead of termination for channels flagged as mass-produced",
-      "insight": "YouTube is reportedly testing a 30-day grace lock for some channels flagged for mass-produced content; which channels qualify is unstated. A music channel posting many similar uploads should keep releases clearly distinct to avoid such flags.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "YouTube creator news November 2026 — views, payouts, AI",
-          "url": "https://www.tubebuddy.com/blog/youtube-creator-news-november-2026",
-          "source": "TubeBuddy",
-          "retrievedAt": "2026-12-04T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
-    },
-    {
-      "id": "f_20261204T023038Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer lets site comments be sent to its AI agent, Automations and MCP clients (2 Dec)",
-      "insight": "Framer now routes review comments straight to its agent and automations, turning feedback into edits. For Foliocraft, a premium flow where client comments become suggested AI edits on a draft could be a differentiator for freelancers.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates: Features and improvements",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
-          "retrievedAt": "2026-12-04T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-04T02:30:38Z"
     }
   ]
 }
