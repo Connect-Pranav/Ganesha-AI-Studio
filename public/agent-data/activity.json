@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261214T051916Z_1_claude",
+      "at": "2026-12-14T05:19:16Z",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "engine": "claude",
+      "kind": "code",
+      "text": "CODE-SHAKTI opened PR #8: spec for premium portfolio Q&A (visitors and AI agents)."
+    },
+    {
       "id": "e_20261214T022604Z_1_claude",
       "at": "2026-12-14T02:26:04Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 1 Sunverse task: an overseas-listener metadata plan for releases."
-    },
-    {
-      "id": "e_20261202T023004Z_5_claude",
-      "at": "2026-12-02T02:30:04Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Framer free tier and Automations changes; Webflow EU Hosting launch."
     }
   ]
 }
