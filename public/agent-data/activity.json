@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261215T023013Z_1_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram Content Protection for reposts; 'Copy the Monkey' pose trend."
+    },
+    {
+      "id": "e_20261215T023013Z_2_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 tasks: Content Protection SOP step; 'copy the pose' movement Reel concept."
+    },
+    {
+      "id": "e_20261215T023013Z_3_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Studio Insights/Research tab changes; Shorts series for YPP creators."
+    },
+    {
+      "id": "e_20261215T023013Z_4_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 tasks: Shorts series season plan; check Studio tool access for the channel."
+    },
+    {
+      "id": "e_20261215T023013Z_5_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — Framer MCP lets outside AI tools edit sites, usage billed to that tool."
+    },
+    {
+      "id": "e_20261215T023013Z_6_claude",
+      "at": "2026-12-15T02:30:13Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 task: spec a premium external-AI connection with approval before publish."
+    },
+    {
       "id": "e_20261214T051916Z_1_claude",
       "at": "2026-12-14T05:19:16Z",
       "brand": "foliocraft",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 3 Sunverse tasks: Recap badge post (approval), Shorts hook segments, Artist Recap check."
-    },
-    {
-      "id": "e_20261203T023039Z_5_claude",
-      "at": "2026-12-03T02:30:39Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Mozilla Solo shutdown export gaps; Wix NLWeb lets AI agents query Premium sites."
-    },
-    {
-      "id": "e_20261203T023039Z_6_claude",
-      "at": "2026-12-03T02:30:39Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft tasks: continuity pledge (approval), premium portfolio Q&A spec."
-    },
-    {
-      "id": "e_20261202T023004Z_1_claude",
-      "at": "2026-12-02T02:30:04Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Instagram Effect Builder (US 18+ first) and a holiday wrapping-paper reveal Reels format."
-    },
-    {
-      "id": "e_20261202T023004Z_2_claude",
-      "at": "2026-12-02T02:30:04Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 LittleLoop tasks: Effect Builder tracking, a Stories effect concept and a holiday reveal teaser."
-    },
-    {
-      "id": "e_20261202T023004Z_3_claude",
-      "at": "2026-12-02T02:30:04Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — over 40% of Indian artists' 2025 Spotify royalties came from listeners abroad."
-    },
-    {
-      "id": "e_20261202T023004Z_4_claude",
-      "at": "2026-12-02T02:30:04Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 Sunverse task: an overseas-listener metadata plan for releases."
     }
   ]
 }

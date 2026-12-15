@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-14T02:26:04Z",
+  "updatedAt": "2026-12-15T02:30:13Z",
   "findings": [
+    {
+      "id": "f_20261215T023013Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram Content Protection flags reposts of original Reels; creators can hide or credit",
+      "insight": "Eligible creators can enroll so Instagram matches copies of their original videos on Instagram and Facebook, then track, hide, require an attribution link, or release the claim; an allow list covers own second accounts. Instagram also plans to test matching reused original audio. Check LittleLoop's eligibility and enroll so original episodes and audio are protected.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Sick of pirates and freebooters? Meta brings its \"content protection\" tool to Instagram.",
+          "url": "https://www.tubefilter.com/2026/11/17/meta-content-protection-tool-instagram-reels/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-15T02:18:00Z"
+        },
+        {
+          "title": "Instagram's New Tool Helps Creators Assert Their Rights",
+          "url": "https://petapixel.com/2026/11/18/instagrams-new-tool-helps-creators-assert-their-rights/",
+          "source": "PetaPixel",
+          "retrievedAt": "2026-12-15T02:18:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-15T02:30:13Z"
+    },
+    {
+      "id": "f_20261215T023013Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "'Copy the Monkey' Reels trend: a tossed stuffed toy lands in a pose others copy (11 Dec)",
+      "insight": "New Engen's 11 Dec trend list includes a game where a group copies the pose of a tossed stuffed monkey. It maps well to a toddler movement short: a LittleLoop character tosses a soft toy and invites viewers to copy each landing pose, using original audio and no real children on camera. Single source, so treat as a test.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram Trends: December 2026 — Updated Weekly",
+          "url": "https://newengen.com/insights/instagram-trends/",
+          "source": "New Engen",
+          "retrievedAt": "2026-12-15T02:08:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-15T02:30:13Z"
+    },
+    {
+      "id": "f_20261215T023013Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Studio: Analytics becomes Insights; Research tab adds outlier score and viewer filter",
+      "insight": "Studio's Analytics page is now Insights with plain-language summaries; Research replaces Trends and highlights outlier videos, filterable by 'Watched by my viewers'. Ask Studio on mobile excludes Official Artist Channels and made-for-kids channels. Sunverse can use Research to find formats its own audience watches elsewhere, and should confirm which tools its channel type gets.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube Studio swaps Analytics for Insights, which sums up channel numbers in plain language",
+          "url": "https://maccus.fr/en/youtube-studio-insights-research/",
+          "source": "MACCUS",
+          "retrievedAt": "2026-12-15T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-15T02:30:13Z"
+    },
+    {
+      "id": "f_20261215T023013Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "Shorts series (seasons and episodes) are live for YPP creators on web, mobile and TV",
+      "insight": "YPP creators can group Shorts into seasons and episodes with custom thumbnails and sequential playback; members can keep watching members-only episodes. YouTube told MediaPost 40% of Shorts episode views come more than 30 days after upload. Sunverse could package each release's Shorts (hook, making-of, lyric moments) as a series so they keep surfacing after launch.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Connect with creators on the biggest screen with YouTube's latest features",
+          "url": "https://blog.google/intl/en-in/products/platforms/connect-with-creators-on-the-biggest-screen-with-youtubes-latest-features/",
+          "source": "Google India Blog",
+          "retrievedAt": "2026-12-15T02:14:00Z"
+        },
+        {
+          "title": "YouTube Rolls Out 'Shorts Series' Subscriptions",
+          "url": "https://www.mediapost.com/publications/article/419074/youtube-rolls-out-shorts-series-subscriptions.html",
+          "source": "MediaPost",
+          "retrievedAt": "2026-12-15T02:14:00Z"
+        },
+        {
+          "title": "2026 YouTube Algorithm Updates: Month-by-Month Guide",
+          "url": "https://air.io/en/trending/youtube-algorithm-in-2026-month-by-month-changes-that-affect-your-views",
+          "source": "AIR Media-Tech",
+          "retrievedAt": "2026-12-15T02:10:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-15T02:30:13Z"
+    },
+    {
+      "id": "f_20261215T023013Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Framer's MCP server lets outside AI tools edit sites; AI usage billed to that tool",
+      "insight": "Framer's MCP connection lets Claude, ChatGPT or Cursor create pages, edit CMS items and review SEO; publishing happens only on explicit request and branching is opt-in. A Framer agency (updated 8 Dec) says it uses no Framer AI credits. Foliocraft could weigh a premium 'bring your own AI' connection with review-first edits and owner approval before publish.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Launches Official MCP Server, Letting Outside AI Agents Build and Edit Websites",
+          "url": "https://agilebrandguide.com/framer-launches-official-mcp-server-letting-outside-ai-agents-build-and-edit-websites/",
+          "source": "The Agile Brand Guide",
+          "retrievedAt": "2026-12-15T02:27:00Z"
+        },
+        {
+          "title": "Framer Pricing 2026: Free, $10 Basic, $30 Pro, AI Credits and ...",
+          "url": "https://goodspeed.studio/blog/framer-pricing-explained",
+          "source": "Goodspeed Studio",
+          "retrievedAt": "2026-12-15T02:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-15T02:30:13Z"
+    },
     {
       "id": "f_20261214T022604Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1146,114 +1260,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-06T02:30:00Z"
-    },
-    {
-      "id": "f_20261206T023000Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Custom Shorts thumbnails opened to all creators on desktop and mobile (announced 23 Nov)",
-      "insight": "Shorts custom thumbnails, earlier limited to Partner Program channels, are now available to every creator via YouTube Studio: upload an image or pick a frame. They matter mostly where Shorts are browsed on the channel page, so Sunverse should prepare a consistent thumbnail for each Short.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube Gives Every Shorts Creator Custom Thumbnail Control",
-          "url": "https://wersm.com/youtube-gives-every-shorts-creator-custom-thumbnail-control/",
-          "source": "WeRSM",
-          "retrievedAt": "2026-12-06T02:26:00Z"
-        },
-        {
-          "title": "YouTube Shorts Now Let Every Creator Customise Thumbnails",
-          "url": "https://www.thereelstars.com/creator-resources/youtube-shorts-now-let-every-creator-customise-thumbnails/",
-          "source": "The Reel Stars",
-          "retrievedAt": "2026-12-06T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-06T02:30:00Z"
-    },
-    {
-      "id": "f_20261206T023000Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube India's top 10 songs of 2026 span six languages; Haryanvi 'Bairan' also No. 3 on Shorts",
-      "insight": "YouTube's 2026 India song list mixes Hindi, Punjabi, Haryanvi, Malayalam, Bhojpuri and Tamil, with three Haryanvi tracks; 'Bairan' also ranked third on the Shorts songs chart. This backs the Spotify signal on YouTube itself: regional-language originals can compete with film songs on Sunverse's main platform.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube India's top 10 songs of 2026 span six different languages",
-          "url": "https://routenote.com/radar/youtube-indias-top-10-songs-of-2026-span-six-different-languages/",
-          "source": "RouteNote",
-          "retrievedAt": "2026-12-06T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-06T02:30:00Z"
-    },
-    {
-      "id": "f_20261206T023000Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace shipped portrait video aspect ratios and announced autosaved drafts with history",
-      "insight": "Squarespace's Circle Day updates added vertical video with background fill and padding (available now) and announced drafts with autosave and version history (coming soon). Foliocraft could offer a 9:16 video block for creators showing Reels/Shorts work, and autosave with restorable versions in its editor.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Circle Day 2026 Product Keynote Recap",
-          "url": "https://pros.squarespace.com/blog/product-keynote-2026",
-          "source": "Squarespace Circle",
-          "retrievedAt": "2026-12-06T02:28:00Z"
-        },
-        {
-          "title": "Circle Day 2026: Reshaping Web Design",
-          "url": "https://www.squarestylist.com/blog/circleday-2026",
-          "source": "Squarestylist",
-          "retrievedAt": "2026-12-06T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-06T02:30:00Z"
-    },
-    {
-      "id": "f_20261205T075959Z_sunverse_1",
-      "brand": "sunverse",
-      "title": "India's Music Economy Grows 45% to Rs 17,400 Cr as Monetization Lags",
-      "insight": "An EY report reveals India's music market grew 45% to Rs 17,400 crore, though creators still face difficulties monetizing demand. Sunverse should counter standard ad-share limits by exploring diversified monetization streams like direct brand partnerships, sync licensing, and multi-platform monetization.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "India’s music economy grows 45% to Rs 17,400 cr, but creators struggle to monetise demand - Exchange4Media",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3Y3dUhmT0VTZGgtRVlHUm9oVDBuX2x4RkFXempxOFEyTFZ3TUx3ZFVsZUdfSXRDUUhHVDdTWXlTUEV5TERvRURLamFMWXo0d2tEVkFJdHp3MDJwMlNRRW9GTTFEN3YwSjlhbVFSRnpkdFRRUnBYa085WV94ZEIwQkxxR1dRS2tLQlduZlZzZnh3R2h6dFc1ZXY3MDN4Q0lBQ1NFMnBlOHMwa1ppMVRVZHIxb2RTcmpBOVg2dXlYYUNGNDc3dFVLby0wTVhaWlN4aHAwcmpraHlWY2M?oc=5",
-          "source": "Exchange4Media",
-          "retrievedAt": "2026-12-05T07:58:16Z"
-        },
-        {
-          "title": "India’s Music Economy Generates Rs 17,400 Cr In 2025, Grows 45%: EY Report - Everything Experiential",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkxOM0pESGw2dnQwZUEyVmJ1TWR6VGRxYUl5eGl3cXUwa2ktdkc5YXpDV1c5anhSWmdzMm1lVDdWQTFrYVVmVEs2RWVpTjJ1VFhuWU11VFFWQ1lteDVyMmhpeThkaGhCdURzemdKVUhkd3ZodVpHdThLTVNEVmdsaGNWbUppU3A3LVlySl9NMzZMb3REWW45eG1vb0kzQWRfV1BRN0dyNzE3Y1d4LV9IMVVaRHJaTTRMU3ItRWN3?oc=5",
-          "source": "Everything Experiential",
-          "retrievedAt": "2026-12-05T07:58:16Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-05T07:59:59Z"
-    },
-    {
-      "id": "f_20261205T075959Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "AI Music Video Tools Rise for Independent Artists in 2026",
-      "insight": "New AI music video generation tools are expanding options for independent artists and creators. Sunverse can evaluate AI-assisted video workflows to accelerate visualizer and music video production for YouTube releases, effectively lowering visual production costs.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "7 Best AI Music Video Generators for Independent Artists and Content Creators in 2026 - Techloy",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlN6ZEFvNTNrQjh6UmxxX0xNeUFTQUhTSlJIZUtpcl9ibGh3S2RQelNYeXNTWmk0cmlzS2otNGdPQjVQQmphNjJCVGU4dmtTM2MtZFNlX0loMVJwU2JES2czRm9GUm9vWnVMRmVkWWF0S0hzZno1d05XVGF5TTNvQVFCTUJTQndUTDUzS1R0aEl2enlNNGtXUTJRaFB1ZWhma3NSV3pkT0t4WjZtRU44?oc=5",
-          "source": "Techloy",
-          "retrievedAt": "2026-12-05T07:58:16Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-05T07:59:59Z"
     }
   ]
 }
