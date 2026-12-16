@@ -1,6 +1,25 @@
 {
   "runs": [
     {
+      "id": "run_20261216T115559Z_ganesha_gemini",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "startedAt": "2026-12-16T11:55:05Z",
+      "finishedAt": "2026-12-16T11:55:59Z",
+      "status": "success",
+      "summary": "5 new tasks planned"
+    },
+    {
+      "id": "run_20261216T115505Z_narada_gemini",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "startedAt": "2026-12-16T11:46:58Z",
+      "finishedAt": "2026-12-16T11:55:05Z",
+      "status": "partial",
+      "summary": "2 findings across 3 brands",
+      "error": "LittleLoop: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Sunverse: This operation was aborted"
+    },
+    {
       "id": "run_20261216T023505Z_narada_claude_1",
       "agent": "narada_market_intelligence",
       "engine": "claude",
@@ -929,25 +948,6 @@
       "engine": "gemini",
       "startedAt": "2026-11-16T06:44:12Z",
       "finishedAt": "2026-11-16T06:44:12Z",
-      "status": "success",
-      "summary": "No findings from the last 7 days — nothing to plan"
-    },
-    {
-      "id": "run_20261116T064412Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-11-16T06:40:19Z",
-      "finishedAt": "2026-11-16T06:44:12Z",
-      "status": "failed",
-      "summary": "0 findings across 3 brands",
-      "error": "LittleLoop: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Sunverse: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
-    },
-    {
-      "id": "run_20261115T064614Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-11-15T06:46:14Z",
-      "finishedAt": "2026-11-15T06:46:14Z",
       "status": "success",
       "summary": "No findings from the last 7 days — nothing to plan"
     }

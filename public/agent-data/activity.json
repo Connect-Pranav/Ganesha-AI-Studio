@@ -1,6 +1,33 @@
 {
   "events": [
     {
+      "id": "e_20261216T115559Z_2_gemini",
+      "at": "2026-12-16T11:55:59Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 3 task(s) for Sunverse"
+    },
+    {
+      "id": "e_20261216T115559Z_3_gemini",
+      "at": "2026-12-16T11:55:59Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 2 task(s) for Foliocraft"
+    },
+    {
+      "id": "e_20261216T115505Z_1_gemini",
+      "at": "2026-12-16T11:55:05Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Foliocraft from 16 sources"
+    },
+    {
       "id": "e_20261216T023505Z_1_claude",
       "at": "2026-12-16T02:35:05Z",
       "brand": "littleloop",
@@ -872,33 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — 15-minute Story editing window; Edits speed curves and auto audio balancing."
-    },
-    {
-      "id": "e_20261204T023038Z_2_claude",
-      "at": "2026-12-04T02:30:38Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — non-film songs led Spotify India 2026; YouTube tests 30-day lock for mass-produced flags."
-    },
-    {
-      "id": "e_20261204T023038Z_3_claude",
-      "at": "2026-12-04T02:30:38Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Framer comments-to-agent workflow and AI localization via MCP."
-    },
-    {
-      "id": "e_20261204T023038Z_4_claude",
-      "at": "2026-12-04T02:30:38Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 LittleLoop tasks: Story post-publish check, Edits finishing spec, feature availability check."
     }
   ]
 }

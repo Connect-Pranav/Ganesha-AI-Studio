@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-16T02:35:05Z",
+  "updatedAt": "2026-12-16T11:55:05Z",
   "findings": [
+    {
+      "id": "f_20261216T115505Z_foliocraft_1",
+      "brand": "foliocraft",
+      "title": "Shopify Highlights Top Portfolio Builders and Showcase Examples for 2026",
+      "insight": "Shopify published a curated guide featuring 16 top portfolio website examples and builders for 2026. Foliocraft should audit the showcased builders and design formats to refine its template offerings and identify potential outreach opportunities for builder roundups.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "16 Best Portfolio Website Examples and Builders (2026) - Shopify",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yMWpJd1YtcFVndkJQRVY4NVpFTTJld2pmdTI1X3hjYVpsTlZWZDhvblozV0poUFZ3YmJrQVd5RFRwSkNDeXMxOFZscFgxYUpSRXpGUkh6WllqRUhmSVdLN1dKa1o?oc=5",
+          "source": "Shopify",
+          "retrievedAt": "2026-12-16T11:53:52Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-16T11:55:05Z"
+    },
+    {
+      "id": "f_20261216T115505Z_foliocraft_2",
+      "brand": "foliocraft",
+      "title": "Designmodo Identifies Leading Web Design Trends Ahead of 2027",
+      "insight": "Designmodo released its analysis on top web design trends for 2027. Foliocraft's product and design teams should align upcoming premium portfolio themes with these emerging trends to ensure user sites remain contemporary.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Top Web Design Trends for 2027 - Designmodo",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54RHFOT1NzV2JjN3Bta00wS0U4UXRlNzcxb2hZN0FJZVUxcU41Y2o0aUlWZDF6c1BkWlJmc0VjMjhDUUE5WUN4N2dTUzhremNlT3Fn?oc=5",
+          "source": "Designmodo",
+          "retrievedAt": "2026-12-16T11:53:52Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-16T11:55:05Z"
+    },
     {
       "id": "f_20261216T023505Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1236,48 +1272,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-07T02:28:54Z"
-    },
-    {
-      "id": "f_20261207T022854Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "68% of 88 design job ads ask for portfolio and case-study skills (NextLeap, 30 Nov)",
-      "insight": "NextLeap reviewed 88 design job ads from its own hiring partners (Aug-Nov 2026, 85% entry-level); 26% mention AI design tools. It sells design courses, so the sample is not representative. Foliocraft could offer a guided case-study section that prompts for problem, rationale, testing and handoff.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "UI/UX Designer Skills 2026: What 88 JDs Ask For",
-          "url": "https://nextleap.app/blog/hiring-trends/ui-ux-designer-skills-2027-what-job-descriptions-ask-for/",
-          "source": "NextLeap",
-          "retrievedAt": "2026-12-07T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-07T02:28:54Z"
-    },
-    {
-      "id": "f_20261206T074244Z_littleloop_1",
-      "brand": "littleloop",
-      "title": "Demand Grows for CoComelon Alternatives and Meaningful Screen Learning",
-      "insight": "Parents are actively looking for alternatives to mainstream toddler staples like CoComelon while scrutinizing what kids actually learn from screen time. LittleLoop can position its short-form animations as mindful, high-value learning moments that address parental fatigue with repetitive content.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "If CoComelon Is Always on in Your House, These 9 Toddler Shows Could Be the Perfect Change of Pace - Parents",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQ2F3T0tjVVd5ZjZPYmdwV0QxU3FTRVpVN0NNanlsdC0yVmVDamthdV9Vb1FIVC1WVHB0SnM5VmFuYzQxbDB3QWhFWmo0RjFLS2YxQXEzVVBxOG9QNUlsbzhCZnAxQTUwaUFBQVV4UWRLal9zVXNvSDBn?oc=5",
-          "source": "Parents",
-          "retrievedAt": "2026-12-06T07:42:24Z"
-        },
-        {
-          "title": "Are we paying enough attention to what children learn from screens? - The Daily Star",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEdOeTRjQzlVQU9ZOU1fc1o5Y2hIeXdJbDhxVUExZ3dHbmtHUGRiZERZTWd5VHFvZ1BEN2xpbmE0X21sQkxQc04zUGkwdTY2SzU4ZzRYVV8xZV93SmlDSlptaDE0dXJDTlNhMXJPVVFmWHB1bmUxam5qUFl4aGQtRXVDVGtQT1dId3F0RzNsOE81bnR6b2ZWSC1LdW1Na3c2TUtrdG1BUVQ2eEZFWHBUZm11SnI?oc=5",
-          "source": "The Daily Star",
-          "retrievedAt": "2026-12-06T07:42:24Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-06T07:42:44Z"
     }
   ]
 }

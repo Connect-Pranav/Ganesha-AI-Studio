@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-16T02:35:05Z",
+  "updatedAt": "2026-12-16T11:55:59Z",
   "tasks": [
+    {
+      "id": "t_20261216T115559Z_foliocraft_1",
+      "title": "Audit portfolio builders and showcase examples featured in Shopify's 2026 guide",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Shopify published a curated guide of 16 top portfolio builders and showcase examples. Auditing these platforms helps Foliocraft benchmark layout features and evaluate inclusion in future builder roundups.",
+      "sourceFindings": [
+        "f_20261216T115505Z_foliocraft_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-16T11:55:59Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261216T115559Z_foliocraft_2",
+      "title": "Spec premium portfolio themes incorporating Designmodo 2027 web design trends",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Designmodo outlined leading web design trends leading into 2027. Specifying upcoming premium templates against these trends ensures Foliocraft themes remain modern and competitive for design professionals.",
+      "sourceFindings": [
+        "f_20261216T115505Z_foliocraft_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-16T11:55:59Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261216T115559Z_sunverse_3",
+      "title": "Draft a creator usage policy for third-party YouTube videos using Sunverse tracks",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube's AI song replacement enables creators to swap claimed audio and drop Content ID claims. A clear, creator-friendly usage policy incentivizes video creators to keep original Sunverse music intact.",
+      "sourceFindings": [
+        "f_20261214T022604Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-16T11:55:59Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261216T115559Z_sunverse_4",
+      "title": "Analyze audience viewing patterns in YouTube Studio Insights to identify content gaps",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube Studio's Research tab now offers outlier scores and audience filtering. Analyzing formats Sunverse viewers watch on other channels helps identify high-demand music production and video concepts.",
+      "sourceFindings": [
+        "f_20261215T023013Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-16T11:55:59Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261216T115559Z_sunverse_5",
+      "title": "Formulate a YouTube Music release optimization plan to capitalize on payout growth",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube Music reached 150M subscribers and an $8B creator payout pool. Developing a release schedule and format checklist tailored to YouTube Music maximizes streaming visibility and premium royalties.",
+      "sourceFindings": [
+        "f_20261211T151713Z_sunverse_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-16T11:55:59Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
     {
       "id": "t_20261216T023505Z_littleloop_1_claude",
       "title": "Draft a 'LittleLoop year in review' carousel concept using only published episodes",
@@ -1198,86 +1278,6 @@
         "f_20261204T023038Z_littleloop_1_claude"
       ],
       "requiresApproval": true,
-      "createdAt": "2026-12-04T02:30:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_littleloop_2_claude",
-      "title": "Draft an Edits finishing spec: auto audio balance and gentle speed-curve limits",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Edits added auto audio balancing and speed curves (lit2); a spec keeps dialogue clear and pacing calm.",
-      "sourceFindings": [
-        "f_20261204T023038Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-04T02:30:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_littleloop_3_claude",
-      "title": "Check whether Edits speed curves and auto audio balancing are live on LittleLoop's account",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Rollout timing for these Edits features was not stated (lit2).",
-      "sourceFindings": [
-        "f_20261204T023038Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-04T02:30:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_sunverse_4_claude",
-      "title": "Draft an original regional-language non-film single concept for Sunverse",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Non-film and Haryanvi/Punjabi songs led India's 2026 streaming charts (sun1).",
-      "sourceFindings": [
-        "f_20261204T023038Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-04T02:30:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_sunverse_5_claude",
-      "title": "Research release patterns shared by India's 2026 non-film breakout songs",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Understand how non-film hits reached Spotify India's top 10 (sun1) before planning releases.",
-      "sourceFindings": [
-        "f_20261204T023038Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-04T02:30:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_sunverse_6_claude",
-      "title": "Add a distinct-upload check (no near-duplicate tracks or visuals) to the release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "YouTube is testing locks for channels flagged as mass-produced (sun2); low-confidence single source.",
-      "sourceFindings": [
-        "f_20261204T023038Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
       "createdAt": "2026-12-04T02:30:38Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
