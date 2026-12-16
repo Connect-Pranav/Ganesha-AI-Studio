@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-15T02:30:13Z",
+  "updatedAt": "2026-12-16T02:35:05Z",
   "findings": [
+    {
+      "id": "f_20261216T023505Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Year-end 'Wrapped' recap formats lead Reels trend lists (11 Dec)",
+      "insight": "Two weekly trend trackers list year-in-review 'Wrapped' formats: a slide carousel of the year's highlights (no audio needed) and AI chat recap screenshots. LittleLoop could post a carousel recapping its characters' year using only real episodes it published, with no invented stats and original or no audio.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram Trends: December 2026 — Updated Weekly",
+          "url": "https://newengen.com/insights/instagram-trends/",
+          "source": "NewEngen",
+          "retrievedAt": "2026-12-16T02:25:00Z"
+        },
+        {
+          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
+          "url": "https://www.later.com/blog/instagram-reels-trends",
+          "source": "Later",
+          "retrievedAt": "2026-12-16T02:33:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-16T02:35:05Z"
+    },
+    {
+      "id": "f_20261216T023505Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "'Weird everyday sound turns into a holiday song' Reels format (11 Dec)",
+      "insight": "A listed December format shows a puzzled reaction to an everyday sound that then turns into a holiday song. The tracked version uses a licensed pop track that business accounts must verify, so a LittleLoop take should use original music: a character hears a kitchen or toy sound that grows into a short original jingle.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Instagram Trends: December 2026 — Updated Weekly",
+          "url": "https://newengen.com/insights/instagram-trends/",
+          "source": "NewEngen",
+          "retrievedAt": "2026-12-16T02:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-16T02:35:05Z"
+    },
+    {
+      "id": "f_20261216T023505Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube rolls out dynamic thumbnails: up to 3 per long-form video (10 Dec)",
+      "insight": "Creators can upload up to three thumbnails (optionally with paired titles) and YouTube keeps showing each viewer the option it expects to maximise watch time, running continuously rather than as a one-off A/B test. Reported as long-form only (not Shorts or live) and set from desktop. Sunverse could prepare three distinct thumbnail/title pairs per long-form release.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making.",
+          "url": "https://tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-16T02:27:00Z"
+        },
+        {
+          "title": "YouTube starts rolling out Dynamic Thumbnails, here's what that means",
+          "url": "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
+          "source": "9to5Google",
+          "retrievedAt": "2026-12-16T02:27:00Z"
+        },
+        {
+          "title": "YouTube launches dynamic thumbnails",
+          "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
+          "source": "Social Media Today",
+          "retrievedAt": "2026-12-16T02:28:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-16T02:35:05Z"
+    },
+    {
+      "id": "f_20261216T023505Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Framer branches: edit a site copy, review the diff, apply, discard or split changes (14 Dec)",
+      "insight": "Framer branches are isolated copies where edits don't touch the live site; changes are reviewed as a diff and applied, and publishing stays a separate step. The 14 Dec update lets users discard selected changes or move them to a new branch. Foliocraft could offer a premium 'draft copy' mode so users redesign a portfolio safely before going live.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates: Branching Update",
+          "url": "https://www.framer.com/changelog",
+          "source": "Framer",
+          "retrievedAt": "2026-12-16T02:31:00Z"
+        },
+        {
+          "title": "How to use branches in Framer",
+          "url": "https://www.framer.com/help/articles/how-to-use-branches-in-framer/",
+          "source": "Framer Help",
+          "retrievedAt": "2026-12-16T02:31:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-16T02:35:05Z"
+    },
     {
       "id": "f_20261215T023013Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1182,84 +1278,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-12-06T07:42:44Z"
-    },
-    {
-      "id": "f_20261206T074327Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "Independent Music Secures 43% Share of Streaming in India",
-      "insight": "According to an EY report, independent music now captures 43% of streams in India's $1.8B music economy. For Sunverse, this highlights surging audience appetite for non-film tracks, validating increased production and promotional investment into original independent releases.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "India’s Music Economy Hits $1.8 Billion as Independent Music Claims 43% of Streams, EY Report Finds - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDBlQnBRLXZiZEVzVzViSVhSYS1fazBzdE5pVkhfT3IwM3V5TlJzdVdIQ195VTBsZWt0RjZsdDJFa1BEX1NVYkJDcHJRTUk5dkxYamF2OF9RekpkR2pYWmJZWDQ4OVpFM1lMME1RQl9YWDk5UFkyVmRiWEJlWm5mUFFLQkpGcVhXX1F3Q0R3cjljYmNHTUJlbmN3?oc=5",
-          "source": "Yahoo Finance",
-          "retrievedAt": "2026-12-06T07:42:45Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-06T07:43:27Z"
-    },
-    {
-      "id": "f_20261206T074327Z_sunverse_3",
-      "brand": "sunverse",
-      "title": "Arijit Singh Leads 2026 Streaming Charts on Both JioSaavn and Spotify",
-      "insight": "Year-end 2026 data shows Arijit Singh topping artist rankings across JioSaavn and Spotify India for an eighth consecutive year. Sunverse can leverage these listener preferences by producing heartfelt, melodic acoustic and pop tracks that align with mainstream streaming taste in India.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "JioSaavn unveils 2026 Music Trends, Arijit Singh tops Artist Rankings - MediaNews4U",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV19mLXE5MERIOXhOWkhwY0h5UmY2QzRGaldBM1pHUlJtNUVSenJlNWI5TGNqSWdnWW1BNEF4UjJWQjZoZTQwOFNfY09tTU9kSDhNeUM4eVp0d2RWc2JneW9JWlN5eVFwUHlPd2FRU1VrY0h1YVpwVWNLLXpiTktEQ19XSFQ0OWNxQS1waS1tRGVRdzRuNkxPR3F2MV95dw?oc=5",
-          "source": "MediaNews4U",
-          "retrievedAt": "2026-12-06T07:42:45Z"
-        },
-        {
-          "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped - India Today",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFBXdkFQYjRsQldycjJiUkFhUHY4MDdYRjd4NFdOUUNTMFVqV3Q2dmE2ME8zaHFiZkFsX3R6bk53VVptaGEtdGhFNXNMS0dhWUx1QXJYWGhYUTdzaGlfcXRkeFNjQk5Gc1VJS3hJcGZSeTNpSWVUcTN2WkYtRUFYZDhrR3QyVmJsRHdIMDYyTl82cXZoNTZjalQzTVhiZHEwM1JBYnlBNUk4ME51Rm5zU3BfeXBZWEVfVUhYZVp4bG0xSzgtTy1tay0yT3k1MmfSAdQBQVVfeXFMUG1WR21DRDBUQ1RQU3ExU0ROa1FpcmpTZFhnYUZNMmVrTGxxdGZRWjhGMjBKWUsyV1lBT2hXMGwtYlNmV3dUSXFGSjcyeTJabk9EaWd1ZG5xa3VHUlBCdm10MnJwWkMyMGhmdm5qaGdsWENXUldLSDNwaXpBelNPMVhBNEgxVDJXb3lyVnhFbXRoQV8xam1GMVJQTjY2ZzV4ZE1Ea2FWWTBlcWwtOU5EbFN5VExjb25sSWloRmxISWtTMXE2c3p6dHhhendlVVFYQnhRUDk?oc=5",
-          "source": "India Today",
-          "retrievedAt": "2026-12-06T07:42:45Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-06T07:43:27Z"
-    },
-    {
-      "id": "f_20261206T023000Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Edits now lists a 'Check copyright' tool for videos on iOS (SocialBee, Dec 2026)",
-      "insight": "A tracker updated 2 Dec lists a Check copyright tool for videos made in Edits on iOS, after it was reported as a test. LittleLoop can run each episode through it before posting, as a second check alongside its own music-rights step. Single source with no exact date, so confirm in the app first.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "(December 2, 2026) Instagram updates, news, and features",
-          "url": "https://socialbee.com/blog/instagram-updates-news-features/",
-          "source": "SocialBee",
-          "retrievedAt": "2026-12-06T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-06T02:30:00Z"
-    },
-    {
-      "id": "f_20261206T023000Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "'Christmas list' Reels trend runs on original audio with a text-overlay wishlist (Later, 4 Dec)",
-      "insight": "Later added a trend on 4 Dec: a text overlay about not knowing what to get, then a playful run of favourite things as a wishlist, on original audio. LittleLoop can adapt it as a character's holiday wish list of experiences (snow, friends, a cosy story) rather than products, with its own music.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-12-06T02:26:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-06T02:30:00Z"
     }
   ]
 }

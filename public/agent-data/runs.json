@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261216T023505Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-16T02:22:53Z",
+      "finishedAt": "2026-12-16T02:35:05Z",
+      "status": "success",
+      "summary": "4 findings: LittleLoop 2, Sunverse 1, Foliocraft 1. All sources retrieved this run."
+    },
+    {
+      "id": "run_20261216T023505Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-16T02:34:38Z",
+      "finishedAt": "2026-12-16T02:35:05Z",
+      "status": "success",
+      "summary": "5 tasks queued (LittleLoop 2, Sunverse 2, Foliocraft 1); carousel and Shorts-thumbnail ideas skipped as duplicates of open tasks."
+    },
+    {
       "id": "run_20261215T194033Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -930,25 +948,6 @@
       "engine": "gemini",
       "startedAt": "2026-11-15T06:46:14Z",
       "finishedAt": "2026-11-15T06:46:14Z",
-      "status": "success",
-      "summary": "No findings from the last 7 days — nothing to plan"
-    },
-    {
-      "id": "run_20261115T064614Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-11-15T06:42:35Z",
-      "finishedAt": "2026-11-15T06:46:14Z",
-      "status": "failed",
-      "summary": "0 findings across 3 brands",
-      "error": "LittleLoop: This operation was aborted | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
-    },
-    {
-      "id": "run_20261114T063611Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-11-14T06:36:11Z",
-      "finishedAt": "2026-11-14T06:36:11Z",
       "status": "success",
       "summary": "No findings from the last 7 days — nothing to plan"
     }
