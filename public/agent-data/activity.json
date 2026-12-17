@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261217T060114Z_1_gemini",
+      "at": "2026-12-17T06:01:14Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "1 new finding for LittleLoop from 9 sources"
+    },
+    {
       "id": "e_20261217T022520Z_1_claude",
       "at": "2026-12-17T02:25:20Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "gemini",
       "kind": "research",
       "text": "2 new findings for Foliocraft from 15 sources"
-    },
-    {
-      "id": "e_20261205T022956Z_1_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Instagram Amazon affiliate links in Reels (US only) and a holiday stir-and-stop gag trend."
     }
   ]
 }

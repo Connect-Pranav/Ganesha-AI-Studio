@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T02:25:20Z",
+  "updatedAt": "2026-12-17T06:03:15Z",
   "findings": [
+    {
+      "id": "f_20261217T060114Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Foundational Phonics and Counting Rhymes Anchor Preschool Feeds",
+      "insight": "Classic nursery rhymes like 'Five Little Ducks' and A-to-Z phonics songs continue to anchor toddler video programming. LittleLoop can adapt these evergreen literacy and numeracy themes into bite-sized, looping animated Reels, offering quick educational micro-breaks tailored for mobile-first parents.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Five Little Ducks🦆I Nursery Rhymes for kids I Koko Lala Rhymes - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRjV1TTJqd29YU1pObFpDVkJwcXhvZVJDblBreDRXTGhXaHloaXloc3NtTGdicmFsZjNma1pVV3g5cWRHSTdWZTRZLWlZZFE5bS00QnNR?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-17T05:59:49Z"
+        },
+        {
+          "title": "ABC Phonics Song for Toddlers | A to Z Alphabet Song for Kids - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XNTlqLTBMT0NhZ1Z5RHY4Yzg4a2pxWFJQbFQtemVmVWdyaWQ1Nkpma0tRMktzWDJmOTBvby00VkRQdw?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-17T05:59:49Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-17T06:01:14Z"
+    },
     {
       "id": "f_20261217T022520Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1248,24 +1272,6 @@
           "title": "Sport, cinema and GTA VI dominate YouTube India's trending topics for 2026",
           "url": "https://t2online.in/tech/tech-news/sport--cinema-and-gta-vi-dominate-youtube-india-s-trending-topics-for-2026/2009603",
           "source": "t2ONLINE",
-          "retrievedAt": "2026-12-08T02:29:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-08T02:29:38Z"
-    },
-    {
-      "id": "f_20261208T022938Z_foliocraft_3_claude",
-      "brand": "foliocraft",
-      "title": "UXfolio survey: 72% of design hiring reviewers prefer a portfolio website; 26% like slides",
-      "insight": "UXfolio's 2026 report (100+ hiring decision-makers, no exact date) found 72% prefer a portfolio website, versus 30% Figma prototypes, 27% PDFs and 26% slides; 71% said no AI is used in portfolio review. UXfolio sells a portfolio builder, so treat it as vendor data. Foliocraft could lead with the website and offer a slide-style presentation view of case studies.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "State of UX Portfolios 2026 Report",
-          "url": "https://uxfol.io/state-of-ux-portfolios-2026",
-          "source": "UXfolio",
           "retrievedAt": "2026-12-08T02:29:00Z"
         }
       ],
