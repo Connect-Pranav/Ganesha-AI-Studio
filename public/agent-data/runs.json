@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261217T022520Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-17T02:20:00Z",
+      "finishedAt": "2026-12-17T02:25:20Z",
+      "status": "success",
+      "summary": "4 findings: LittleLoop 1, Sunverse 1, Foliocraft 2"
+    },
+    {
+      "id": "run_20261217T022520Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-17T02:20:00Z",
+      "finishedAt": "2026-12-17T02:25:20Z",
+      "status": "success",
+      "summary": "6 tasks: LittleLoop 1, Sunverse 2, Foliocraft 3"
+    },
+    {
       "id": "run_20261216T115559Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -932,24 +950,6 @@
       "finishedAt": "2026-11-17T08:01:50Z",
       "status": "success",
       "summary": "5 new tasks planned"
-    },
-    {
-      "id": "run_20261117T080105Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-11-17T08:00:19Z",
-      "finishedAt": "2026-11-17T08:01:05Z",
-      "status": "success",
-      "summary": "5 findings across 3 brands"
-    },
-    {
-      "id": "run_20261116T064412Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-11-16T06:44:12Z",
-      "finishedAt": "2026-11-16T06:44:12Z",
-      "status": "success",
-      "summary": "No findings from the last 7 days — nothing to plan"
     }
   ]
 }

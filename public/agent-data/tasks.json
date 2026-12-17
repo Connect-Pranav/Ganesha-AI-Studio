@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-16T11:55:59Z",
+  "updatedAt": "2026-12-17T02:25:20Z",
   "tasks": [
+    {
+      "id": "t_20261217T022520Z_littleloop_1_claude",
+      "title": "Draft an 'imaginary friend' Reel concept with an original character and singalong",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: new preschool series uses imaginary friends and singalongs; test an original take for 30-60s Reels.",
+      "sourceFindings": [
+        "f_20261217T022520Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261217T022520Z_sunverse_2_claude",
+      "title": "Add a crossfade check (clean intro/outro when overlapped) to the mix brief",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun1: YouTube Music crossfade reportedly rolling out; endings and intros may blend with other tracks.",
+      "sourceFindings": [
+        "f_20261217T022520Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261217T022520Z_sunverse_3_claude",
+      "title": "Confirm whether YouTube officially launches crossfade and its overlap range",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun1 rests on user reports only (low confidence); verify before changing mastering practice.",
+      "sourceFindings": [
+        "f_20261217T022520Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261217T022520Z_foliocraft_4_claude",
+      "title": "Spec a premium inquiry intake form (project type, timeline, budget range) for portfolios",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol1: builders moving toward intake/inquiry tools; complements existing contact modal and Slack notification specs.",
+      "sourceFindings": [
+        "f_20261217T022520Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261217T022520Z_foliocraft_5_claude",
+      "title": "Track Squarespace Forma's launch and what it offers portfolio users",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "fol1 is based on secondhand reporting with no launch date; confirm features before positioning against it.",
+      "sourceFindings": [
+        "f_20261217T022520Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261217T022520Z_foliocraft_6_claude",
+      "title": "Audit templates for hero or key text baked into images; list fixes to live HTML",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "fol2: AI-readable pages need key text in HTML with clear headings; type-led heroes should stay real text.",
+      "sourceFindings": [
+        "f_20261217T022520Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-17T02:25:20Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261216T115559Z_foliocraft_1",
       "title": "Audit portfolio builders and showcase examples featured in Shopify's 2026 guide",
@@ -1183,102 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261205T022956Z_littleloop_2_claude",
-      "title": "Draft a hot-cocoa 'stir and the music stops' holiday gag concept with original music",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Trending holiday Reels gag on original audio (lit2) adapts well to a short animated episode; concept draft only, no publishing.",
-      "sourceFindings": [
-        "f_20261205T022956Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261205T022956Z_sunverse_3_claude",
-      "title": "Add a Fully/Partly/No Gen AI declaration field to every Sunverse release sheet",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "high",
-      "reason": "YouTube now excludes fully AI tracks from subscription payouts and accepts Gen AI declarations from music partners (sun1).",
-      "sourceFindings": [
-        "f_20261205T022956Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261205T022956Z_sunverse_4_claude",
-      "title": "Check how YouTube treats partly-AI tracks for subscription payouts and AI labels",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "The 4 Dec announcement (sun1) covers fully AI tracks but does not say how AI-assisted songs are paid or labelled.",
-      "sourceFindings": [
-        "f_20261205T022956Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261205T022956Z_foliocraft_5_claude",
-      "title": "Spec a no-code swipeable project-gallery carousel section for portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Framer shipped a canvas carousel effect with paging and swipe (fol1); galleries are core to portfolios.",
-      "sourceFindings": [
-        "f_20261205T022956Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261205T022956Z_foliocraft_6_claude",
-      "title": "Spec in-chat style controls (spacing, colour, font) for AI editor suggestions",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Framer's agent now renders interactive design controls in chat (fol2); Foliocraft could let users fine-tune AI edits without re-prompting.",
-      "sourceFindings": [
-        "f_20261205T022956Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-05T02:29:56Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261204T023038Z_littleloop_1_claude",
-      "title": "Add a 15-minute post-publish Story check (text, music, stickers) to the episode SOP",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Stories can now be edited for 15 minutes after posting (lit1); fixes to live Stories need owner approval.",
-      "sourceFindings": [
-        "f_20261204T023038Z_littleloop_1_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-04T02:30:38Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

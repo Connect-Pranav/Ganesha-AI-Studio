@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-16T11:55:05Z",
+  "updatedAt": "2026-12-17T02:25:20Z",
   "findings": [
+    {
+      "id": "f_20261217T022520Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Nick preschool series Tralala (25 Dec) is built on singalongs and imaginary friends",
+      "insight": "A new preschool series premiering 25 Dec on Nickelodeon (US) uses ~7-min episodes with original songs and singalongs, and gives its frog heroine imaginary friends (a bat, a tree, a talking hill). LittleLoop could test its own recurring 'imaginary friend' device in 30-60s Reels with an original singalong, using its own designs only.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Nickelodeon to Premiere New Preschool Series 'Tralala' on December 25",
+          "url": "https://www.nickalive.net/2026/12/nickelodeon-to-premiere-new-preschool.html",
+          "source": "NickALive!",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-17T02:25:20Z"
+    },
+    {
+      "id": "f_20261217T022520Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "YouTube Music reportedly starts rolling out adjustable crossfade on iPhone (16 Dec)",
+      "insight": "Reports based on some iPhone users (US, South Africa) describe a crossfade toggle and length slider in YouTube Music playback settings; not seen on Android and no official announcement found. If it spreads, the last and first seconds of Sunverse tracks may blend with other songs, so endings and intros should still sound clean when overlapped.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "YouTube Music begins rolling out adjustable crossfade",
+          "url": "https://web.matrixnews.in/news/ipssqpag7qtfy/youtube-music-begins-rolling-out-adjustable-crossfade",
+          "source": "Matrix News",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        },
+        {
+          "title": "YouTube Music's long-awaited crossfade feature is starting to reach users",
+          "url": "https://chuckyscarnage.tech.blog/2026/12/16/youtube-musics-long-awaited-crossfade-feature-is-starting-to-reach-users/",
+          "source": "ChuckysCarnage",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-17T02:25:20Z"
+    },
+    {
+      "id": "f_20261217T022520Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Squarespace is building 'Forma', an AI product that may make intake apps and reply agents",
+      "insight": "Secondhand summaries of a Business Insider report (15 Dec) say Squarespace's Forma, with no launch date, may let businesses create booking/intake apps and an agent that answers inquiries. Builders are moving from pages to working client tools; Foliocraft could give freelancers a structured inquiry intake on their portfolio.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Squarespace CEO has gone founder mode, using coding agents for its big AI pivot",
+          "url": "https://sureno.ai/news/2026-12-15/squarespaces-ceo-has-gone-founder-mode-with-coding-agents-for-its-big-ai-pivot",
+          "source": "Sureno (summarising Business Insider)",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        },
+        {
+          "title": "Squarespace Prepares Forma, Its CEO Joins the Code",
+          "url": "https://fluf.io/seller-news/story/squarespace-prepares-forma-its-ceo-joins-the-code-127326",
+          "source": "FLUF Seller News",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-17T02:25:20Z"
+    },
+    {
+      "id": "f_20261217T022520Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Dribbble's 2027 trends: type-led layouts, signature visuals and AI-readable pages (15 Dec)",
+      "insight": "Agencies quoted by Dribbble point to oversized expressive type, a signature visual style and expressive minimalism to stand out from AI imagery, plus pages whose key text sits in HTML with clear headings so AI search can cite them. Foliocraft templates could pair a type-led hero with real HTML text rather than text baked into images.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Top Design Trends for 2027: Agentic UX, Distinctive Branding, and AI-Ready Web Design",
+          "url": "https://dribbble.com/stories/2026/12/15/top-design-trends-2027",
+          "source": "Dribbble",
+          "retrievedAt": "2026-12-17T02:25:20Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-17T02:25:20Z"
+    },
     {
       "id": "f_20261216T115505Z_foliocraft_1",
       "brand": "foliocraft",
@@ -1188,90 +1272,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-08T02:29:38Z"
-    },
-    {
-      "id": "f_20261207T022854Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram tests 90-minute widescreen \"Features\"; long Reels get no new-audience reach",
-      "insight": "Features is still limited to beta creators in Brazil and the US, with no wider date. Creators can link up to eight Reels to one long video. Kapwing notes Reels over three minutes are not recommended to new audiences. LittleLoop should keep episodes well under three minutes and save clean masters for a later 16:9 compilation.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "How to Make Features, the new Long-Form Videos on Instagram (2026 Guide)",
-          "url": "https://www.kapwing.com/resources/how-to-make-long-form-videos-on-instagram-2026-guide/",
-          "source": "Kapwing",
-          "retrievedAt": "2026-12-07T02:24:00Z"
-        },
-        {
-          "title": "Instagram new features, December 2026: what is new and what matters",
-          "url": "https://postd.ai/blog/news/instagram-new-features-december-2026",
-          "source": "postd.ai",
-          "retrievedAt": "2026-12-07T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-07T02:28:54Z"
-    },
-    {
-      "id": "f_20261207T022854Z_sunverse_2_claude",
-      "brand": "sunverse",
-      "title": "YouTube launches singing-voice likeness detection for participating artists (4 Dec)",
-      "insight": "It finds AI imitations of an enrolled artist's singing voice; the artist can request removal or leave the video up, but cannot yet monetise matches. Sign-up criteria are not stated. Sunverse should never prompt AI vocals to resemble a known singer, and keep consent or voice-source records per release.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube cuts AI-generated music payouts, launches vocal likeness detection",
-          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
-          "source": "Axios",
-          "retrievedAt": "2026-12-07T02:27:00Z"
-        },
-        {
-          "title": "YouTube AI Voice Detection: Speaking Voices Next",
-          "url": "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/",
-          "source": "Voice Over Herald",
-          "retrievedAt": "2026-12-07T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-07T02:28:54Z"
-    },
-    {
-      "id": "f_20261207T022854Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Two lyricists made Spotify India's 2026 Top 10 Artists for the first time together",
-      "insight": "Billboard India reports Irshad Kamil (No. 9) and Amitabh Bhattacharya (No. 10) are the first lyricists to share the annual list. It suggests proper writer credits feed discovery. Sunverse should credit songwriting consistently under a brand or pen name on every release, and could test a lyric-led video format.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Spotify Wrapped 2026: 5 Surprises From India's Charts",
-          "url": "https://billboardind.com/spotify-wrapped-2026/",
-          "source": "Billboard India",
-          "retrievedAt": "2026-12-07T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-07T02:28:54Z"
-    },
-    {
-      "id": "f_20261207T022854Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Pixieset adds six niche portfolio templates and sidebar menus (1 Dec)",
-      "insight": "The new photography designs each target one niche: wedding, sports, editorial, pet, automotive and real estate. Flex templates can switch to side navigation from the header layout menu. Foliocraft could name templates by profession and offer a one-click sidebar layout instead of adding generic themes.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "NEW! Fresh portfolio templates and sidebar menus for your website",
-          "url": "https://blog.pixieset.com/blog/portfolio-templates-sidebar-menu/",
-          "source": "Pixieset",
-          "retrievedAt": "2026-12-07T02:27:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-07T02:28:54Z"
     }
   ]
 }

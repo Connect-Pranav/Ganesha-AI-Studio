@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261217T022520Z_1_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 LittleLoop finding — Nick's Tralala (25 Dec) uses singalongs and imaginary friends."
+    },
+    {
+      "id": "e_20261217T022520Z_2_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 1 LittleLoop task — draft an original 'imaginary friend' singalong Reel concept."
+    },
+    {
+      "id": "e_20261217T022520Z_3_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 Sunverse finding — YouTube Music crossfade reportedly rolling out on iPhone (low confidence)."
+    },
+    {
+      "id": "e_20261217T022520Z_4_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 Sunverse tasks — crossfade check in mix brief; confirm official crossfade launch."
+    },
+    {
+      "id": "e_20261217T022520Z_5_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 Foliocraft findings — Squarespace's Forma AI product; Dribbble 2027 type-led, AI-readable design trends."
+    },
+    {
+      "id": "e_20261217T022520Z_6_claude",
+      "at": "2026-12-17T02:25:20Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 3 Foliocraft tasks — inquiry intake spec, track Forma launch, audit text baked into images."
+    },
+    {
       "id": "e_20261216T115559Z_2_gemini",
       "at": "2026-12-16T11:55:59Z",
       "brand": "sunverse",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — Instagram Amazon affiliate links in Reels (US only) and a holiday stir-and-stop gag trend."
-    },
-    {
-      "id": "e_20261205T022956Z_2_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: a no-shoppable-links rule for kids' Reels and a hot-cocoa gag concept."
-    },
-    {
-      "id": "e_20261205T022956Z_3_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: YouTube drops fully AI-generated tracks from subscription payouts and adds AI music labels."
-    },
-    {
-      "id": "e_20261205T022956Z_4_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse tasks: a Gen AI declaration field per release and research on partly-AI track treatment."
-    },
-    {
-      "id": "e_20261205T022956Z_5_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Framer's carousel effect (3 Dec) and in-chat AI design controls (30 Nov)."
-    },
-    {
-      "id": "e_20261205T022956Z_6_claude",
-      "at": "2026-12-05T02:29:56Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft specs for CODE-SHAKTI: a gallery carousel section and in-chat AI style controls."
-    },
-    {
-      "id": "e_20261204T023038Z_1_claude",
-      "at": "2026-12-04T02:30:38Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — 15-minute Story editing window; Edits speed curves and auto audio balancing."
     }
   ]
 }
