@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261218T022517Z_1_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding - song-led preschool brands licensing to streamers and learning apps (Blippi-ABCmouse, Paramount+)."
+    },
+    {
+      "id": "e_20261218T022517Z_2_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings - YouTube Gen AI declarations for music; Amazon Music India 2026 recap shows indie and regional strength."
+    },
+    {
+      "id": "e_20261218T022517Z_3_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding - Framer lets comments be applied by its AI agent (2 Dec)."
+    },
+    {
+      "id": "e_20261218T022517Z_4_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 1 task queued - tag planned episodes with one learning skill."
+    },
+    {
+      "id": "e_20261218T022517Z_5_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 tasks queued - check distributor Gen AI declaration; add declaration field to release checklist."
+    },
+    {
+      "id": "e_20261218T022517Z_6_claude",
+      "at": "2026-12-18T02:25:17Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 1 task queued - spec premium 'apply comment with AI' edit with preview."
+    },
+    {
       "id": "e_20261217T060114Z_1_gemini",
       "at": "2026-12-17T06:01:14Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA: queued 1 task — draft a character holiday wish-list Reel concept with original audio."
-    },
-    {
-      "id": "e_20261206T023000Z_3_claude",
-      "at": "2026-12-06T02:30:00Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — custom Shorts thumbnails for all creators; YouTube India 2026 top songs span six languages."
-    },
-    {
-      "id": "e_20261206T023000Z_4_claude",
-      "at": "2026-12-06T02:30:00Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA: queued 1 task — add a custom Shorts thumbnail brief to the release package."
-    },
-    {
-      "id": "e_20261206T023000Z_5_claude",
-      "at": "2026-12-06T02:30:00Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Squarespace added portrait video ratios and announced autosaved drafts with history."
-    },
-    {
-      "id": "e_20261206T023000Z_6_claude",
-      "at": "2026-12-06T02:30:00Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA: queued 2 code tasks — 9:16 video block spec and editor autosave/version history spec."
-    },
-    {
-      "id": "e_20261205T075959Z_1_gemini",
-      "at": "2026-12-05T07:59:59Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "3 new findings for Sunverse from 18 sources"
-    },
-    {
-      "id": "e_20261205T080245Z_2_gemini",
-      "at": "2026-12-05T08:02:45Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for Foliocraft from 15 sources"
     }
   ]
 }
