@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-18T02:25:17Z",
+  "updatedAt": "2026-12-18T05:33:59Z",
   "findings": [
+    {
+      "id": "f_20261218T053359Z_foliocraft_1",
+      "brand": "foliocraft",
+      "title": "Frictionless static export tools reduce migration barriers",
+      "insight": "New browser tools like Static.app's Chrome extension allow users to move websites to static hosting in three clicks. Foliocraft should ensure its portfolio builder offers integrated value—such as managed client inquiries and interactive galleries—that static hosting cannot replicate, minimizing creator churn.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "How to Move Your Website to Static Hosting in Three Clicks with the Static.app Chrome Extension - Designmodo",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MEtUZ2oyc1ZvUmtjNXBKYlROcktyY05STkV5UXJOM3VSMURQMkJSa3FsUUlEXzZ3cjJ5UnR0YnlMZm82ZE5KQk5KRUtPbzkyaGlTLU5oVzdEMFZ0UFc3MA?oc=5",
+          "source": "Designmodo",
+          "retrievedAt": "2026-12-18T05:33:01Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-18T05:33:59Z"
+    },
+    {
+      "id": "f_20261218T053359Z_foliocraft_2",
+      "brand": "foliocraft",
+      "title": "Free CMS themes highlight commoditization of basic web layouts",
+      "insight": "Hostinger's curated list of 30 free WordPress themes shows the persistent competition from open-source alternatives. Foliocraft must clearly distinguish its paid portfolio offering with specialized workflows, instant publishing, and zero-maintenance styling that outpace cumbersome template setups.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "30 best free WordPress themes – a complete list 2026 - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HVnRUcWNCZVp3QTc2NDZWVlR6eG9aY3hqVUlKNVp1UzR6c05yVVlEVXRmclViQUVZNHZnbGE4NjhrSWVMcmM5V0hVTjkzaHZ4RzRnUnczUHNpbmVsSzhJVzdfMFBROVhMbkQzOGZ4cjYyXzRD?oc=5",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-18T05:33:01Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-18T05:33:59Z"
+    },
     {
       "id": "f_20261218T022517Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1230,48 +1266,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-12-09T11:37:23Z"
-    },
-    {
-      "id": "f_20261209T022905Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram stops recommending unlabelled realistic AI posts; animation is exempt (2 Dec)",
-      "insight": "Since 2 Dec, realistic AI posts without a label reach followers only. Two reports say cartoons and animation need no label, so LittleLoop episodes should be unaffected. Highly realistic 3D is unclear. Keep the style plainly animated, label any realistic AI scene or voice, and request a review if a post is wrongly flagged.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram Stops Recommending Unlabelled Realistic AI Posts",
-          "url": "https://www.thekeyword.co/news/instagram-ai-label-recommendations",
-          "source": "The Keyword",
-          "retrievedAt": "2026-12-09T02:29:05Z"
-        },
-        {
-          "title": "Instagram AI Label: Skip It and Your Reels Lose Reach",
-          "url": "https://www.geekman.in/instagram-ai-label/",
-          "source": "Geekman",
-          "retrievedAt": "2026-12-09T02:29:05Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-09T02:29:05Z"
-    },
-    {
-      "id": "f_20261209T022905Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Big Shot Pictures buys 212 YouTube channels and 18 preschool properties from Amuse (8 Dec)",
-      "insight": "TheWrap reports the bundle draws about 250 million views a month; the price was not disclosed. Preschool buyers are consolidating owned characters and channels. LittleLoop could keep recurring original characters and clear ownership records for every episode.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Brian Robbins' Big Shot Pictures Adds Over 200 YouTube Channels From Amuse Animation",
-          "url": "https://thewrap.com/industry-news/business/brian-robbins-big-shot-pictures-amuse-animation-youtube-channel-acquisition",
-          "source": "TheWrap",
-          "retrievedAt": "2026-12-09T02:29:05Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-09T02:29:05Z"
     }
   ]
 }

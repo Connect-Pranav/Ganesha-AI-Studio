@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-18T02:25:17Z",
+  "updatedAt": "2026-12-18T05:36:48Z",
   "tasks": [
+    {
+      "id": "t_20261218T053648Z_littleloop_1",
+      "title": "Draft an A-to-Z phonics looping Reel concept focused on letter sounds for toddlers",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Foundational phonics songs continue to anchor preschool video feeds. Adapting letter sounds into bite-sized looping animated micro-breaks offers educational content tailored for mobile parents.",
+      "sourceFindings": [
+        "f_20261217T060114Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_littleloop_2",
+      "title": "Research educational app and streaming licensing packaging standards for preschool IP",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Preschool brands like Blippi and Moonbug are actively licensing into apps and streaming platforms. Researching packaging standards ensures LittleLoop shorts and characters remain catalog-ready.",
+      "sourceFindings": [
+        "f_20261218T022517Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_littleloop_3",
+      "title": "Draft a toddler morning-greeting Reel concept featuring basic reviewed sign gestures",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Emmy nominations reflect rising demand for inclusive, song-led toddler animation. Developing a simple greeting short with verified sign-language gestures introduces gentle and inclusive micro-learning.",
+      "sourceFindings": [
+        "f_20261213T022548Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_sunverse_4",
+      "title": "Draft a concept for a regional Malayalam adaptation of a top Sunverse track",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Amazon Music India reported Malayalam as the most engaged regional scene, alongside indie tracks breaking into the top 20. Adapting a proven Sunverse original into Malayalam tests regional demand.",
+      "sourceFindings": [
+        "f_20261218T022517Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_sunverse_5",
+      "title": "Draft a vernacular folk-pop fusion production brief integrating North Indian styles",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Haryanvi track Bairan topping Spotify Wrapped highlights the streaming power of regional vernacular music. A production brief blending modern pop with regional folk helps capture domestic velocity.",
+      "sourceFindings": [
+        "f_20261213T133501Z_sunverse_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_sunverse_6",
+      "title": "Research direct-to-consumer monetization models for indie music artists in India",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "With India's music economy expanding to Rs 17,400 crore while monetisation hurdles persist, identifying alternative D2C models such as digital collectibles and fan communities provides revenue options.",
+      "sourceFindings": [
+        "f_20261212T145348Z_sunverse_3"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_foliocraft_7",
+      "title": "Spec interactive client-proofing gallery blocks with live visitor feedback",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Static site export tools simplify migration to free hosting. Providing interactive proofing galleries with live comments builds deep platform value that basic static exports cannot replicate.",
+      "sourceFindings": [
+        "f_20261218T053359Z_foliocraft_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_foliocraft_8",
+      "title": "Analyze Hostinger's top 30 free WordPress themes for workflow and layout gaps",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Curated lists of free CMS themes highlight template commoditization. Auditing their friction and missing features helps Foliocraft clarify its value proposition around zero-maintenance instant publishing.",
+      "sourceFindings": [
+        "f_20261218T053359Z_foliocraft_2"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261218T053648Z_foliocraft_9",
+      "title": "Spec a type-led minimalist portfolio theme template with semantic HTML headers",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Dribbble's 2027 design trends stress expressive typography and crawlable semantic HTML over images. Specing a clean type-led theme improves distinctiveness and search visibility across AI answer engines.",
+      "sourceFindings": [
+        "f_20261217T022520Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-18T05:36:48Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
     {
       "id": "t_20261218T022517Z_littleloop_1_claude",
       "title": "Draft a learning-skill tag list and tag each planned LittleLoop episode with one skill",
@@ -1135,150 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-07T02:28:54Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261207T022854Z_foliocraft_4_claude",
-      "title": "Spec profession-named templates with a one-click sidebar navigation option",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "f_20261207T022854Z_foliocraft_4_claude: Pixieset now ships niche-specific portfolio templates and switchable side navigation.",
-      "sourceFindings": [
-        "f_20261207T022854Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-07T02:28:54Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261207T022854Z_foliocraft_5_claude",
-      "title": "Spec a guided case-study section (problem, rationale, testing, handoff)",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "f_20261207T022854Z_foliocraft_5_claude: case-study storytelling appeared in most of the design job ads sampled; low confidence because the sample is one course provider's partners.",
-      "sourceFindings": [
-        "f_20261207T022854Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-07T02:28:54Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261206T074432Z_littleloop_1",
-      "title": "Draft a mindful toddler learning episode concept addressing parental fatigue",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Rising parental fatigue with hyper-stimulating toddler shows creates an opening for LittleLoop to demonstrate calm, intentional learning moments in short-form animation.",
-      "sourceFindings": [
-        "f_20261206T074244Z_littleloop_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T074432Z_littleloop_2",
-      "title": "Research parent criteria for toddler screen time alternatives to CoComelon",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Understanding specific parental complaints about mainstream toddler content will help refine LittleLoop's narrative themes, visual pacing, and messaging strategy.",
-      "sourceFindings": [
-        "f_20261206T074244Z_littleloop_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T074432Z_sunverse_3",
-      "title": "Draft an acoustic pop single concept reflecting Indian streaming chart trends",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Mainstream chart dominance by melodic acoustic pop across JioSaavn and Spotify highlights sustained listener preference that Sunverse can target with original indie singles.",
-      "sourceFindings": [
-        "f_20261206T074327Z_sunverse_3"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T074432Z_sunverse_4",
-      "title": "Research sync licensing and brand partnership opportunities for Indian indie music",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "With the Indian music market expanding rapidly while ad monetization lags, sync deals and brand partnerships offer crucial alternative revenue channels for independent catalogs.",
-      "sourceFindings": [
-        "f_20261205T075959Z_sunverse_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T074432Z_sunverse_5",
-      "title": "Benchmark AI music video generation tools for YouTube visualizer production",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "AI-assisted video workflows can reduce production costs and speed up delivery of compelling visualizers and video assets for Sunverse's YouTube releases.",
-      "sourceFindings": [
-        "f_20261205T075959Z_sunverse_2"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T074432Z_foliocraft_6",
-      "title": "Benchmark Wix Portfolio free tier features and AI tools against Foliocraft",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Industry focus on 2027 AI builder capabilities and Wix's free portfolio tier necessitates a comparative benchmark to ensure Foliocraft's premium value proposition remains competitive.",
-      "sourceFindings": [
-        "f_20261205T080245Z_foliocraft_4"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T07:44:32Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261206T023000Z_littleloop_1_claude",
-      "title": "Draft a character holiday 'wish list' Reel concept (experiences, not products), original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Later's 4 Dec 'Christmas list' trend runs on original audio (lit1 not tasked: open SOP and tracking tasks already cover it). Concept draft only; posting needs approval later.",
-      "sourceFindings": [
-        "f_20261206T023000Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-06T02:30:00Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }
