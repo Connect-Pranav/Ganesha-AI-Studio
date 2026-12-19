@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-18T05:36:48Z",
+  "updatedAt": "2026-12-19T02:30:16Z",
   "tasks": [
+    {
+      "id": "t_20261219T023016Z_littleloop_1_claude",
+      "title": "Draft a 5-night bedtime countdown Reel mini-series concept with original audio",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Nightly countdown formats are trending in December (lit1); concept draft only, original character and audio.",
+      "sourceFindings": [
+        "f_20261219T023016Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261219T023016Z_littleloop_2_claude",
+      "title": "Draft a paper-cutout stop-motion style test brief for one LittleLoop character",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Handmade paper-cutout look appears in trend reports (lit2, low confidence); test before any style change.",
+      "sourceFindings": [
+        "f_20261219T023016Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261219T023016Z_sunverse_3_claude",
+      "title": "Check if Sunverse can enrol in YouTube singing-voice likeness detection",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "YouTube began rolling out voice likeness detection for participating artists (sun1); eligibility not stated publicly.",
+      "sourceFindings": [
+        "f_20261219T023016Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261219T023016Z_sunverse_4_claude",
+      "title": "Review Lyria 4 terms (output rights, commercial use, SynthID) before any Sunverse trial",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Lyria 4 offers section and stem editing with watermarked output (sun2); terms and access tier must be verified first.",
+      "sourceFindings": [
+        "f_20261219T023016Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261219T023016Z_foliocraft_5_claude",
+      "title": "Spec a premium unified inbox for portfolio contact-form and chat inquiries",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "GoDaddy's Airo combines form and chat messages in one inbox (fol1); spec only, no build or deploy.",
+      "sourceFindings": [
+        "f_20261219T023016Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261219T023016Z_foliocraft_6_claude",
+      "title": "Research profession-specific portfolio build flows offered by rival builders",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "GoDaddy packaged its AI builder for one vertical (fol1); check whether portfolio builders do the same by profession.",
+      "sourceFindings": [
+        "f_20261219T023016Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T02:30:16Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261218T053648Z_littleloop_1",
       "title": "Draft an A-to-Z phonics looping Reel concept focused on letter sounds for toddlers",
@@ -1183,102 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_foliocraft_6_claude",
-      "title": "Spec a premium share kit turning a portfolio project into Reel/Story assets (no auto-post)",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "fol2: Wix generates and posts brand-styled Reels and Stories; Foliocraft spec should export assets and leave any posting to explicit user approval.",
-      "sourceFindings": [
-        "f_20261210T022435Z_foliocraft_6_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261208T022938Z_littleloop_1_claude",
-      "title": "Check outcomes of the 7 and 10 Dec Supreme Court child-safety hearings and any draft IT Rules",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: an under-18 account bar is proposed but not in force; LittleLoop needs the hearing outcomes and any treatment of parent-run accounts.",
-      "sourceFindings": [
-        "f_20261208T022938Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-08T02:29:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261208T022938Z_foliocraft_2_claude",
-      "title": "Spec a slide-style presentation view generated from a portfolio case study",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "fol1: vendor survey shows websites preferred, with about a quarter of reviewers also liking slides; a view of the same content could serve both.",
-      "sourceFindings": [
-        "f_20261208T022938Z_foliocraft_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-08T02:29:38Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261207T022854Z_littleloop_1_claude",
-      "title": "Draft an episode master spec: under 3 min, with 16:9-safe framing for future compilations",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "f_20261207T022854Z_littleloop_1_claude: long Reels reportedly lose new-audience reach, and Features is widescreen. Keeps LittleLoop ready without depending on a limited beta.",
-      "sourceFindings": [
-        "f_20261207T022854Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-07T02:28:54Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261207T022854Z_sunverse_2_claude",
-      "title": "Add a no-voice-imitation rule and voice-source record to the Sunverse release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "high",
-      "reason": "f_20261207T022854Z_sunverse_2_claude: YouTube now detects AI imitations of enrolled artists' singing voices and they can request removal. Differs from the open no-AI-covers check, which covers songs, not voices.",
-      "sourceFindings": [
-        "f_20261207T022854Z_sunverse_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-07T02:28:54Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261207T022854Z_sunverse_3_claude",
-      "title": "Draft a lyric-led video format concept for one original Sunverse track",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "f_20261207T022854Z_sunverse_3_claude: lyricists reached Spotify India's Top 10 Artists, suggesting interest in writing. Concept only; nothing is published.",
-      "sourceFindings": [
-        "f_20261207T022854Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-07T02:28:54Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

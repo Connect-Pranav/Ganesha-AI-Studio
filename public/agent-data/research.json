@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-18T05:33:59Z",
+  "updatedAt": "2026-12-19T02:30:16Z",
   "findings": [
+    {
+      "id": "f_20261219T023016Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Nightly countdown series are a December Reels mechanic: one short idea per night to a date",
+      "insight": "Trend trackers list a parent-led 'one idea per night until Christmas Eve' Reels format and a finite countdown challenge. LittleLoop could test a short numbered bedtime-countdown mini-series with one original character and original audio (no branded characters or chart songs), each episode self-contained.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram Reels Trends: Trending Audio and Songs This Week",
+          "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
+          "source": "SocialPilot",
+          "retrievedAt": "2026-12-19T02:16:00Z"
+        },
+        {
+          "title": "What Is Trending on Instagram — December 2026 Weekly Report",
+          "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
+          "source": "Lightreel",
+          "retrievedAt": "2026-12-19T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-19T02:30:16Z"
+    },
+    {
+      "id": "f_20261219T023016Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Handmade paper-cutout stop-motion look cited among early-December Reels formats",
+      "insight": "A weekly Instagram trend report (28 Nov-5 Dec) highlights a brand's year-end recap done as paper-cutout stop-motion. A tactile, handmade look may help LittleLoop stand apart from generic AI-animation styles; worth a one-character style test before changing the series look.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "What Is Trending on Instagram — December 2026 Weekly Report",
+          "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
+          "source": "Lightreel",
+          "retrievedAt": "2026-12-19T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-19T02:30:16Z"
+    },
+    {
+      "id": "f_20261219T023016Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube starts rolling out singing-voice likeness detection for participating artists (7 Dec)",
+      "insight": "YouTube is extending likeness detection to AI content imitating an artist's singing voice; the artist or their representative chooses removal or leaving it up. Sunverse should check whether its channel can enrol so AI clones of its vocalists can be found, and keep its own releases free of voice imitation.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube wants people to stop uploading AI music slop—but it won't ban generated tracks",
+          "url": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-19T02:13:00Z"
+        },
+        {
+          "title": "YouTube introduces new updates for music artists as AI changes music",
+          "url": "https://www.thetechoutlook.com/news/apps/youtube-introduces-new-updates-for-music-artists-as-ai-changes-music/",
+          "source": "The Tech Outlook",
+          "retrievedAt": "2026-12-19T02:12:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-19T02:30:16Z"
+    },
+    {
+      "id": "f_20261219T023016Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "Google's Lyria 4 (15 Dec) edits song sections and stems around uploaded audio",
+      "insight": "Lyria 4 plans a timestamped song outline, lets users revise one section or instrument, and builds on uploaded stems or hummed ideas; outputs carry a SynthID watermark. Gemini app access is an Ultra-tier preview. Any Sunverse use should stay assistive (sketches, arrangements), be logged, and match its YouTube Gen AI declaration.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Google launches Lyria 4: An AI music model 'built to work like a collaborator in the studio'",
+          "url": "https://musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio",
+          "source": "Music Business Worldwide",
+          "retrievedAt": "2026-12-19T02:26:00Z"
+        },
+        {
+          "title": "Lyria 4 music",
+          "url": "https://9to5google.com/2026/12/15/lyria-4-music/",
+          "source": "9to5Google",
+          "retrievedAt": "2026-12-19T02:26:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-19T02:30:16Z"
+    },
+    {
+      "id": "f_20261219T023016Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "GoDaddy Airo vertical builder (16 Dec): build and preview free, paid plan to publish",
+      "insight": "GoDaddy packaged its AI builder for one vertical (food and drink) with voice/text building, a combined inbox for form and chat messages, and a paywall at publish rather than at build. Foliocraft could weigh a profession-specific build flow and a unified inquiry inbox as premium features.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "GoDaddy Airo AI Builder Serves Up a Simpler Way for Food and Beverage Businesses to Get Online",
+          "url": "https://www.prnewswire.com/news-releases/godaddy-airo-ai-builder-serves-up-a-simpler-way-for-food-and-beverage-businesses-to-get-online-302969344.html",
+          "source": "GoDaddy via PR Newswire",
+          "retrievedAt": "2026-12-19T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-19T02:30:16Z"
+    },
     {
       "id": "f_20261218T053359Z_foliocraft_1",
       "brand": "foliocraft",
@@ -1176,96 +1284,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261210T022435Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "No India date or detection method yet for YouTube's fully-AI royalty cut (as of 6 Dec)",
-      "insight": "IBTimes India reports YouTube has not set an India implementation date or explained how it decides a track is fully AI-generated; human-led songs using AI for arrangement are not automatically excluded from subscription payouts. Sunverse should keep records of human contributions per track until criteria are published.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube AI music monetisation rules: Will Indian music creators lose royalties? What changes for AI-generated songs",
-          "url": "https://www.ibtimes.co.in/youtube-ai-music-monetisation-rules-will-indian-music-creators-lose-royalties-what-changes-908953",
-          "source": "IBTimes India",
-          "retrievedAt": "2026-12-10T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261210T022435Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Wix SEO panel now suggests missing pages and builds them in one click (2 Dec)",
-      "insight": "Wix's Growth Opportunities tool proposes pages a site lacks, explains why each could bring traffic, and creates them with its AI assistant. Foliocraft could offer a premium SEO check that suggests portfolio pages (services, about, case studies) that users are missing.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Wix Updates",
-          "url": "https://www.wix.com/updates",
-          "source": "Wix",
-          "retrievedAt": "2026-12-10T02:22:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261210T022435Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Wix's Wixel now creates brand-styled Reels and Stories and posts them (2 Dec)",
-      "insight": "Wix added a feature that generates on-trend Stories and Reels in a site's brand style and posts them to linked social accounts. Foliocraft could offer a premium share kit that turns a portfolio project into social-ready assets, with posting left to the user's explicit approval.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Wix Updates",
-          "url": "https://www.wix.com/updates",
-          "source": "Wix",
-          "retrievedAt": "2026-12-10T02:22:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261209T113723Z_sunverse_1",
-      "brand": "sunverse",
-      "title": "YouTube Grows in the Living Room as Questions Over Ad Revenue Linger",
-      "insight": "With YouTube expanding into the living room, Sunverse should produce high-resolution, long-form music and visualizer formats tailored for connected TV viewing, while monitoring how living room ad monetization develops.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube enters the living room, but is ad money following just yet? - Exchange4Media",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0FBaFNEU09jdHFmblB3SnZSRW5RUjNZM05EMW9aZWY0a25pRTRreFo4NDBrckVRTjE2dWdiQnJqMkl0QXJ2NlJLekNkczRzQVd4bXRfWkdhOUNpbHZULVE3dTNiWnhGaXR3T3NiQ0tlVGtyQmgtYWEwU29xeVdvZ3BRTnBSM2RVM1ktSkNHUmhra0ZwanBIV0wzT1hGbEZuNTBsUDdscnBIVjZweEpVMDVsMjBMbmM5UzhiQk1n?oc=5",
-          "source": "Exchange4Media",
-          "retrievedAt": "2026-12-09T11:36:23Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-09T11:37:23Z"
-    },
-    {
-      "id": "f_20261209T113723Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "Independent Music Scene Finds Grassroots Support in Regional Showcases",
-      "insight": "Initiatives like the Kolkata Rock Revival highlighting local independent acts show sustained grassroots interest in indie music, presenting Sunverse with opportunities to scout authentic regional talent and feature indie rock projects on YouTube.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "The fourth edition of Kolkata Rock Revival champions the city’s independent music scene - t2ONLINE",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM1ZnR3dCaW9SR3ZaWXhDYTF1dmlVNkFUZHZfZXZLaFhYT3VpOVdQWkYzTjRYaTdTRzdwV1VUVm9Fc21KLVNNRDZhR3FwaU02NFdfcXBHVVpGalM4SzRjS1JEREphRUZDTVNFUUxKTS1EQ1VVMmFaRVllQXNfbE9iTlh5RXBqQnRveXd2VEpWV1V4M2RYTkZhSXNROEVTMURkZlN3M05PYzAxb1RGRnN1UnFyT0gzQlBtdzZiX3FnS0gtemxVdHBJ?oc=5",
-          "source": "t2ONLINE",
-          "retrievedAt": "2026-12-09T11:36:24Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-09T11:37:23Z"
     }
   ]
 }
