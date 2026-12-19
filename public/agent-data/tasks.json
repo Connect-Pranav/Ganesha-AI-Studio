@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-19T02:30:16Z",
+  "updatedAt": "2026-12-19T05:24:52Z",
   "tasks": [
+    {
+      "id": "t_20261219T052452Z_littleloop_1",
+      "title": "Draft a countdown numeracy Reel concept adapting the five-little-ducks rhyme format",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Classic subtraction and counting rhymes anchor toddler programming. Creating a bite-sized looping Reel concept based on a five-item countdown rhythm offers quick educational micro-breaks for mobile-first parents without relying on copyrighted songs.",
+      "sourceFindings": [
+        "f_20261217T060114Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T05:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261219T052452Z_littleloop_2",
+      "title": "Research parent criteria and demand signals for lower-stimulation CoComelon alternatives",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Caregivers are scrutinizing rapid-cut toddler media and seeking intentional, gentle micro-learning. Investigating specific pacing, audio, and visual criteria helps position LittleLoop as a mindful alternative without altering core animation pipelines prematurely.",
+      "sourceFindings": [
+        "f_20261213T133421Z_littleloop_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T05:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261219T052452Z_sunverse_3",
+      "title": "Research brand partnership and sync licensing pricing models for indie music in India",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "India's surging music economy faces monetization hurdles from digital streaming alone. Researching current brand collaboration benchmarks and sync licensing models will help Sunverse diversify commercial revenue streams for upcoming releases.",
+      "sourceFindings": [
+        "f_20261212T145348Z_sunverse_3"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T05:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261219T052452Z_foliocraft_4",
+      "title": "Spec a responsive bento-grid section component for multimedia portfolio showcases",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Bento-grid sections allow creative professionals to display mixed media, client stats, and featured work in a compact layout. Specifying this component enhances Foliocraft's modern layout options against competing UI libraries like Relume.",
+      "sourceFindings": [
+        "f_20261214T022604Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T05:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
+    {
+      "id": "t_20261219T052452Z_foliocraft_5",
+      "title": "Analyze static site scrapers and define product moats against static site cloning",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Tools like Static.app allow three-click cloning of portfolio layouts to cheap static hosting. Evaluating how these extensions parse sites helps Foliocraft identify dynamic features—such as live form handling and interactive assets—that retain users on hosted plans.",
+      "sourceFindings": [
+        "f_20261218T053359Z_foliocraft_1"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-19T05:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "gemini"
+    },
     {
       "id": "t_20261219T023016Z_littleloop_1_claude",
       "title": "Draft a 5-night bedtime countdown Reel mini-series concept with original audio",
@@ -1199,86 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_littleloop_1_claude",
-      "title": "Check Instagram for TV availability in India and how LittleLoop Reels display on it",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: Instagram for TV launched in India on 8 Dec; confirm device availability and how vertical vs widescreen Reels and covers render before changing formats.",
-      "sourceFindings": [
-        "f_20261210T022435Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_littleloop_2_claude",
-      "title": "Review ReadKidz terms on AI output ownership and commercial use before any tool trial",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit2: vendor claims are press-release only; licence and ownership terms must be checked before any paid trial is considered.",
-      "sourceFindings": [
-        "f_20261210T022435Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_sunverse_3_claude",
-      "title": "Prepare an Amazon Music India language-playlist pitch for one original Sunverse release",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun1: Amazon Music India runs 15 language-edition playlists and featured independent singles; submitting a pitch is external, so it needs approval.",
-      "sourceFindings": [
-        "f_20261210T022435Z_sunverse_3_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_sunverse_4_claude",
-      "title": "Add a per-track human-contribution log (vocals, melody, lyrics, AI-assisted parts)",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "sun2: YouTube has not published how it classifies fully AI tracks; a contribution log documents human authorship if a track is questioned.",
-      "sourceFindings": [
-        "f_20261210T022435Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-10T02:24:35Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261210T022435Z_foliocraft_5_claude",
-      "title": "Spec a premium SEO check that suggests missing portfolio pages and drafts them",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "fol1: Wix now suggests and auto-creates missing pages for traffic; a portfolio-specific version is a candidate premium feature.",
-      "sourceFindings": [
-        "f_20261210T022435Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-10T02:24:35Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }
