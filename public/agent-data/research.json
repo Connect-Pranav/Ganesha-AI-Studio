@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-19T02:30:16Z",
+  "updatedAt": "2026-12-20T02:26:13Z",
   "findings": [
+    {
+      "id": "f_20261220T022613Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram demotes unlabeled realistic AI posts; clearly stylized cartoons are exempt (2 Dec)",
+      "insight": "Instagram now warns creators pre-publish when files carry AI signals and drops unlabeled realistic AI photo, video or audio from recommendations; repeat offenders lose profile reach. Cartoons and animation need no label. LittleLoop should keep its stylized look and label any realistic AI voice or footage before posting.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "source": "TechCrunch",
+          "retrievedAt": "2026-12-20T02:12:00Z"
+        },
+        {
+          "title": "Instagram is bringing down the hammer on unlabeled AI content",
+          "url": "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
+          "source": "Digital Trends",
+          "retrievedAt": "2026-12-20T02:12:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-20T02:26:13Z"
+    },
+    {
+      "id": "f_20261220T022613Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "YouTube Recap 2026 gives a channel's top 5,000 fans and earliest subscribers 'top fan' status",
+      "insight": "YouTube Recap is back with up to 13 cards, including top artists and songs, and flags viewers who are among a creator's top 5,000 fans or earliest subscribers; YouTube Music has its own Recap. Sunverse can use the year-end window to thank and engage its most loyal listeners while Recap is live.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube Recap is back for 2026",
+          "url": "https://www.tubefilter.com/newsletter/youtube-recap-is-back-for-2026/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-20T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-20T02:26:13Z"
+    },
+    {
+      "id": "f_20261220T022613Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Framer ships a ChatGPT plugin to build and publish sites from ChatGPT and Codex (17 Dec)",
+      "insight": "Framer's 17 Dec update lets users build and publish Framer sites from ChatGPT and Codex; its MCP page says agents publish only when explicitly asked and AI usage is billed to the agent's plan. Rival builders now meet users inside chat assistants, so Foliocraft should assess an assistant entry point with review-before-publish.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates: Features and improvements",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-20T02:08:00Z"
+        },
+        {
+          "title": "Framer MCP: Connect Claude, Codex, Cursor and more to Framer",
+          "url": "https://www.framer.com/agents/external",
+          "source": "Framer",
+          "retrievedAt": "2026-12-20T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-20T02:26:13Z"
+    },
     {
       "id": "f_20261219T023016Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1224,66 +1290,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-11T02:35:03Z"
-    },
-    {
-      "id": "f_20261210T022435Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram for TV expands to India on Apple TV, Fire TV and Google TV (8 Dec)",
-      "insight": "Reels now autoplay on supported TVs in India in interest-based channels, with widescreen horizontal Reels and phone casting; the TV app follows general-audience 13+ standards and is built for shared viewing. LittleLoop episodes may be watched by families on a big screen, so check legibility and framing on TV.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Instagram wants your TV screen next: Reels are coming to India on Apple TV, Fire TV and more",
-          "url": "https://www.businesstoday.in/technology/news/story/instagram-wants-your-tv-screen-next-reels-are-coming-to-india-on-apple-tv-fire-tv-and-more-572094-2026-12-09",
-          "source": "Business Today",
-          "retrievedAt": "2026-12-10T02:18:00Z"
-        },
-        {
-          "title": "Instagram is Bringing Short Videos to More Living Rooms",
-          "url": "https://www.analyticsinsight.net/news/instagram-is-bringing-short-videos-to-more-living-rooms",
-          "source": "Analytics Insight",
-          "retrievedAt": "2026-12-10T02:18:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261210T022435Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "ReadKidz pitches a low-cost AI studio for kids' music videos and 9:16 cartoons (8 Dec)",
-      "insight": "A company press release describes AI-generated kids' songs in 25 languages, reusable multi-view character sheets and 9:16 cartoon output from a $10/month plan. Cheap AI tools lower the barrier for rival kids' channels; LittleLoop should differentiate on locked original characters and human safety review. Claims are the vendor's own.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Readkidz Expands All-In-One AI Studio For Kids' Music Videos And Cartoons",
-          "url": "https://menafn.com/1112082225/Readkidz-Expands-All-In-One-AI-Studio-For-Kids-Music-Videos-And-Cartoons",
-          "source": "MENAFN (EIN Presswire press release)",
-          "retrievedAt": "2026-12-10T02:21:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
-    },
-    {
-      "id": "f_20261210T022435Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Amazon Music India 2026: Malayalam top regional scene; three indie singles in top 20",
-      "insight": "Amazon Music's Delivered 2026 named Malayalam the strongest regional scene by engagement and placed self-released and independent singles (Khat, Udi Udi, Pavazha Malli) in its 20 most-streamed songs, alongside 15 language-edition Best of 2026 playlists. Sunverse could target language-specific editorial playlists beyond Spotify and YouTube.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Amazon Music Delivered 2026: Regional sounds, indie hits reshape India's streaming landscape",
-          "url": "https://www.medianews4u.com/amazon-music-delivered-2026-regional-sounds-indie-hits-reshape-indias-streaming-landscape/",
-          "source": "MediaNews4U",
-          "retrievedAt": "2026-12-10T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-10T02:24:35Z"
     }
   ]
 }

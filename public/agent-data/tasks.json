@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-19T05:24:52Z",
+  "updatedAt": "2026-12-20T02:26:13Z",
   "tasks": [
+    {
+      "id": "t_20261220T022613Z_littleloop_1_claude",
+      "title": "Check whether LittleLoop's AI voices or audio count as 'realistic' under Instagram AI label rules",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: cartoons are exempt but realistic AI audio must be labeled or loses recommendations; confirm how this applies to character voices.",
+      "sourceFindings": [
+        "f_20261220T022613Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-20T02:26:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261220T022613Z_sunverse_2_claude",
+      "title": "Draft a year-end community post thanking Sunverse's top fans during YouTube Recap",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun1: Recap 2026 marks a channel's top fans; a thank-you post can engage them. Posting publishes content, so it needs approval.",
+      "sourceFindings": [
+        "f_20261220T022613Z_sunverse_2_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-20T02:26:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261220T022613Z_foliocraft_3_claude",
+      "title": "Compare how rival builders let ChatGPT or Codex build and publish sites (Framer first)",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol1: Framer now builds and publishes from ChatGPT and Codex; map the review, publish-approval and billing model before Foliocraft scopes its own entry point.",
+      "sourceFindings": [
+        "f_20261220T022613Z_foliocraft_3_claude",
+        "f_20261215T023013Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-20T02:26:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261219T052452Z_littleloop_1",
       "title": "Draft a countdown numeracy Reel concept adapting the five-little-ducks rhyme format",
@@ -1228,54 +1277,6 @@
       "reason": "Vevo winds down in Q1 2027 with reported Feb/Mar 2027 deadlines (sun1); check exposure and Official Artist Channel eligibility.",
       "sourceFindings": [
         "f_20261211T023503Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_sunverse_4_claude",
-      "title": "Add an upload-control line (title, thumbnail, schedule owner) to the release checklist",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "WallMag advises agreeing who controls each upload before announcing a release (sun1).",
-      "sourceFindings": [
-        "f_20261211T023503Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_sunverse_5_claude",
-      "title": "Track whether YouTube publishes criteria for low-quality AI music in recommendations",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "YouTube says recommendations will favour human-made music but gave no criteria or date (sun2).",
-      "sourceFindings": [
-        "f_20261211T023503Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_foliocraft_6_claude",
-      "title": "Spec account-level style rules the AI editor applies across all of a user's portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Framer Workspace Skills (fol1) share brand rules with its agent across projects; a comparable premium feature for Foliocraft.",
-      "sourceFindings": [
-        "f_20261211T023503Z_foliocraft_5_claude"
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-11T02:35:03Z",
