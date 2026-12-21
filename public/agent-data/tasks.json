@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-20T02:26:13Z",
+  "updatedAt": "2026-12-21T02:24:52Z",
   "tasks": [
+    {
+      "id": "t_20261221T022452Z_littleloop_1_claude",
+      "title": "Add an Edits 'Check copyright' music scan step to the LittleLoop posting SOP",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding lit1: Edits for iOS can scan a project for copyrighted music before posting; a pre-post scan reduces claim risk on Reels.",
+      "sourceFindings": [
+        "f_20261221T022452Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-21T02:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261221T022452Z_sunverse_2_claude",
+      "title": "Add a 'pitch unreleased single 7+ days before release' step to the Sunverse checklist",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding sun1: non-film singles led India's 2026 recaps and WallMag advises pitching unreleased songs at least 7 days ahead for editorial consideration.",
+      "sourceFindings": [
+        "f_20261221T022452Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-21T02:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261221T022452Z_sunverse_3_claude",
+      "title": "Research what drove Haryanvi and Desi-Indie streaming growth in 2026 for Sunverse",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Finding sun1: 'Bairan' topped Spotify India and Desi-Indie ranks second on JioSaavn; need sourced drivers before any regional single is planned.",
+      "sourceFindings": [
+        "f_20261221T022452Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-21T02:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261221T022452Z_foliocraft_4_claude",
+      "title": "Spec template-level AI style rules that every Foliocraft AI edit must follow",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding fol1: Framer's Workspace Skills apply stored brand/design rules to its agent across projects; reusable AI rules are now a builder comparison point.",
+      "sourceFindings": [
+        "f_20261221T022452Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-21T02:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261221T022452Z_foliocraft_5_claude",
+      "title": "Check which Framer plans include Skills and how rivals gate reusable AI rules",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Finding fol1: Framer's pages do not state plan gating for Skills; pricing evidence is needed before deciding whether this is a premium feature.",
+      "sourceFindings": [
+        "f_20261221T022452Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-21T02:24:52Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261220T022613Z_littleloop_1_claude",
       "title": "Check whether LittleLoop's AI voices or audio count as 'realistic' under Instagram AI label rules",
@@ -1200,86 +1280,6 @@
       ],
       "requiresApproval": true,
       "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261212T022445Z_sunverse_4_claude",
-      "title": "Check how to verify the Sunverse channel as a Search Console platform property",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun2: Search Console now shows Google Search/Discover clicks to YouTube channels; confirm rollout and steps before setup.",
-      "sourceFindings": [
-        "f_20261212T022445Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261212T022445Z_foliocraft_5_claude",
-      "title": "Spec a guided Search Console connection step for users' portfolio domains",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "fol1: Search Console now shows AI-feature clicks/CTR and groups sites with social accounts; help users verify their domain.",
-      "sourceFindings": [
-        "f_20261212T022445Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_littleloop_1_claude",
-      "title": "Draft a 'give me a sign' winter Reel concept for a LittleLoop character, original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Format trending 2-10 Dec per lit1; many trending songs may be unusable on business accounts, so use original audio.",
-      "sourceFindings": [
-        "f_20261211T023503Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_littleloop_2_claude",
-      "title": "Draft a 'let's make it' paper-craft episode concept with no unsafe tools",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Netflix's preschool slate keeps renewing hands-on making themes (lit2); test whether a craft episode suits LittleLoop.",
-      "sourceFindings": [
-        "f_20261211T023503Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261211T023503Z_sunverse_3_claude",
-      "title": "Confirm with the distributor that no Sunverse release uses Vevo, and check OAC status",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Vevo winds down in Q1 2027 with reported Feb/Mar 2027 deadlines (sun1); check exposure and Official Artist Channel eligibility.",
-      "sourceFindings": [
-        "f_20261211T023503Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-11T02:35:03Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

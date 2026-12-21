@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261221T022452Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-21T02:05:00Z",
+      "finishedAt": "2026-12-21T02:24:52Z",
+      "status": "success",
+      "summary": "3 findings across 3 brands (1 LittleLoop, 1 Sunverse, 1 Foliocraft)"
+    },
+    {
+      "id": "run_20261221T022452Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-21T02:24:00Z",
+      "finishedAt": "2026-12-21T02:24:52Z",
+      "status": "success",
+      "summary": "5 tasks planned (1 LittleLoop, 2 Sunverse, 2 Foliocraft); duplicates of open tasks skipped"
+    },
+    {
       "id": "run_20261220T051445Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -924,25 +942,6 @@
       "status": "failed",
       "summary": "Planning failed",
       "error": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "run_20261125T084646Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-11-25T08:43:51Z",
-      "finishedAt": "2026-11-25T08:46:46Z",
-      "status": "partial",
-      "summary": "4 findings across 3 brands",
-      "error": "LittleLoop: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "run_20261124T100756Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-11-24T10:07:56Z",
-      "finishedAt": "2026-11-24T10:07:56Z",
-      "status": "success",
-      "summary": "No findings from the last 7 days — nothing to plan"
     }
   ]
 }

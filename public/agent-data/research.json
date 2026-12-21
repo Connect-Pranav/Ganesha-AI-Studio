@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-20T02:26:13Z",
+  "updatedAt": "2026-12-21T02:24:52Z",
   "findings": [
+    {
+      "id": "f_20261221T022452Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram Edits on iOS adds a 'Check copyright' scan for music before posting",
+      "insight": "Edits for iOS can now scan a project for potential copyrighted music before it is posted (reported limit: five checks a day), and the check can be rerun after changing audio. LittleLoop can add this scan as a pre-post step for every Reel, even with original audio, to catch accidental matches before upload.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram updates, news, and features (December 2026)",
+          "url": "https://socialbee.com/blog/instagram-updates/",
+          "source": "SocialBee",
+          "retrievedAt": "2026-12-21T02:15:00Z"
+        },
+        {
+          "title": "New Instagram Features in 2026 [+Latest Edits Updates]",
+          "url": "https://embedsocial.com/blog/new-instagram-features-2026/",
+          "source": "EmbedSocial",
+          "retrievedAt": "2026-12-21T02:16:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-21T02:24:52Z"
+    },
+    {
+      "id": "f_20261221T022452Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "India 2026 recaps: Haryanvi indie hit 'Bairan' tops Spotify; Desi-Indie is No. 2 genre on JioSaavn",
+      "insight": "WallMag reports seven of Spotify India's top ten 2026 songs were non-film, led by Banjaare's Haryanvi 'Bairan'; JioSaavn Replay 2026 ranks Desi-Indie second only to Bollywood and has 'Bairan' in its top 10. Non-film and regional-language singles have real reach; WallMag also advises pitching unreleased songs at least 7 days ahead.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Spotify Wrapped 2026 India: Why Banjaare's Bairan matters beyond No. 1",
+          "url": "https://magazine.wallmag.io/spotify-wrapped-2026-india-bairan-independent-music/",
+          "source": "WallMag",
+          "retrievedAt": "2026-12-21T02:20:00Z"
+        },
+        {
+          "title": "JioSaavn Unveils Replay 2026, Revealing India's Music and Listening Trends",
+          "url": "https://businessnewsweek.in/entertainment/jiosaavn-unveils-replay-2026-revealing-indias-music-and-listening-trends/",
+          "source": "Business News Week",
+          "retrievedAt": "2026-12-21T02:20:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-21T02:24:52Z"
+    },
+    {
+      "id": "f_20261221T022452Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Framer Workspace Skills (8 Dec) reuse brand and design rules for its AI agent across all projects",
+      "insight": "Framer now lets a workspace store Skills (brand rules, design system, tone, checklists) once and have its agent apply them in every project; templates can also ship with a skill. A 20 Dec builder roundup treats reusable AI design rules as a comparison criterion. Foliocraft could let each template carry style rules that its AI edits must follow.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Workspace Skills",
+          "url": "https://www.framer.com/updates/workspace-skills",
+          "source": "Framer",
+          "retrievedAt": "2026-12-21T02:23:00Z"
+        },
+        {
+          "title": "Introducing Skills: Teach the Framer Agent to design more like you and your team",
+          "url": "https://www.framer.com/blog/skills/",
+          "source": "Framer",
+          "retrievedAt": "2026-12-21T02:23:00Z"
+        },
+        {
+          "title": "5 Website Builders That Keep AI Pages on Brand",
+          "url": "https://www.itechguides.com/website-builders-that-keep-ai-pages-on-brand/",
+          "source": "iTechGuides",
+          "retrievedAt": "2026-12-21T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-21T02:24:52Z"
+    },
     {
       "id": "f_20261220T022613Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1219,72 +1297,6 @@
           "url": "https://www.animationmagazine.net/2026/12/netflix-kids-unveils-eddie-and-the-beanstalk-animated-movie-steps-sing-spinoffs-motel-transylvania-and-more/",
           "source": "Animation Magazine",
           "retrievedAt": "2026-12-10T21:38:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-11T02:35:03Z"
-    },
-    {
-      "id": "f_20261211T023503Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "Vevo winds down in Q1 2027; videos move to artists' official YouTube channels (8 Dec)",
-      "insight": "Vevo will phase out operations through Q1 2027, and artists' videos stay on their official YouTube channels. WallMag cites YouTube guidance with deadlines of 12 Feb and 12 Mar 2027. Sunverse should confirm with its distributor that no release sits on Vevo and ask about Official Artist Channel status.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Music video network Vevo to wind down operations in 2027",
-          "url": "https://www.musicweek.com/digital/read/music-video-network-vevo-to-wind-down-operations-in-2027/095695",
-          "source": "Music Week",
-          "retrievedAt": "2026-12-11T02:35:00Z"
-        },
-        {
-          "title": "Vevo shutdown in 2027: what Indian indie musicians should check before the handover",
-          "url": "https://magazine.wallmag.io/vevo-shutdown-2027-indian-independent-musicians-youtube/",
-          "source": "WallMag",
-          "retrievedAt": "2026-12-10T14:54:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-11T02:35:03Z"
-    },
-    {
-      "id": "f_20261211T023503Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube says recommendations will favour human-made music over low-quality AI tracks (7 Dec)",
-      "insight": "YouTube says it is extending anti-spam systems to music recommendations on YouTube and YouTube Music to surface quality human-made music and reduce low-quality AI tracks. No effective date was given. Sunverse should keep human vocals, lyrics and composition clearly credited and avoid bulk low-effort uploads.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube wants people to stop uploading AI music slop, but it won't ban generated tracks",
-          "url": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-12-10T23:11:00Z"
-        },
-        {
-          "title": "YouTube introduces new updates for music artists as AI changes music",
-          "url": "https://www.thetechoutlook.com/news/apps/youtube-introduces-new-updates-for-music-artists-as-ai-changes-music/",
-          "source": "The Tech Outlook",
-          "retrievedAt": "2026-12-11T02:35:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-11T02:35:03Z"
-    },
-    {
-      "id": "f_20261211T023503Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer Workspace Skills share brand rules with its AI agent across every project (8 Dec)",
-      "insight": "Framer now lets teams write an agent 'skill' once (brand rules, design system, tone, handoff checklist) and apply it in every project in a workspace. Plan availability is not stated. Foliocraft could spec account-level style rules its AI editor applies across all of a user's portfolios.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Workspace Skills",
-          "url": "https://www.framer.com/updates/workspace-skills",
-          "source": "Framer",
-          "retrievedAt": "2026-12-10T22:33:00Z"
         }
       ],
       "agent": "narada_market_intelligence",
