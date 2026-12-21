@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-21T02:24:52Z",
+  "updatedAt": "2026-12-21T05:51:05Z",
   "findings": [
+    {
+      "id": "f_20261221T055036Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Heritage and Regional Languages Emerge in Nursery Rhyme Content",
+      "insight": "Nursery rhymes are being used to preserve regional languages and cultural heritage, such as Shanghainese and Hakha Lai. LittleLoop can test localized dual-language shorts or cultural phrase highlights on Instagram Reels to connect with diverse families seeking linguistic roots.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Achoo! Can a Father’s Nursery Rhymes Help Keep Shanghainese Alive? - Sixth Tone",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVUydEJ0dXBnWVFHMkgxUW4wUGdQSUk2c1laZjJtc2NwTWdhM2lZRGk0R3N1TVdncTJCSk84Zm9SOTF3dWF5blFnenhiMElQY3ZMQVE3UUJmSFpFWTJTYXh0N0h4eWhpcm4wenZqRWp3ZWpYVFJ5bjZYXzFBcFhzdHc1T1lDeUtmcUxLUlczTGVMM1drMXl1LWVydGNhMWJxQ0ZIeUhOdzhCVnMzRjViRFg3R0NiQQ?oc=5",
+          "source": "Sixth Tone",
+          "retrievedAt": "2026-12-21T05:48:49Z"
+        },
+        {
+          "title": "Hakha - Lai Nursery Rhymes | Mawțaw Ke | Video - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BOXZoRHliNjgxa1FnZ1RUMWZiVTRhOXJQVGJGYUdNR25adzViZklhNzBGeHhWNkVlcVJHVU5uOVdWVGVPZUVuajJIYWVSQWpkYTA0QXVR?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-21T05:48:49Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-21T05:50:36Z"
+    },
+    {
+      "id": "f_20261221T055036Z_littleloop_2",
+      "brand": "littleloop",
+      "title": "Festive Concept Songs Pair Early Learning with Holiday Themes",
+      "insight": "Creators are pairing core educational topics like opposites with seasonal Christmas songs. LittleLoop can weave holiday themes into core early-learning animated shorts on Instagram Reels to maintain evergreen educational value while capturing seasonal traffic spikes.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "⭐️ Opposites for Kids | Dave and Ava Nursery Rhymes and Christmas Songs ⭐️ - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLUksxTkFISmM3Y1JSaGtfaWk4MHYwQWtyZ01BQWtJTmNFWllQd194ajQyMmdzMjdlYVdSNFpJXzkxZw?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-21T05:48:49Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-21T05:50:36Z"
+    },
     {
       "id": "f_20261221T022452Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1266,42 +1308,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-12-11T15:17:13Z"
-    },
-    {
-      "id": "f_20261211T023503Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "'Give me a sign' Reels format: ask for a sign, then reveal the answer on screen (2-10 Dec)",
-      "insight": "SocialPilot's 2-10 Dec trend list includes a simple template: a character asks for a sign and the answer appears on screen. It is easy to animate as a 10-15s winter gag. The same list warns many trending songs may be unusable on business accounts, so LittleLoop should use the format with its own original audio.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Instagram Reels Trends: Trending Audio and Songs This Week",
-          "url": "https://www.socialpilot.co/es/blog/instagram-reels-trends",
-          "source": "SocialPilot",
-          "retrievedAt": "2026-12-11T01:16:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-11T02:35:03Z"
-    },
-    {
-      "id": "f_20261211T023503Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Netflix's 7 Dec kids slate leans on hands-on making, nature and holiday preschool shorts",
-      "insight": "Netflix's kids slate adds more Gabby's Dollhouse 'Makers and Bakers' episodes, a third Puffin Rock season and holiday shorts. Making-things and gentle nature themes keep getting renewed for preschoolers. LittleLoop could test a short 'let's make it' episode built on safe paper-craft play. This is one slate, not audience data.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Netflix Kids Unveils 'Eddie and the Beanstalk' Animated Movie, 'Steps' & 'Sing' Spinoffs, 'Motel Transylvania' and More",
-          "url": "https://www.animationmagazine.net/2026/12/netflix-kids-unveils-eddie-and-the-beanstalk-animated-movie-steps-sing-spinoffs-motel-transylvania-and-more/",
-          "source": "Animation Magazine",
-          "retrievedAt": "2026-12-10T21:38:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-11T02:35:03Z"
     }
   ]
 }

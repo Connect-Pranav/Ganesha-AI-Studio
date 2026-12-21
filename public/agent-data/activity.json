@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261221T055036Z_1_gemini",
+      "at": "2026-12-21T05:50:36Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for LittleLoop from 9 sources"
+    },
+    {
       "id": "e_20261221T051854Z_1_claude",
       "at": "2026-12-21T05:18:54Z",
       "brand": "foliocraft",
@@ -890,15 +899,6 @@
       "engine": "gemini",
       "kind": "research",
       "text": "2 new findings for Sunverse from 18 sources"
-    },
-    {
-      "id": "e_20261209T113901Z_2_gemini",
-      "at": "2026-12-09T11:39:01Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "0 new findings for Foliocraft from 15 sources"
     }
   ]
 }
