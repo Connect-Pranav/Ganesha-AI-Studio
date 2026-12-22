@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-21T05:18:54Z",
+  "updatedAt": "2026-12-22T02:25:13Z",
   "tasks": [
+    {
+      "id": "t_20261222T022513Z_littleloop_1_claude",
+      "title": "Draft a 16:9 widescreen cut spec for top LittleLoop episodes for Instagram for TV",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Instagram for TV in India plays horizontal Reels widescreen and is built for shared family viewing (lit1).",
+      "sourceFindings": [
+        "f_20261222T022513Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_littleloop_2_claude",
+      "title": "Research how Instagram for TV channels and 13+ ratings treat family-audience animation",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Reels on TV follow 13+ content ratings; need to know how kids-oriented accounts surface before investing (lit1).",
+      "sourceFindings": [
+        "f_20261222T022513Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_littleloop_3_claude",
+      "title": "Draft a 'my kind of tree' Reel concept with LittleLoop characters as cut-out ornaments",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Cut-out tree format is in the 18 Dec trend list and easy to animate with original characters and audio (lit2).",
+      "sourceFindings": [
+        "f_20261222T022513Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_sunverse_4_claude",
+      "title": "Add a custom Shorts thumbnail step (3:2-safe cover, swap if weak) to the Sunverse checklist",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Custom Shorts thumbnails are now open to all creators and editable after publishing (sun1).",
+      "sourceFindings": [
+        "f_20261222T022513Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_sunverse_5_claude",
+      "title": "Draft an edit-friendly 15-second hook clip plan for the next Sunverse release",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "ELLE India's 2026 recap credits Reels edits for spreading an indie song (sun2).",
+      "sourceFindings": [
+        "f_20261222T022513Z_sunverse_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_foliocraft_6_claude",
+      "title": "Spec automatic backup before each AI edit with one-click, undoable restore",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Webflow MCP v2.4 gives agents backups and undoable restores; Foliocraft AI edits need the same safety net (fol1).",
+      "sourceFindings": [
+        "f_20261222T022513Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261222T022513Z_foliocraft_7_claude",
+      "title": "Spec a pre-publish audit for missing alt text, meta titles and descriptions",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Webflow's new MCP audits flag missing meta and alt text before publishing (fol1).",
+      "sourceFindings": [
+        "f_20261222T022513Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-22T02:25:13Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261221T022452Z_littleloop_1_claude",
       "title": "Add an Edits 'Check copyright' music scan step to the LittleLoop posting SOP",
@@ -1170,119 +1282,6 @@
       "createdAt": "2026-12-12T14:55:01Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_sunverse_6",
-      "title": "Draft a high-resolution 4K visualizer spec tailored for connected TV viewing",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube's living-room expansion requires visual formats optimized for TV screens, allowing Sunverse to capture co-viewing audiences with high-definition music visualizers.",
-      "sourceFindings": [
-        "f_20261209T113723Z_sunverse_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_foliocraft_7",
-      "title": "Analyze ease-of-use evaluation criteria used by major website builder reviews",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Major tech review publications are prioritizing ease of use and Wix alternatives; analyzing their benchmark criteria helps align Foliocraft's feature set and messaging for reviews.",
-      "sourceFindings": [
-        "f_20261212T145416Z_foliocraft_5"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_foliocraft_8",
-      "title": "Spec a Slack notification integration for portfolio contact form submissions",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "review",
-      "priority": "medium",
-      "reason": "Webflow launched Slack alerts for form submissions. Offering a native Slack notification option for incoming portfolio enquiries provides creators immediate lead alerts.",
-      "sourceFindings": [
-        "f_20261209T022905Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini",
-      "prUrl": "https://github.com/Connect-Pranav/Ganesha-AI-Studio/pull/9"
-    },
-    {
-      "id": "t_20261212T145501Z_foliocraft_9",
-      "title": "Spec Search Console property group guidance linking portfolio domains and socials",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Search Console now supports property groups joining a website domain with social profiles to track aggregate AI and search performance; Foliocraft can guide users through setup.",
-      "sourceFindings": [
-        "f_20261212T022445Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T022445Z_littleloop_1_claude",
-      "title": "Check if Search Console platform properties are available for LittleLoop's Instagram",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: Google now reports Search clicks to Instagram accounts, rolling out gradually; confirm availability and verification steps first.",
-      "sourceFindings": [
-        "f_20261212T022445Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261212T022445Z_littleloop_2_claude",
-      "title": "Draft a 'first sketch to finished character' Reel concept with original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit2: origin-story throwback format is trending; adapt it for parents using only original music. Publishing needs approval.",
-      "sourceFindings": [
-        "f_20261212T022445Z_littleloop_2_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261212T022445Z_sunverse_3_claude",
-      "title": "Check Sunverse Hype eligibility (YPP, subscriber range) and draft a first-week Hype ask",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "sun1: Hype now on desktop in 99 countries for long-form uploads within 7 days; eligibility unverified for Sunverse. Posting the ask needs approval.",
-      "sourceFindings": [
-        "f_20261212T022445Z_sunverse_3_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-12T02:24:45Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
     }
   ]
 }

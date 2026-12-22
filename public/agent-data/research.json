@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-21T05:51:05Z",
+  "updatedAt": "2026-12-22T02:25:13Z",
   "findings": [
+    {
+      "id": "f_20261222T022513Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram for TV reaches India (27 Nov): widescreen Reels, interest channels, shared viewing",
+      "insight": "Meta's TV app (Apple TV, Fire TV, Google TV) plays vertical and horizontal Reels, groups them into interest channels and is pitched for family co-viewing. Reels follow 13+ ratings, so LittleLoop should target parents watching with kids and test a 16:9 cut of top episodes for TV screens.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+          "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+          "source": "Meta Newsroom",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        },
+        {
+          "title": "You can now watch Instagram Reels on your TV in India: Here is how",
+          "url": "https://www.digit.in/news/general/you-can-now-watch-instagram-reels-on-your-tv-in-india-here-is-how.html",
+          "source": "Digit",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-22T02:25:13Z"
+    },
+    {
+      "id": "f_20261222T022513Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Dec 18 Reels trend list: nested looping-zoom recaps and cut-out 'my kind of tree' posts",
+      "insight": "A weekly trend tracker lists a looping zoom through nested photos and a tree decorated with cut-outs instead of ornaments. Both are easy to animate with original LittleLoop characters and original audio, and fit the run-up to 25 Dec; avoid the licensed tracks some trends use.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram Trends: December 2026 — Updated Weekly",
+          "url": "https://newengen.com/insights/instagram-trends/",
+          "source": "NewEngen",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-22T02:25:13Z"
+    },
+    {
+      "id": "f_20261222T022513Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "Custom Shorts thumbnails now open to all creators and can be changed after publishing",
+      "insight": "YouTube expanded custom Shorts thumbnails beyond YPP to all creators; images can be uploaded in the Studio Shorts flow and swapped after a Short is live. Sunverse should design a cover per Short (thumbnails show near 3:2, not 9:16) and refresh weak ones.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube enables custom Shorts thumbnails for all creators",
+          "url": "https://www.socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/",
+          "source": "Social Media Today",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        },
+        {
+          "title": "(December 14) 2026 YouTube updates, news, and features",
+          "url": "https://socialbee.com/blog/youtube-updates/",
+          "source": "SocialBee",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        },
+        {
+          "title": "YouTube Studio Adds Custom Shorts Thumbnails and AI Thumbnail Generation",
+          "url": "https://uppbeat.io/blog/creator-news/youtube-studio-adds-custom-shorts-thumbnails-and-ai-thumbnail-generation",
+          "source": "Uppbeat",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-22T02:25:13Z"
+    },
+    {
+      "id": "f_20261222T022513Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "ELLE India 2026 recap: Reels edits and resurfacing older songs drove music discovery",
+      "insight": "ELLE India's year recap says one indie song spread through Reels because it suited couple edits, and several older songs kept finding new listeners online. Sunverse can cut short, edit-friendly hook clips for each release and re-promote catalog tracks, not only new ones.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "The Soundtrack Of 2026: The Music That Defined Our Year",
+          "url": "https://elle.in/life-culture/the-soundtrack-of-2026-the-music-that-defined-our-year-12866366",
+          "source": "ELLE India",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-22T02:25:13Z"
+    },
+    {
+      "id": "f_20261222T022513Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Webflow MCP v2.4 (17 Dec): agent backups, undoable restores, site audits, publish tool",
+      "insight": "Webflow's MCP lets AI agents back up and restore sites (restore is undoable and can be blocked separately) and audit missing meta, schema, alt text and some accessibility issues; publishing moves to one tool. Foliocraft's AI editing should snapshot before edits and run a pre-publish audit.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Enterprise self-provisioning of site plans and add-ons (changelog 2026-12-17)",
+          "url": "https://developers.webflow.com/home/changelog/2026/12/17",
+          "source": "Webflow Developer Documentation",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        },
+        {
+          "title": "Latest updates and features",
+          "url": "https://webflow.com/updates",
+          "source": "Webflow",
+          "retrievedAt": "2026-12-22T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-22T02:25:13Z"
+    },
     {
       "id": "f_20261221T055036Z_littleloop_1",
       "brand": "littleloop",
@@ -1200,114 +1314,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-12T02:24:45Z"
-    },
-    {
-      "id": "f_20261212T022445Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube Hype now on desktop and in 99 countries; only recent long-form uploads qualify (4 Dec)",
-      "insight": "Free Hype expanded from 39 to 99 countries and gained a desktop button. Eligible: YPP channels with 500-500,000 subscribers; public long-form videos uploaded in the last 7 days (Shorts and Made for Kids excluded). If Sunverse is in YPP, ask fans to hype each new long-form release in its first week.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube fans in 60 more countries can push small creators up its charts",
-          "url": "https://ppc.land/youtube-fans-in-60-more-countries-can-push-small-creators-up-its-charts/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-12-12T02:10:00Z"
-        },
-        {
-          "title": "YouTube's Hype help pages list 99 countries for fans, 39 for creators",
-          "url": "https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-12-12T02:10:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-12T02:24:45Z"
-    },
-    {
-      "id": "f_20261212T022445Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "YouTube channels can be added to Search Console to see Google Search and Discover clicks (1 Dec)",
-      "insight": "Search Console platform properties now cover YouTube channels, reporting clicks, impressions and CTR from Google Search, Discover and AI features (not YouTube views). Sunverse could verify its channel to learn which songs people reach from Google and tune titles accordingly.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "About platform properties in Search Console",
-          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
-          "source": "Google Search Console Help",
-          "retrievedAt": "2026-12-12T02:15:00Z"
-        },
-        {
-          "title": "Google now shows websites how many clicks its AI answers send",
-          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-12-12T02:16:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-12T02:24:45Z"
-    },
-    {
-      "id": "f_20261212T022445Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Search Console adds AI-feature clicks/CTR and property groups joining a site with social accounts",
-      "insight": "Since 1 Dec, Search Console reports clicks and CTR from AI Overviews, AI Mode and Discover AI features, plus AI query groups; property groups combining a website with social accounts are rolling out gradually. Foliocraft could guide users to verify their portfolio domain and linked socials.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Google now shows websites how many clicks its AI answers send",
-          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-12-12T02:16:00Z"
-        },
-        {
-          "title": "About platform properties in Search Console",
-          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
-          "source": "Google Search Console Help",
-          "retrievedAt": "2026-12-12T02:15:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-12T02:24:45Z"
-    },
-    {
-      "id": "f_20261211T151713Z_sunverse_1",
-      "brand": "sunverse",
-      "title": "YouTube Music Hits 150M Subscribers and $8B Payout",
-      "insight": "With YouTube Music reaching 150 million subscribers, an $8 billion payout pool, and higher subscription prices, Sunverse should optimize its release strategy on YouTube Music to capture growing streaming royalties and premium tier payouts.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube Music Statistics: 150 Million Subscribers, an $8 Billion Payout and Higher Prices - SQ Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUb0RXeXNtZVBvMC01QmlQVGFDY0oyMWVnYmRaWnRwS3BwNUtXOHI0NXhubEVsTWdGcG44bE1JZlRuZjVTOFY1Z3RFNWQwRVJfbjdzTjcwY01YS0NsRDhv?oc=5",
-          "source": "SQ Magazine",
-          "retrievedAt": "2026-12-11T15:16:48Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-11T15:17:13Z"
-    },
-    {
-      "id": "f_20261211T151713Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "Tidal Bans AI Music and Removes 27 Million Tracks",
-      "insight": "Tidal's decision to ban AI-generated music and purge 27 million synthetic songs confirms an industry-wide pivot toward protecting human artists. Sunverse should emphasize its genuine human production and acoustic credits across digital distribution channels to safeguard catalog positioning.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Tidal Announces Ban on AI-Generated Music, 27 Million Tracks to Be Removed From Platform - TechStory",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbk9nN0hlak4waE5zRzAtbXRSRnFpVGIwLWxpbjlZTVNibWpiakxXMWNabURjd01sTHY0dkF6c1R3VDVleTZvc0p1QkJqNEFoMkRtbVhKQjdOWFlHaEQtQU12dHI0cm1BX2F5UXB4MHcxcmhwVmVLNGp5ZXBickFqRGVGMlZzY2Z0S2FYMFlhcnNkZk9PSEd4eVo2NWZBcGx5c3RILWxpR2R0YWVIUHc?oc=5",
-          "source": "TechStory",
-          "retrievedAt": "2026-12-11T15:16:48Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-11T15:17:13Z"
     }
   ]
 }
