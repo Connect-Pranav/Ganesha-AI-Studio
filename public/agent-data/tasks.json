@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-22T02:25:13Z",
+  "updatedAt": "2026-12-23T02:24:27Z",
   "tasks": [
+    {
+      "id": "t_20261223T022427Z_littleloop_1_claude",
+      "title": "Test whether Reels using Meta Restyle or Edits AI effects get an automatic AI label",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: Meta media made with Muse/Meta AI carries a Content Seal and is labelled AI-generated; LittleLoop needs to know before using these effects.",
+      "sourceFindings": [
+        "f_20261223T022427Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-23T02:24:27Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261223T022427Z_sunverse_2_claude",
+      "title": "Check Canva Shorts audio rules: own-track use and what remixers keep via 'Edit in Canva'",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "sun1: Canva's Shorts remix button and audio library terms were not stated; Sunverse must confirm rights before offering a remixable template.",
+      "sourceFindings": [
+        "f_20261223T022427Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-23T02:24:27Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261223T022427Z_sunverse_3_claude",
+      "title": "Draft a remixable Canva Shorts hook-clip template brief for the next Sunverse release",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun1: one-click Shorts publishing and 'Edit in Canva' remixing could invite fan edits; draft only, publishing needs approval.",
+      "sourceFindings": [
+        "f_20261223T022427Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-23T02:24:27Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261223T022427Z_foliocraft_4_claude",
+      "title": "Spec a premium 'missing portfolio sections' check that drafts a section for review",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol1: Wix now suggests missing pages and drafts them with AI; a portfolio-specific version could be a Foliocraft premium feature.",
+      "sourceFindings": [
+        "f_20261223T022427Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-23T02:24:27Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261222T022513Z_littleloop_1_claude",
       "title": "Draft a 16:9 widescreen cut spec for top LittleLoop episodes for Instagram for TV",
@@ -1213,70 +1277,6 @@
       "reason": "Toddler media trends highlight strong engagement with dinosaur themes pairing counting and physical movement. Creating an animated dino Reel addresses parent demand for active learning content.",
       "sourceFindings": [
         "f_20261212T145306Z_littleloop_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_littleloop_2",
-      "title": "Research family utility and navigation partnership opportunities for LittleLoop",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Preschool brands like Bluey are expanding parent affinity via family utility partnerships like navigation apps. Researching viable utility integrations helps evaluate brand extensions beyond Instagram.",
-      "sourceFindings": [
-        "f_20261212T145306Z_littleloop_2"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_littleloop_3",
-      "title": "Establish an IP ownership and recurring character registry for all episodes",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Industry buyers are actively consolidating preschool character IP. Maintaining formal IP ownership records and locked recurring character assets protects brand value for potential licensing or acquisition.",
-      "sourceFindings": [
-        "f_20261209T022905Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_sunverse_4",
-      "title": "Evaluate live-stream music production and DJ streaming monetization on Twitch",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Twitch's 2026 recap highlights strong growth and monetization for live music and DJ performances. Evaluating live-streaming formats can offer alternative direct monetization for Sunverse music creation.",
-      "sourceFindings": [
-        "f_20261212T145348Z_sunverse_4"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261212T145501Z_sunverse_5",
-      "title": "Scout regional indie rock acts for collaborative YouTube showcase releases",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Grassroots indie showcases like Kolkata Rock Revival demonstrate strong audience interest in authentic indie rock, offering Sunverse collaboration opportunities with emerging regional talent.",
-      "sourceFindings": [
-        "f_20261209T113723Z_sunverse_2"
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-12T14:55:01Z",

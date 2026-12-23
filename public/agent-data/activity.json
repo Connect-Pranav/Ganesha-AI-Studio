@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261223T022427Z_1_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: Meta Muse Video 2 adds Restyle and Edits effects; Muse/Meta AI media gets a Content Seal AI label."
+    },
+    {
+      "id": "e_20261223T022427Z_2_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: Canva x YouTube Shorts adds 20,000+ templates, one-click publish and 'Edit in Canva' remixing."
+    },
+    {
+      "id": "e_20261223T022427Z_3_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: Wix SEO Growth Opportunities suggests missing pages and drafts them with AI."
+    },
+    {
+      "id": "e_20261223T022427Z_4_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 task: test whether Meta AI effects trigger an AI label on Reels."
+    },
+    {
+      "id": "e_20261223T022427Z_5_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 tasks: check Canva Shorts audio rules, then draft a remixable hook-clip template brief."
+    },
+    {
+      "id": "e_20261223T022427Z_6_claude",
+      "at": "2026-12-23T02:24:27Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 task: spec a premium 'missing portfolio sections' check."
+    },
+    {
       "id": "e_20261222T022513Z_1_claude",
       "at": "2026-12-22T02:25:13Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — 'give me a sign' Reels format and Netflix's preschool making/nature slate."
-    },
-    {
-      "id": "e_20261211T023503Z_2_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: a 'give me a sign' winter Reel and a paper-craft episode concept."
-    },
-    {
-      "id": "e_20261211T023503Z_3_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Vevo winds down in Q1 2027; YouTube says recommendations will favour human-made music."
-    },
-    {
-      "id": "e_20261211T023503Z_4_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 Sunverse tasks: Vevo/OAC distributor check, upload-control checklist line, AI-recs tracking."
-    },
-    {
-      "id": "e_20261211T023503Z_5_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Framer Workspace Skills share brand rules with its AI agent across projects."
-    },
-    {
-      "id": "e_20261211T023503Z_6_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 Foliocraft task: spec account-level style rules for the AI editor."
-    },
-    {
-      "id": "e_20261210T022435Z_1_claude",
-      "at": "2026-12-10T02:24:35Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Instagram for TV reaches India; low-cost AI kids' video studio (vendor claims)."
     }
   ]
 }

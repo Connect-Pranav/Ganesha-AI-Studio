@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-22T02:25:13Z",
+  "updatedAt": "2026-12-23T02:24:27Z",
   "findings": [
+    {
+      "id": "f_20261223T022427Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Meta Muse Video 2 (17-19 Dec): Restyle photo-to-video, new Edits effects, Content Seal AI mark",
+      "insight": "Meta's new video model makes up to 30s clips with synced audio; Instagram gets a Restyle photo-to-video Story effect and Edits gets new effects. Media made with Muse or Meta AI carries an invisible Content Seal and is labelled AI-generated in Meta apps. If LittleLoop tries these tools, expect an AI label and keep disclosure consistent.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Meta Launches Muse Video 2 and Muse Image 2",
+          "url": "https://root-nation.com/en/news-en/it-news-en/en-meta-launched-muse-video-2-and-image-2/",
+          "source": "Root-Nation",
+          "retrievedAt": "2026-12-23T02:19:00Z"
+        },
+        {
+          "title": "Meta Expands Muse With New AI Video and Image Tools",
+          "url": "https://wersm.com/meta-muse-video-image-2-creative-tools/",
+          "source": "WERSM",
+          "retrievedAt": "2026-12-23T02:17:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-23T02:24:27Z"
+    },
+    {
+      "id": "f_20261223T022427Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "Canva x YouTube Shorts (17 Dec): 20,000+ Shorts templates, one-click publish, 'Edit in Canva' remix",
+      "insight": "Canva added 20,000+ Shorts templates and a one-click 'Publish to YouTube Shorts' button; Shorts made from a free Canva template show an 'Edit in Canva' button so viewers can remix it. Sunverse could build a remixable hook-clip template to invite fan edits, after checking how audio is handled in remixes. Regions and audio licensing were not stated.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Canva and YouTube Shorts team up to help creators grow their channels",
+          "url": "https://mb.com.ph/2026/12/17/canva-and-youtube-shorts-team-up-to-help-creators-grow-their-channels",
+          "source": "Manila Bulletin",
+          "retrievedAt": "2026-12-23T02:16:00Z"
+        },
+        {
+          "title": "Canva unveils 20,000 video templates to elevate YouTube Shorts creation",
+          "url": "https://smallbiztrends.com/canva-unveils-20000-video-templates-to-elevate-youtube-shorts-creation/",
+          "source": "Small Business Trends",
+          "retrievedAt": "2026-12-23T02:16:00Z"
+        },
+        {
+          "title": "Creator Brief: YouTube's dynamic thumbnails, Canva's Shorts workflow and more",
+          "url": "https://topaudio.io/blog/creator-brief-2026-12-14",
+          "source": "TopAudio Blog",
+          "retrievedAt": "2026-12-23T02:14:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-23T02:24:27Z"
+    },
+    {
+      "id": "f_20261223T022427Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Wix SEO 'Growth Opportunities' (2 Dec) suggests missing pages and drafts one with AI in a click",
+      "insight": "Wix's SEO panel now lists pages a site is missing, explains why each is worth adding and creates one with its Aria AI agent. Foliocraft could offer a similar premium 'missing sections' check for portfolios (e.g. case studies, services, contact) that drafts the section for review before publish.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "New Releases & Updates",
+          "url": "https://www.wix.com/updates",
+          "source": "Wix",
+          "retrievedAt": "2026-12-23T02:21:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-23T02:24:27Z"
+    },
     {
       "id": "f_20261222T022513Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1248,72 +1320,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-12-12T14:53:48Z"
-    },
-    {
-      "id": "f_20261212T145416Z_foliocraft_5",
-      "brand": "foliocraft",
-      "title": "Website Builder Comparisons Focus on Ease of Use and Wix Alternatives",
-      "insight": "TechRadar tested over 80 website builder platforms prioritizing the easiest site-building methods, while Hostinger published 10 Wix alternatives. Foliocraft should monitor benchmark criteria and pitch its portfolio builder as a simplified alternative to capture creators seeking easier site creation tools.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "The best website builders of 2026: 80+ platforms tested to find the easiest ways to build a site - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16VzdoUlYxWVdUR0g4ZHpjYUJ1S2N2N2VkemFBb3RncnlIZ2ZoMjFLV2dRZ3VHaGI0dzhVOGNSQVFfTll2bEZkTVJMcUJPeFRKM2ZMeVBZaHZObWwxcWlaNlZwZzNzZw?oc=5",
-          "source": "TechRadar",
-          "retrievedAt": "2026-12-12T14:53:49Z"
-        },
-        {
-          "title": "Best Wix alternatives in 2026: 10 options compared - Hostinger",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zN0ozb2xPdWRJVXA1QktVVzZKMVhuZjFzS3p1QTI4STlEamVhQXZSV21kVUZ6TElSaFgwMnJ0LTNXb2JDX1U3dmhWS1pwTmIwZndKRUpLRjZPRk5rYzRzUG5SakZmdw?oc=5",
-          "source": "Hostinger",
-          "retrievedAt": "2026-12-12T14:53:49Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-12T14:54:16Z"
-    },
-    {
-      "id": "f_20261212T022445Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Search Console now reports Google Search clicks to Instagram accounts as platform properties",
-      "insight": "Google added Instagram, TikTok, X and YouTube accounts as Search Console 'platform properties' with clicks, impressions, CTR and AI-feature data from Google surfaces only (not in-app views). Rolling out gradually. LittleLoop could verify its Instagram account to see which episode Reels parents find via Google.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "About platform properties in Search Console",
-          "url": "https://support.google.com/webmasters/answer/17148418?hl=en",
-          "source": "Google Search Console Help",
-          "retrievedAt": "2026-12-12T02:15:00Z"
-        },
-        {
-          "title": "Google now shows websites how many clicks its AI answers send",
-          "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
-          "source": "PPC Land",
-          "retrievedAt": "2026-12-12T02:16:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-12T02:24:45Z"
-    },
-    {
-      "id": "f_20261212T022445Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "'The sun is the same' Reels trend pairs early work with recent work as an origin story (4 Dec)",
-      "insight": "Later lists a 4 Dec trend pairing throwback images with recent ones to show how early passions led to current work; the trending version uses a licensed rock track. LittleLoop could adapt the format as a parent-facing 'first sketch to finished character' post with original audio only.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-12-12T02:19:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-12T02:24:45Z"
     }
   ]
 }
