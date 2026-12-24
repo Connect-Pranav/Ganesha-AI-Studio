@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-23T02:24:27Z",
+  "updatedAt": "2026-12-24T02:30:45Z",
   "findings": [
+    {
+      "id": "f_20261224T023045Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Mosseri (22 Dec): AI labels can come from AI-use metadata other apps embed in uploads",
+      "insight": "Instagram reads AI-use data saved inside uploaded files, so a post can be labelled even when the creator did not knowingly use AI; affected creators are notified and can disclose or request review. LittleLoop should know which tools in its export chain write such metadata and disclose deliberately rather than be surprised.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Instagram will show creators why a post gets an AI label, says Adam Mosseri",
+          "url": "https://www.buzzincontent.com/news/instagram-will-show-creators-why-a-post-gets-an-ai-label-says-adam-mosseri-12938942",
+          "source": "BuzzInContent",
+          "retrievedAt": "2026-12-24T02:27:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
+    {
+      "id": "f_20261224T023045Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Dec 12-19 Reels list: 'invisible discovery' zoom-into-a-hidden-detail format is trending",
+      "insight": "An ordinary shot that zooms in to reveal a hidden detail is a current Reels format; the same list notes original audio performs well. It maps naturally to a toddler 'spot the hidden animal' looping short with LittleLoop characters and an original jingle.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "What Is Trending on Instagram — December 2026 Weekly Report",
+          "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
+          "source": "Lightreel",
+          "retrievedAt": "2026-12-24T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
+    {
+      "id": "f_20261224T023045Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Effect Maker adds chat-built AI effects for Shorts (20 Dec); not in EU/UK",
+      "insight": "Creators can now describe a Shorts visual effect, start from a template and refine it in conversation. A custom effect tied to a Sunverse release could give fans a reusable creation hook for Shorts; eligibility rules, review and AI labelling need checking first.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube adds AI-assisted effects creation for Shorts",
+          "url": "https://socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395",
+          "source": "Social Media Today",
+          "retrievedAt": "2026-12-24T02:25:00Z"
+        },
+        {
+          "title": "YouTube's Effect Maker is now open to all and it builds AI videos from a prompt",
+          "url": "https://ppc.land/youtubes-effect-maker-is-now-open-to-all-and-it-builds-ai-videos-from-a-prompt/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-24T02:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
+    {
+      "id": "f_20261224T023045Z_sunverse_4_claude",
+      "brand": "sunverse",
+      "title": "From January 2027 collab videos show by default in every collaborator's channel tabs",
+      "insight": "Public collabs, reportedly including past ones, will appear in each credited channel's Videos, Shorts and Live tabs; the uploader keeps ad revenue and views. Sunverse should review its collabs and choose the 'Show in your channel tabs' setting in YouTube Studio before the change.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube is making collaborations more visible on channels that don't belong to the video owner",
+          "url": "https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-24T02:26:00Z"
+        },
+        {
+          "title": "Old YouTube collabs will resurface on partners' channel pages in January",
+          "url": "https://ppc.land/old-youtube-collabs-will-resurface-on-partners-channel-pages-in-january/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-24T02:26:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
+    {
+      "id": "f_20261224T023045Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger (week 51) offers an AI rebuild when migrating sites from Wix or Shopify",
+      "insight": "Hostinger now rebuilds a site with AI during migration from other platforms (orders, accounts and plugins do not carry over). An 'import my existing portfolio' flow that rebuilds from a rival builder's URL could lower switching cost for Foliocraft sign-ups.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger weekly product updates: Week 51, 2026",
+          "url": "https://www.hostinger.com/blog/product-updates-week-51-2026/",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-24T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
+    {
+      "id": "f_20261224T023045Z_foliocraft_6_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger adds AI Readiness dashboard with AI crawler allow/block controls (week 51)",
+      "insight": "The dashboard shows an AI visibility score, ranked fixes and top AI crawlers, with options to block or allow them. Per-site AI crawler control is a gap worth specifying for Foliocraft, where creatives may want visibility in AI answers but not training use.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger weekly product updates: Week 51, 2026",
+          "url": "https://www.hostinger.com/blog/product-updates-week-51-2026/",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-24T02:29:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-24T02:30:45Z"
+    },
     {
       "id": "f_20261223T022427Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1188,138 +1308,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261213T022548Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace and Webflow sell AI-answer visibility tracking, metered by AI credits",
-      "insight": "Squarespace's AI Visibility shows when a site appears in ChatGPT and Gemini answers and which competitors appear. Webflow AEO tracks ChatGPT citations and suggests technical fixes; its Recommendations API changed on 9 Dec. Foliocraft could scope a premium check of whether a portfolio has the basics AI answers use: clear name, role, schema and an about page.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "AI Visibility",
-          "url": "https://www.squarespace.com/ai-visibility",
-          "source": "Squarespace",
-          "retrievedAt": "2026-12-13T02:24:00Z"
-        },
-        {
-          "title": "Webflow AEO is now available: an agentic, closed-loop system for AI discovery",
-          "url": "https://webflow.com/blog/introducing-webflow-aeo",
-          "source": "Webflow",
-          "retrievedAt": "2026-12-13T02:24:00Z"
-        },
-        {
-          "title": "Webflow Release Notes - December 2026",
-          "url": "https://releasebot.io/updates/webflow",
-          "source": "Releasebot",
-          "retrievedAt": "2026-12-13T02:19:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261213T022548Z_foliocraft_6_claude",
-      "brand": "foliocraft",
-      "title": "Nine-builder portfolio comparison: no free plan includes a custom domain (18 Nov)",
-      "insight": "A comparison updated in November found that none of the free plans it reviewed includes a custom domain. Some free plans are also private-only or non-commercial. Custom domains stay the common paid gate. Foliocraft could stand out with a generous, public free tier and keep the domain as the main premium upgrade. Any price change needs approval.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Best Portfolio Website Builders in 2026 (9 Compared)",
-          "url": "https://bootstrap.build/articles/best-portfolio-website-builders/",
-          "source": "bootstrap.build",
-          "retrievedAt": "2026-12-13T02:24:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261212T145306Z_littleloop_1",
-      "brand": "littleloop",
-      "title": "Dinosaur Themes Anchor Preschool Counting and Movement Songs",
-      "insight": "Toddler media continues highlighting dinosaur concepts for active engagement, from counting with dinos to movement songs like 'Wiggle Like a Dino'. LittleLoop should create short animated Reels pairing dinosaur characters with interactive physical actions and counting games to engage ages 2-4.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "13 ‘CoComelon’ Videos That Help Toddlers Learn To Count With Dinos, Ducks, and More - Parents",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVHl4b0hfTTkyVEI4WmFfcEdZRkE4WHIxSGFESGZXbXpORjZUeEttMnZpQ01zcHhkdnVPM2hTU1VsSDFUcWdnLTNMZkZ4UTYwY1EyMnpKbHo1cXBNUmM1bTNyV3B1dmJpdW5rd25XZ2g?oc=5",
-          "source": "Parents",
-          "retrievedAt": "2026-12-12T14:52:30Z"
-        },
-        {
-          "title": "Can You Wiggle Like a Dino? 🦖 Fun Family Song for Kids - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpdVVBRDgxWG1CX0dBWE05QlVQVkdNd2w0V1BLbW92ZE8wXzhqX0wyX2t3aDRrVl9EZnRIY1U5U0VXNWxWUXhfVE9MdzJKaDVDSHlsLThzNnBOanVT?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-12-12T14:52:30Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-12T14:53:06Z"
-    },
-    {
-      "id": "f_20261212T145306Z_littleloop_2",
-      "brand": "littleloop",
-      "title": "Preschool Brands Integrate With Family Utilities via Partnerships",
-      "insight": "Bluey and Citymapper introduced a 'For Kids' route feature across 40-plus locations, showcasing brand extension into family navigation. LittleLoop can evaluate creative partnerships or real-world utility tie-ins to build parent affinity beyond native Instagram content.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Family Transit Features: Bluey and Citymapper Add a For Kids Route Option in 40-Plus… - Trend Hunter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRnotWjhvS0Z4ZEtSdmpRTF9xMTFGSW9uTHJDQUZPSjBZT3BMZ1pDTTh1QjFrQWtUZWE0c2dBbTFXUkZVeHJzdkViMnFNQUVRaEZlcWZDYS1BWTZ6cEMwOG0wWF8tTVRrWGc?oc=5",
-          "source": "Trend Hunter",
-          "retrievedAt": "2026-12-12T14:52:29Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-12T14:53:06Z"
-    },
-    {
-      "id": "f_20261212T145348Z_sunverse_3",
-      "brand": "sunverse",
-      "title": "India's Music Economy Surges 45% to Rs 17,400 Cr Amid Monetisation Hurdles",
-      "insight": "India's music economy reached Rs 17,400 crore after 45% growth, though creators still face hurdles monetising demand. Sunverse should build diversified revenue models, including brand collaborations and direct-to-consumer offerings, alongside digital production releases.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "India’s music economy grows 45% to Rs 17,400 cr, but creators struggle to monetise demand - Exchange4Media",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3Y3dUhmT0VTZGgtRVlHUm9oVDBuX2x4RkFXempxOFEyTFZ3TUx3ZFVsZUdfSXRDUUhHVDdTWXlTUEV5TERvRURLamFMWXo0d2tEVkFJdHp3MDJwMlNRRW9GTTFEN3YwSjlhbVFSRnpkdFRRUnBYa085WV94ZEIwQkxxR1dRS2tLQlduZlZzZnh3R2h6dFc1ZXY3MDN4Q0lBQ1NFMnBlOHMwa1ppMVRVZHIxb2RTcmpBOVg2dXlYYUNGNDc3dFVLby0wTVhaWlN4aHAwcmpraHlWY2M?oc=5",
-          "source": "Exchange4Media",
-          "retrievedAt": "2026-12-12T14:53:07Z"
-        },
-        {
-          "title": "India’s Music Economy Generates Rs 17,400 Cr In 2025, Grows 45%: EY Report - Everything Experiential",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkxOM0pESGw2dnQwZUEyVmJ1TWR6VGRxYUl5eGl3cXUwa2ktdkc5YXpDV1c5anhSWmdzMm1lVDdWQTFrYVVmVEs2RWVpTjJ1VFhuWU11VFFWQ1lteDVyMmhpeThkaGhCdURzemdKVUhkd3ZodVpHdThLTVNEVmdsaGNWbUppU3A3LVlySl9NMzZMb3REWW45eG1vb0kzQWRfV1BRN0dyNzE3Y1d4LV9IMVVaRHJaTTRMU3ItRWN3?oc=5",
-          "source": "Everything Experiential",
-          "retrievedAt": "2026-12-12T14:53:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-12T14:53:48Z"
-    },
-    {
-      "id": "f_20261212T145348Z_sunverse_4",
-      "brand": "sunverse",
-      "title": "Twitch Recap 2026 Highlights Music Growth and Dedicated DJ Monetisation",
-      "insight": "With Twitch's 2026 recap highlighting expanding music viewership and monetization for DJs, Sunverse can evaluate live-streaming music creation and DJ performances to capture alternative live audience monetization.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Inside Twitch Recap 2026: Music Growth & DJ Monetization - Hypebot",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaElURWcyMHBJb3hoSl9ndHM4S2ZCeHNGZ0oxVVBSUkJCaGozZVFrTjNrNHJuSlZmc2tNdnIzSTFuVzhHUWZZZ0w0bWRnU3A1UU1hdDVseTRReDIwbklzMEUzd25oVjEtRFJDWGZrNE1RVFY4b25lZ3c5a1hfZFM3TU9QejFiNGFrTVE?oc=5",
-          "source": "Hypebot",
-          "retrievedAt": "2026-12-12T14:53:07Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-12T14:53:48Z"
     }
   ]
 }

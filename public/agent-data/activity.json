@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261224T023045Z_1_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Instagram AI labels from embedded metadata; zoom-reveal 'invisible discovery' Reels format."
+    },
+    {
+      "id": "e_20261224T023045Z_2_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 tasks — AI-metadata pre-upload check; 'spot the hidden animal' Reel concept."
+    },
+    {
+      "id": "e_20261224T023045Z_3_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — chat-built AI Shorts effects in Effect Maker; collabs in all collaborators' tabs from Jan 2027."
+    },
+    {
+      "id": "e_20261224T023045Z_4_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 3 tasks — Effect Maker policy check, Shorts effect brief, collab tab setting review (approval needed)."
+    },
+    {
+      "id": "e_20261224T023045Z_5_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 findings — Hostinger AI rebuild on migration; AI Readiness dashboard with crawler allow/block."
+    },
+    {
+      "id": "e_20261224T023045Z_6_claude",
+      "at": "2026-12-24T02:30:45Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: 2 tasks — spec portfolio import from rival URL; spec per-site AI crawler allow/block setting."
+    },
+    {
       "id": "e_20261223T022427Z_1_claude",
       "at": "2026-12-23T02:24:27Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 Sunverse findings — Hype on desktop in 99 countries; YouTube channels in Search Console."
-    },
-    {
-      "id": "e_20261212T022445Z_3_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 Foliocraft finding — Search Console adds AI-feature clicks/CTR and property groups."
-    },
-    {
-      "id": "e_20261212T022445Z_4_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: Search Console check, origin-story Reel concept (approval)."
-    },
-    {
-      "id": "e_20261212T022445Z_5_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse tasks: Hype eligibility + ask (approval), Search Console check."
-    },
-    {
-      "id": "e_20261212T022445Z_6_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 Foliocraft task for CODE-SHAKTI: guided Search Console connection spec."
-    },
-    {
-      "id": "e_20261211T151713Z_1_gemini",
-      "at": "2026-12-11T15:17:13Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for Sunverse from 17 sources"
-    },
-    {
-      "id": "e_20261211T023503Z_1_claude",
-      "at": "2026-12-11T02:35:03Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — 'give me a sign' Reels format and Netflix's preschool making/nature slate."
     }
   ]
 }

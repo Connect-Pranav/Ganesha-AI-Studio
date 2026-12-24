@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-23T02:24:27Z",
+  "updatedAt": "2026-12-24T02:30:45Z",
   "tasks": [
+    {
+      "id": "t_20261224T023045Z_littleloop_1_claude",
+      "title": "Check which LittleLoop export tools embed AI-use metadata and add a pre-upload check",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "lit1: Instagram labels posts from embedded AI-use metadata; know what the export chain writes and disclose deliberately.",
+      "sourceFindings": [
+        "f_20261224T023045Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_littleloop_2_claude",
+      "title": "Draft a 'spot the hidden animal' zoom-reveal Reel concept with original audio",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "lit2: zoom-into-hidden-detail format trending (single source, low confidence); concept draft only, no posting.",
+      "sourceFindings": [
+        "f_20261224T023045Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_sunverse_3_claude",
+      "title": "Check Effect Maker eligibility, review rules and AI labelling for a Sunverse channel",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "sun1: chat-built AI Shorts effects launched 20 Dec; confirm access and policy before any effect is planned.",
+      "sourceFindings": [
+        "f_20261224T023045Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_sunverse_4_claude",
+      "title": "Draft a release-tied Shorts effect brief for the next Sunverse single",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "low",
+      "reason": "sun1: a custom effect could give fans a reusable Shorts hook; brief only, publishing an effect needs approval later.",
+      "sourceFindings": [
+        "f_20261224T023045Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_sunverse_5_claude",
+      "title": "Review Sunverse collab videos and choose the 'Show in your channel tabs' setting",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "high",
+      "reason": "sun2: two sources confirm collabs show in collaborators' tabs by default from January 2027; changes public channel display.",
+      "sourceFindings": [
+        "f_20261224T023045Z_sunverse_4_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_foliocraft_6_claude",
+      "title": "Spec an 'import my portfolio' flow that rebuilds a site from a rival builder URL",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol1: Hostinger offers AI rebuild on migration from Wix/Shopify; a similar import could cut switching cost.",
+      "sourceFindings": [
+        "f_20261224T023045Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261224T023045Z_foliocraft_7_claude",
+      "title": "Spec a per-site AI crawler allow/block setting for Foliocraft portfolios",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "fol2: Hostinger added AI crawler allow/block controls; distinct from the open AI-answer readiness check task.",
+      "sourceFindings": [
+        "f_20261224T023045Z_foliocraft_6_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-24T02:30:45Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261223T022427Z_littleloop_1_claude",
       "title": "Test whether Reels using Meta Restyle or Edits AI effects get an automatic AI label",
@@ -1170,118 +1282,6 @@
       "createdAt": "2026-12-13T02:25:48Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_littleloop_2_claude",
-      "title": "Add a background-detail check (no unfinished props, generic AI look) to episode QA",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: critics pointed to unfinished background objects and a generic AI look in an AI-assisted preschool series.",
-      "sourceFindings": [
-        "f_20261213T022548Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_littleloop_3_claude",
-      "title": "Research accurate sign-language gesture use in toddler song shorts and review needs",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "lit2: a sign-language songs series is a Children's Emmy short-form nominee; accuracy needs checking before use.",
-      "sourceFindings": [
-        "f_20261213T022548Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_sunverse_4_claude",
-      "title": "Check that each Sunverse release has accurate, time-synced lyrics on YouTube Music",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "sun1: YouTube Music on Android now shows lyrics beside playback controls, so more listeners will see them.",
-      "sourceFindings": [
-        "f_20261213T022548Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_sunverse_5_claude",
-      "title": "Check whether Sunverse's distributor offers caller-tune (JioTunes) delivery and its terms",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun2: JioSaavn's recap shows caller tunes as a separate listening chart. Research only; any opt-in or fee needs approval.",
-      "sourceFindings": [
-        "f_20261213T022548Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_foliocraft_6_claude",
-      "title": "Spec a premium AI-answer readiness check (name, role, schema, about page) for portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "fol1: Squarespace and Webflow sell AI-answer visibility tools. Spec only; no deploy.",
-      "sourceFindings": [
-        "f_20261213T022548Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T022548Z_foliocraft_7_claude",
-      "title": "Draft a free vs premium tier proposal with custom domain as the main paid gate",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "fol2: no free plan among nine compared builders includes a custom domain. Pricing decisions need human approval.",
-      "sourceFindings": [
-        "f_20261213T022548Z_foliocraft_6_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-13T02:25:48Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261212T145501Z_littleloop_1",
-      "title": "Draft an interactive dinosaur counting and movement Reel concept for toddlers",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Toddler media trends highlight strong engagement with dinosaur themes pairing counting and physical movement. Creating an animated dino Reel addresses parent demand for active learning content.",
-      "sourceFindings": [
-        "f_20261212T145306Z_littleloop_1"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-12T14:55:01Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
     }
   ]
 }
