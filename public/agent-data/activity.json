@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261225T022433Z_1_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 LittleLoop findings: evergreen kids' song themes and Instagram's Features long-form test."
+    },
+    {
+      "id": "e_20261225T022433Z_2_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 LittleLoop tasks: evergreen theme map and a Features availability check."
+    },
+    {
+      "id": "e_20261225T022433Z_3_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 Sunverse finding: YouTube 2026 Shorts song charts include slowed edits and older tracks."
+    },
+    {
+      "id": "e_20261225T022433Z_4_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Sunverse tasks: alt-version plan and a distributor rules check."
+    },
+    {
+      "id": "e_20261225T022433Z_5_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 2 Foliocraft findings: Hostinger AI Builder security checks and Framer's Carousel Effect."
+    },
+    {
+      "id": "e_20261225T022433Z_6_claude",
+      "at": "2026-12-25T02:24:33Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Foliocraft code tasks: pre-publish health check and swipe carousel block."
+    },
+    {
       "id": "e_20261224T023045Z_1_claude",
       "at": "2026-12-24T02:30:45Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "gemini",
       "kind": "task",
       "text": "Planned 3 task(s) for Sunverse"
-    },
-    {
-      "id": "e_20261212T145501Z_6_gemini",
-      "at": "2026-12-12T14:55:01Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "kind": "task",
-      "text": "Planned 3 task(s) for Foliocraft"
-    },
-    {
-      "id": "e_20261212T145306Z_1_gemini",
-      "at": "2026-12-12T14:53:06Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for LittleLoop from 10 sources"
-    },
-    {
-      "id": "e_20261212T145348Z_2_gemini",
-      "at": "2026-12-12T14:53:48Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "2 new findings for Sunverse from 17 sources"
-    },
-    {
-      "id": "e_20261212T145416Z_3_gemini",
-      "at": "2026-12-12T14:54:16Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for Foliocraft from 15 sources"
-    },
-    {
-      "id": "e_20261212T022445Z_1_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 LittleLoop findings — Instagram accounts in Search Console; 'then vs now' origin-story Reels trend."
-    },
-    {
-      "id": "e_20261212T022445Z_2_claude",
-      "at": "2026-12-12T02:24:45Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 Sunverse findings — Hype on desktop in 99 countries; YouTube channels in Search Console."
     }
   ]
 }

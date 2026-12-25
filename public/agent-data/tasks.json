@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-24T02:30:45Z",
+  "updatedAt": "2026-12-25T02:24:33Z",
   "tasks": [
+    {
+      "id": "t_20261225T022433Z_littleloop_1_claude",
+      "title": "Draft an evergreen theme map (vehicles, animals, counting, first words) for 8 episodes",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Evergreen kids' song themes keep earning views long after launch (lit1).",
+      "sourceFindings": [
+        "f_20261225T022433Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261225T022433Z_littleloop_2_claude",
+      "title": "Check if Instagram Features is available in India and fits kids' episode compilations",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Features links preview Reels to long horizontal videos but is a limited US test (lit2).",
+      "sourceFindings": [
+        "f_20261225T022433Z_littleloop_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261225T022433Z_sunverse_3_claude",
+      "title": "Draft an official alt-version plan (slowed, 15s hook edit) for the next Sunverse single",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Slowed edits and older tracks appear on YouTube's 2026 Shorts song charts (sun1). Drafting only; releasing needs approval later.",
+      "sourceFindings": [
+        "f_20261225T022433Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261225T022433Z_sunverse_4_claude",
+      "title": "Check distributor rules for releasing official slowed or remix versions to YouTube",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Alt versions need correct metadata and Content ID handling before release (sun1).",
+      "sourceFindings": [
+        "f_20261225T022433Z_sunverse_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261225T022433Z_foliocraft_5_claude",
+      "title": "Spec a pre-publish site health check (broken links, insecure embeds) with fix suggestions",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Hostinger added severity-grouped security checks with one-click fixes (fol1).",
+      "sourceFindings": [
+        "f_20261225T022433Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261225T022433Z_foliocraft_6_claude",
+      "title": "Spec an accessible swipe carousel block for portfolio project galleries",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Framer made native carousels a standard canvas feature (fol2).",
+      "sourceFindings": [
+        "f_20261225T022433Z_foliocraft_5_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-25T02:24:33Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261224T023045Z_littleloop_1_claude",
       "title": "Check which LittleLoop export tools embed AI-use metadata and add a pre-upload check",
@@ -1184,102 +1280,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-14T02:26:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261214T022604Z_foliocraft_4_claude",
-      "title": "Spec a services/offering catalog section with an in-page contact modal for portfolios",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Relume shipped offering-catalog and contact-modal sections (fol1); a spec lets Foliocraft judge it as a premium section for freelancers. Spec only, no deploy.",
-      "sourceFindings": [
-        "f_20261214T022604Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-14T02:26:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261213T133625Z_littleloop_1",
-      "title": "Add an AI disclosure and animation style check to the LittleLoop release QA checklist",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Instagram limits reach for unlabelled realistic AI posts while exempting clear animation. Adding a QA check ensures LittleLoop keeps an unmistakably animated look and complies with disclosure rules.",
-      "sourceFindings": [
-        "f_20261209T022905Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T13:36:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261213T133625Z_sunverse_2",
-      "title": "Check Sunverse AdSense eligibility for the lower $20 creator payout threshold",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "YouTube is testing a $20 payout minimum for select Partner Program creators in India. Checking account status allows earlier access to creator earnings without waiting for the $100 baseline.",
-      "sourceFindings": [
-        "f_20261209T022905Z_sunverse_3_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-13T13:36:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261213T133625Z_sunverse_3",
-      "title": "Audit lyricist and songwriter metadata across Sunverse streaming releases",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Lyricists reaching India's Top 10 highlights the discovery power of proper songwriting metadata. Auditing distributor listings ensures Sunverse tracks are consistently credited to drive discovery.",
-      "sourceFindings": [
-        "f_20261207T022854Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T13:36:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261213T133625Z_foliocraft_4",
-      "title": "Benchmark Foliocraft's AI generation against 2027 AI builder review criteria",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "AI website builders are now recognized as a distinct category by major platforms like Shopify. Benchmarking top platforms identifies essential AI creation capabilities and positioning angles.",
-      "sourceFindings": [
-        "f_20261213T133549Z_foliocraft_3"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T13:36:25Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "gemini"
-    },
-    {
-      "id": "t_20261213T022548Z_littleloop_1_claude",
-      "title": "Draft a daily-routine song episode concept (e.g. brushing teeth) with original music",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: a YouTube-first routine-song preschool show reached Disney+; routine songs are a proven preschool format. Concept only, no publishing.",
-      "sourceFindings": [
-        "f_20261213T022548Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-13T02:25:48Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

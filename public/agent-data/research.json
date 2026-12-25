@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-24T02:30:45Z",
+  "updatedAt": "2026-12-25T02:24:33Z",
   "findings": [
+    {
+      "id": "f_20261225T022433Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Kids & Animation ranks top of 34 niches for older videos that keep earning views (Dec 23)",
+      "insight": "TrendReport's evergreen tracker finds older kids' songs keep steady daily views, led by vehicle, animal, counting, routine and first-words songs, often in non-English versions, with less reliance on launch spikes. LittleLoop should bias its slate to these evergreen themes and plan Hindi versions.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Kids and Animation Videos That Keep Getting Views (Dec 2026)",
+          "url": "https://trendreport.com/videos/forever/kids-and-animation/",
+          "source": "TrendReport",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-25T02:24:33Z"
+    },
+    {
+      "id": "f_20261225T022433Z_littleloop_2_claude",
+      "brand": "littleloop",
+      "title": "Instagram 'Features' tests 90-minute horizontal videos with up to 8 linked preview Reels",
+      "insight": "Features is a limited US test (expanding from Brazil) that links short Reels to a long horizontal video and surfaces it in feed, Explore and Instagram for TV. If it reaches India, LittleLoop could package episode compilations with short Reels as entry points; verify availability first.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Why Instagram is about to look a lot more like YouTube",
+          "url": "https://www.fastcompany.com/91630089/why-instagram-is-about-to-look-a-lot-more-like-youtube",
+          "source": "Fast Company",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        },
+        {
+          "title": "Instagram's Features test targets YouTube's podcast audience",
+          "url": "https://www.mediaweek.com.au/media-1/instagram-tests-90-minute-horizontal-videos-podcasters",
+          "source": "Mediaweek",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-25T02:24:33Z"
+    },
+    {
+      "id": "f_20261225T022433Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube 2026 Shorts song charts include slowed edits, remixes and older catalogue tracks",
+      "insight": "YouTube's India Shorts list mixes a slowed edit, Haryanvi hits and a 2007 track; the US list ranks songs by creator use and shows older songs resurfacing. Sunverse could release official alt versions (slowed, short hook edits) so creators can use its tracks in Shorts.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "MrBeast Lost No. 1 In The US, But He Is Still YouTube India's Top Creator Of 2026: Full List",
+          "url": "https://www.gizbot.com/apps/youtube-india-2026-year-end-list-top-creators-songs-shorts-trending-topics-130073.html",
+          "source": "Gizbot",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        },
+        {
+          "title": "YouTube reveals its top songs, creators and trends of 2026",
+          "url": "https://routenote.com/blog/youtube-top-songs-creators-trends-2026/",
+          "source": "RouteNote",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-25T02:24:33Z"
+    },
+    {
+      "id": "f_20261225T022433Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger AI Builder adds a Security tab with one-click fixes and package advisory checks (Dec 10)",
+      "insight": "Hostinger now groups site issues by severity, checks every publish against known npm advisories and can auto-fix, plus a background agent that flags broken site content. Foliocraft could offer a pre-publish health check (broken links, insecure embeds) as a trust feature.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger weekly product updates: Week 50, 2026",
+          "url": "https://www.hostinger.com/blog/product-updates-week-50-2026/",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-25T02:24:33Z"
+    },
+    {
+      "id": "f_20261225T022433Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Framer ships a native Carousel Effect with auto paging, swipe and custom controls (Dec 3)",
+      "insight": "Framer added on-canvas carousels and slideshows without custom code. Swipeable project galleries are becoming a baseline builder feature; Foliocraft should check its gallery blocks offer accessible swipe carousels for project showcases.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Framer Updates: Features and improvements",
+          "url": "https://www.framer.com/updates",
+          "source": "Framer",
+          "retrievedAt": "2026-12-25T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-25T02:24:33Z"
+    },
     {
       "id": "f_20261224T023045Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -30,7 +132,7 @@
           "title": "What Is Trending on Instagram — December 2026 Weekly Report",
           "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
           "source": "Lightreel",
-          "retrievedAt": "2026-12-24T02:24:00Z"
+          "retrievedAt": "2026-12-25T02:24:00Z"
         }
       ],
       "agent": "narada_market_intelligence",
@@ -1200,114 +1302,6 @@
       "agent": "narada_market_intelligence",
       "engine": "gemini",
       "createdAt": "2026-12-13T13:35:01Z"
-    },
-    {
-      "id": "f_20261213T133549Z_foliocraft_3",
-      "brand": "foliocraft",
-      "title": "AI website builders become a distinct evaluation category for 2027",
-      "insight": "Shopify highlighted the 16 best AI website builders for 2027, signaling that AI-first creation is now a distinct consideration for users selecting site platforms. Foliocraft should market its automated portfolio setup and AI layout features to capture users seeking rapid site generation.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "16 Best AI Website Builders to Design Your Site in 2027 - Shopify",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZ3UtbE1Xc1B3dnpkRmU3RElvREtYSElpb1M1dFpDWjVBTWY4a29heXVKcks2RnE5SnFqRF9SRkI3azQ2UjVLWDRCdl8zZVhEYWN5WDZvOHBKS1E?oc=5",
-          "source": "Shopify",
-          "retrievedAt": "2026-12-13T13:35:01Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-13T13:35:49Z"
-    },
-    {
-      "id": "f_20261213T022548Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Disney Jr.'s YouTube-first routine-song series Ozzy Fox moved to Disney+ on 5 Dec",
-      "insight": "A short, music-driven preschool show that turns brushing teeth and getting dressed into songs launched on YouTube first, kept weekly YouTube drops and then reached Disney+. Its AI-assisted look drew public criticism. LittleLoop could test daily-routine song shorts, with hand-checked, detailed backgrounds so they don't look generic.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Disney Jr.'s \"Ozzy Fox\" Heads to Disney+ Following YouTube Success",
-          "url": "https://www.laughingplace.com/disney-entertainment/disney-jr-ozzy-fox-disney-plus-premiere/",
-          "source": "Laughing Place",
-          "retrievedAt": "2026-12-13T02:18:00Z"
-        },
-        {
-          "title": "New preschool series 'Ozzy Fox' is now streaming on Disney+",
-          "url": "https://bckonline.com/2026/12/08/new-preschool-series-ozzy-fox-is-now-streaming-on-disney/",
-          "source": "BCK Online",
-          "retrievedAt": "2026-12-13T02:17:00Z"
-        },
-        {
-          "title": "Disney has started feeding your kids AI slop",
-          "url": "https://kotaku.com/disney-has-started-feeding-your-kids-ai-slop-2000717222",
-          "source": "Kotaku",
-          "retrievedAt": "2026-12-13T02:18:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261213T022548Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "Song-led and sign-language shorts are among Children's Emmy short-form nominees (8 Dec)",
-      "insight": "The 2027 Children's & Family Emmy nominees for short-form animation include a sign-language songs series and a holiday-songs short. That suggests inclusive, song-based shorts are valued in kids' short form. LittleLoop could explore a simple sign gesture in a song episode, reviewed for accuracy before use.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "2027 Children's & Family Emmy Awards Nominees Announced",
-          "url": "https://www.animationmagazine.net/2026/12/2027-childrens-family-emmy-awards-nominees-announced/",
-          "source": "Animation Magazine",
-          "retrievedAt": "2026-12-13T02:17:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261213T022548Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube Music on Android now shows lyrics in a split view beside playback controls (11 Dec)",
-      "insight": "A server-side update makes lyrics share the Now Playing screen with the cover art and controls, so more listeners see them during playback. iOS has no date yet. Sunverse should check that every release reaches YouTube Music with accurate, ideally time-synced, lyrics through its distributor.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
-          "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
-          "source": "9to5Google",
-          "retrievedAt": "2026-12-13T02:22:00Z"
-        },
-        {
-          "title": "YouTube Music lyrics finally stop hogging your whole screen while a song plays",
-          "url": "https://www.digitaltrends.com/social-media/youtube-music-lyrics-may-finally-stop-hogging-your-whole-screen-while-a-song-plays/",
-          "source": "Digital Trends",
-          "retrievedAt": "2026-12-13T02:23:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
-    },
-    {
-      "id": "f_20261213T022548Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "JioSaavn Replay 2026: devotional tracks lead JioTunes caller tunes; Bairan in top 10",
-      "insight": "JioSaavn's 2026 recap says devotional songs topped its JioTunes caller-tune chart and an indie Haryanvi track made its top 10 songs. Caller tunes are a separate way listeners use a song. Sunverse could check whether its distributor offers caller-tune delivery, and whether a short, clean hook section suits it.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "JioSaavn Replay 2026 Goes Live with Top India's Charts and Raga-Inspired Recap",
-          "url": "https://gadgets.beebom.com/news/jiosaavn-replay-2026-launches-android-ios",
-          "source": "Beebom",
-          "retrievedAt": "2026-12-13T02:21:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-13T02:25:48Z"
     }
   ]
 }
