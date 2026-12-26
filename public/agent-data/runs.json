@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20261226T023002Z_narada_claude_1",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "startedAt": "2026-12-26T02:22:56Z",
+      "finishedAt": "2026-12-26T02:30:02Z",
+      "status": "success",
+      "summary": "3 findings across 3 brands (1 each); few new items in the holiday week"
+    },
+    {
+      "id": "run_20261226T023002Z_ganesha_claude_2",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "startedAt": "2026-12-26T02:22:56Z",
+      "finishedAt": "2026-12-26T02:30:02Z",
+      "status": "success",
+      "summary": "4 tasks planned (littleloop 1, sunverse 2, foliocraft 1); 1 requires approval"
+    },
+    {
       "id": "run_20261225T062140Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -921,25 +939,6 @@
       "status": "failed",
       "summary": "Planning failed",
       "error": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
-    },
-    {
-      "id": "run_20261201T161250Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-12-01T16:12:07Z",
-      "finishedAt": "2026-12-01T16:12:50Z",
-      "status": "failed",
-      "summary": "0 findings across 3 brands",
-      "error": "LittleLoop: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede | Sunverse: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
-    },
-    {
-      "id": "run_20261201T022458Z_narada_claude_1",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "startedAt": "2026-12-01T02:05:00Z",
-      "finishedAt": "2026-12-01T02:24:58Z",
-      "status": "success",
-      "summary": "6 findings across 3 brands (2 each) from sources retrieved this run"
     }
   ]
 }

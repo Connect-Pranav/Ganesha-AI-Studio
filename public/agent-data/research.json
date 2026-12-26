@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-25T02:24:33Z",
+  "updatedAt": "2026-12-26T02:30:02Z",
   "findings": [
+    {
+      "id": "f_20261226T023002Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Dec 12-19 Reels report: wordless 'domestic comedy' with one setup and a reaction punchline",
+      "insight": "The Dec 12-19 Reels report lists domestic comedy (one static family or classroom setup ending in a physical-reaction punchline) as a current format. A kids-video guide also names wordless slapstick with a few recurring characters. Try a no-dialogue LittleLoop short built on one everyday mishap, such as tidy-up or bedtime.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "What Is Trending on Instagram — December 2026 Weekly Report",
+          "url": "https://lightreel.ai/blogs/whats-trending-on-instagram",
+          "source": "Lightreel",
+          "retrievedAt": "2026-12-25T13:07:00Z"
+        },
+        {
+          "title": "Viral YouTube kids videos: 13 trending ideas for 2026 with examples",
+          "url": "https://air.io/en/trending/13-viral-youtube-kids-videos-get-inspired-with-these-trending-ideas",
+          "source": "AIR Media-Tech",
+          "retrievedAt": "2026-12-25T18:45:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-26T02:30:02Z"
+    },
+    {
+      "id": "f_20261226T023002Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "YouTube auto-dubbing is on by default for eligible channels; music-only videos are skipped",
+      "insight": "YouTube Help says automatic dubbing is enabled by default for eligible creators and skips music-only or little-speech videos; a Dec 22 creator guide says it now covers Shorts and older videos. Sunverse's songs are unaffected, but spoken Shorts (intros, behind-the-scenes) may be dubbed. Choose 'review before publishing' or off.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Use automatic dubbing - YouTube Help",
+          "url": "https://support.google.com/youtube/answer/15569972",
+          "source": "YouTube Help",
+          "retrievedAt": "2026-12-25T08:14:00Z"
+        },
+        {
+          "title": "Why Are My YouTube Shorts Auto Dubbed? How to Turn It Off",
+          "url": "https://theinfluencerprogram.com/news/why-are-my-youtube-shorts-auto-dubbed/",
+          "source": "The Influencer Program",
+          "retrievedAt": "2026-12-25T16:25:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-26T02:30:02Z"
+    },
+    {
+      "id": "f_20261226T023002Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger AI Builder (Dec 16): live site forms send mail via your Gmail and log to Google Sheets",
+      "insight": "Hostinger's changelog (Dec 16) says published AI Builder sites can use apps connected in its agent, so a contact form can email the owner from their Gmail and add a row to a Google Sheet without pasting API keys. Foliocraft could offer premium inquiry delivery to the owner's own email or sheet via OAuth.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger Changelog: Product Updates & New AI Features",
+          "url": "https://www.hostinger.com/changelog",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-25T05:50:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-26T02:30:02Z"
+    },
     {
       "id": "f_20261225T022433Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1242,66 +1308,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-14T02:26:04Z"
-    },
-    {
-      "id": "f_20261214T022604Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Relume's 10 Dec update adds offering-catalog, audience-fit and contact-modal sections",
-      "insight": "Relume's Component Day release (10 Dec) adds ready sections for an offering catalog, audience fit, a contact modal, bento layouts and embeds, plus CMS shared views and staging. For Foliocraft, a services/offering block with an in-page contact modal is a candidate premium section for freelancers. Release notes list names only, not behaviour.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "What's New — Relume AI Website Builder Updates",
-          "url": "https://www.relume.ai/whats-new",
-          "source": "Relume",
-          "retrievedAt": "2026-12-14T02:21:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-14T02:26:04Z"
-    },
-    {
-      "id": "f_20261213T133421Z_littleloop_1",
-      "brand": "littleloop",
-      "title": "Scrutiny on Screen Learning Fuels Demand for CoComelon Alternatives",
-      "insight": "With ongoing scrutiny over what children learn from screens and parents actively seeking alternatives to CoComelon, LittleLoop can position its animated shorts as intentional, high-quality micro-learning that reassures mindful caregivers looking for a change of pace.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Are we paying enough attention to what children learn from screens? - The Daily Star",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEdOeTRjQzlVQU9ZOU1fc1o5Y2hIeXdJbDhxVUExZ3dHbmtHUGRiZERZTWd5VHFvZ1BEN2xpbmE0X21sQkxQc04zUGkwdTY2SzU4ZzRYVV8xZV93SmlDSlptaDE0dXJDTlNhMXJPVVFmWHB1bmUxam5qUFl4aGQtRXVDVGtQT1dId3F0RzNsOE81bnR6b2ZWSC1LdW1Na3c2TUtrdG1BUVQ2eEZFWHBUZm11SnI?oc=5",
-          "source": "The Daily Star",
-          "retrievedAt": "2026-12-13T13:32:47Z"
-        },
-        {
-          "title": "If CoComelon Is Always on in Your House, These 9 Toddler Shows Could Be the Perfect Change of Pace - Parents",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQ2F3T0tjVVd5ZjZPYmdwV0QxU3FTRVpVN0NNanlsdC0yVmVDamthdV9Vb1FIVC1WVHB0SnM5VmFuYzQxbDB3QWhFWmo0RjFLS2YxQXEzVVBxOG9QNUlsbzhCZnAxQTUwaUFBQVV4UWRLal9zVXNvSDBn?oc=5",
-          "source": "Parents",
-          "retrievedAt": "2026-12-13T13:32:47Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-13T13:34:21Z"
-    },
-    {
-      "id": "f_20261213T133501Z_sunverse_2",
-      "brand": "sunverse",
-      "title": "Haryanvi Song Bairan Tops Spotify Wrapped in India",
-      "insight": "Arijit Singh securing India's top artist spot for an eighth year alongside Haryanvi track Bairan topping Spotify Wrapped demonstrates the power of regional sounds. Sunverse should integrate regional vernacular styles and collaborations into its production lineup to capture high-velocity domestic streaming demand.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped - India Today",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFBXdkFQYjRsQldycjJiUkFhUHY4MDdYRjd4NFdOUUNTMFVqV3Q2dmE2ME8zaHFiZkFsX3R6bk53VVptaGEtdGhFNXNMS0dhWUx1QXJYWGhYUTdzaGlfcXRkeFNjQk5Gc1VJS3hJcGZSeTNpSWVUcTN2WkYtRUFYZDhrR3QyVmJsRHdIMDYyTl82cXZoNTZjalQzTVhiZHEwM1JBYnlBNUk4ME51Rm5zU3BfeXBZWEVfVUhYZVp4bG0xSzgtTy1tay0yT3k1MmfSAdQBQVVfeXFMUG1WR21DRDBUQ1RQU3ExU0ROa1FpcmpTZFhnYUZNMmVrTGxxdGZRWjhGMjBKWUsyV1lBT2hXMGwtYlNmV3dUSXFGSjcyeTJabk9EaWd1ZG5xa3VHUlBCdm10MnJwWkMyMGhmdm5qaGdsWENXUldLSDNwaXpBelNPMVhBNEgxVDJXb3lyVnhFbXRoQV8xam1GMVJQTjY2ZzV4ZE1Ea2FWWTBlcWwtOU5EbFN5VExjb25sSWloRmxISWtTMXE2c3p6dHhhendlVVFYQnhRUDk?oc=5",
-          "source": "India Today",
-          "retrievedAt": "2026-12-13T13:34:22Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-13T13:35:01Z"
     }
   ]
 }

@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-25T02:24:33Z",
+  "updatedAt": "2026-12-26T02:30:02Z",
   "tasks": [
+    {
+      "id": "t_20261226T023002Z_littleloop_1_claude",
+      "title": "Draft a wordless domestic-comedy Reel concept around one tidy-up or bedtime mishap",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding lit1: one-setup domestic comedy with a reaction punchline is a current Reels format and suits no-dialogue animation for ages 2-8.",
+      "sourceFindings": [
+        "f_20261226T023002Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-26T02:30:02Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261226T023002Z_sunverse_2_claude",
+      "title": "Decide the Sunverse auto-dubbing setting (off or review before publishing)",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding sun1: auto-dubbing is on by default for eligible channels; spoken Shorts could get dubs published without review. Changing the live setting needs owner approval.",
+      "sourceFindings": [
+        "f_20261226T023002Z_sunverse_2_claude"
+      ],
+      "requiresApproval": true,
+      "createdAt": "2026-12-26T02:30:02Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261226T023002Z_sunverse_3_claude",
+      "title": "Check whether Sunverse is eligible for auto-dubbing and which of its videos were dubbed",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Finding sun1: eligibility is not defined publicly; confirm in YouTube Studio before deciding the setting.",
+      "sourceFindings": [
+        "f_20261226T023002Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-26T02:30:02Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261226T023002Z_foliocraft_4_claude",
+      "title": "Spec premium form delivery to the owner's Gmail or Google Sheet via OAuth, no API keys",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding fol1: Hostinger lets live site forms send via the owner's Gmail and log to Sheets; a spec lets Foliocraft weigh a similar premium feature.",
+      "sourceFindings": [
+        "f_20261226T023002Z_foliocraft_3_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-26T02:30:02Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261225T022433Z_littleloop_1_claude",
       "title": "Draft an evergreen theme map (vehicles, animals, counting, first words) for 8 episodes",
@@ -1216,70 +1280,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-15T02:30:13Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261215T023013Z_foliocraft_5_claude",
-      "title": "Spec a premium external-AI connection with review-first edits and approval to publish",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "fol1: Framer lets outside AI tools edit sites without platform credits; publish only on request.",
-      "sourceFindings": [
-        "f_20261215T023013Z_foliocraft_5_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-15T02:30:13Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261214T022604Z_littleloop_1_claude",
-      "title": "Draft a 'how do you say hello?' multilingual greeting Reel concept with original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "low",
-      "reason": "Adapts the question-then-reveal Reels format (lit1) to a child-safe language-learning short; concept only, no publishing.",
-      "sourceFindings": [
-        "f_20261214T022604Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-14T02:26:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261214T022604Z_sunverse_2_claude",
-      "title": "Review LANDR Fair Trade AI terms (ownership, lock-in, revenue split) before enrolling any track",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "LANDR now accepts tracks from any distributor (sun1); enrolment licenses recordings for AI training with a lock-in, so owner approval is needed before any opt-in.",
-      "sourceFindings": [
-        "f_20261214T022604Z_sunverse_2_claude"
-      ],
-      "requiresApproval": true,
-      "createdAt": "2026-12-14T02:26:04Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261214T022604Z_sunverse_3_claude",
-      "title": "Check Sunverse's Content ID setup and how AI song replacement affects claims on its tracks",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "YouTube's Replace song tool lets creators drop Content ID claims with AI instrumentals in most non-EEA countries (sun2); confirm what this means for Sunverse.",
-      "sourceFindings": [
-        "f_20261214T022604Z_sunverse_3_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-14T02:26:04Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

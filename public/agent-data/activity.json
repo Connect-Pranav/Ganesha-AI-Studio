@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261226T023002Z_1_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — wordless domestic-comedy Reels with one setup and a reaction punchline."
+    },
+    {
+      "id": "e_20261226T023002Z_2_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — YouTube auto-dubbing on by default for eligible channels; music-only videos skipped."
+    },
+    {
+      "id": "e_20261226T023002Z_3_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: 1 finding — Hostinger site forms can send via owner's Gmail and log to Google Sheets (Dec 16)."
+    },
+    {
+      "id": "e_20261226T023002Z_4_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 1 task — draft a wordless domestic-comedy Reel concept."
+    },
+    {
+      "id": "e_20261226T023002Z_5_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 2 tasks — decide auto-dubbing setting (approval needed) and check eligibility."
+    },
+    {
+      "id": "e_20261226T023002Z_6_claude",
+      "at": "2026-12-26T02:30:02Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA: queued 1 task — spec premium form delivery to owner's Gmail or Google Sheet."
+    },
+    {
       "id": "e_20261225T022433Z_1_claude",
       "at": "2026-12-25T02:24:33Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 3 LittleLoop tasks: routine-song concept, background-detail QA check, sign-language research."
-    },
-    {
-      "id": "e_20261213T022548Z_3_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings, YouTube Music split-view lyrics on Android and JioSaavn caller-tune charts."
-    },
-    {
-      "id": "e_20261213T022548Z_4_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse research tasks: synced lyrics on YouTube Music and caller-tune delivery terms."
-    },
-    {
-      "id": "e_20261213T022548Z_5_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings, AI-answer visibility tools at Squarespace and Webflow, and no free custom domains among 9 builders."
-    },
-    {
-      "id": "e_20261213T022548Z_6_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Foliocraft tasks: AI-answer readiness check spec and a tier proposal (needs approval)."
-    },
-    {
-      "id": "e_20261212T145501Z_4_gemini",
-      "at": "2026-12-12T14:55:01Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "kind": "task",
-      "text": "Planned 3 task(s) for LittleLoop"
-    },
-    {
-      "id": "e_20261212T145501Z_5_gemini",
-      "at": "2026-12-12T14:55:01Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "kind": "task",
-      "text": "Planned 3 task(s) for Sunverse"
     }
   ]
 }
