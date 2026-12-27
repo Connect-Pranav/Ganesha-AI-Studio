@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-26T02:30:02Z",
+  "updatedAt": "2026-12-27T02:24:46Z",
   "tasks": [
+    {
+      "id": "t_20261227T022446Z_littleloop_1_claude",
+      "title": "Check if Instagram's Reels Series hub test is open in India and how accounts join",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding lit1 reports a Series hub test with Watch Next; availability and eligibility are unknown.",
+      "sourceFindings": [
+        "f_20261227T022446Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-27T02:24:46Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261227T022446Z_littleloop_2_claude",
+      "title": "Draft a Watch Next order linking LittleLoop episodes into themed 3-Reel runs",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding lit1: Reels ranking now weighs viewing sequences, so episodes that lead into each other may hold viewers longer.",
+      "sourceFindings": [
+        "f_20261227T022446Z_littleloop_1_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-27T02:24:46Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261227T022446Z_sunverse_3_claude",
+      "title": "Check if the fully-AI payout rule covers ad revenue and back catalogue for Sunverse",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "medium",
+      "reason": "Finding sun1: subscription payouts exclude fully AI tracks, but ad revenue and existing catalogue treatment are not stated.",
+      "sourceFindings": [
+        "f_20261227T022446Z_sunverse_2_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-27T02:24:46Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261227T022446Z_foliocraft_4_claude",
+      "title": "Spec a premium 'ask this portfolio' Q&A for visitors and AI agents from site content",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Finding fol2: Wix NLWeb answers visitor and agent questions from site content; evaluate an equivalent for portfolios.",
+      "sourceFindings": [
+        "f_20261227T022446Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-27T02:24:46Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
+    {
+      "id": "t_20261227T022446Z_foliocraft_5_claude",
+      "title": "Research NLWeb: what it is, hosting needs and which builders support it",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "status": "queued",
+      "priority": "low",
+      "reason": "Finding fol2 cites Wix NLWeb; its standard, cost and adoption are needed before any spec.",
+      "sourceFindings": [
+        "f_20261227T022446Z_foliocraft_4_claude"
+      ],
+      "requiresApproval": false,
+      "createdAt": "2026-12-27T02:24:46Z",
+      "createdBy": "ganesha_orchestrator",
+      "engine": "claude"
+    },
     {
       "id": "t_20261226T023002Z_littleloop_1_claude",
       "title": "Draft a wordless domestic-comedy Reel concept around one tidy-up or bedtime mishap",
@@ -1199,87 +1279,6 @@
       ],
       "requiresApproval": false,
       "createdAt": "2026-12-16T02:35:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261216T023505Z_foliocraft_5_claude",
-      "title": "Spec a premium draft-copy mode: edit, review diff, apply, then publish separately",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "Framer branches (fol1) let users edit an isolated copy, review a diff and discard or split changes before going live. Spec only; any deploy needs approval.",
-      "sourceFindings": [
-        "f_20261216T023505Z_foliocraft_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-16T02:35:05Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261215T023013Z_littleloop_1_claude",
-      "title": "Add a Content Protection eligibility, enrollment and allow-list step to the posting SOP",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit1: Instagram now matches reposts of original videos and lets creators hide them or require credit.",
-      "sourceFindings": [
-        "f_20261215T023013Z_littleloop_1_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-15T02:30:13Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261215T023013Z_littleloop_2_claude",
-      "title": "Draft a 'copy the pose' toddler movement Reel concept with a soft toy and original audio",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "lit2: the 'Copy the Monkey' pose game is trending and adapts to a safe movement short.",
-      "sourceFindings": [
-        "f_20261215T023013Z_littleloop_2_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-15T02:30:13Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261215T023013Z_sunverse_3_claude",
-      "title": "Draft a Shorts series plan grouping one release's Shorts into a season",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "status": "queued",
-      "priority": "medium",
-      "reason": "sun2: Shorts series are live for YPP creators and episode views continue well after upload.",
-      "sourceFindings": [
-        "f_20261215T023013Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-15T02:30:13Z",
-      "createdBy": "ganesha_orchestrator",
-      "engine": "claude"
-    },
-    {
-      "id": "t_20261215T023013Z_sunverse_4_claude",
-      "title": "Check which Studio tools (Research, Ask Studio, Shorts series) Sunverse's channel type gets",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "status": "queued",
-      "priority": "low",
-      "reason": "sun1 and sun2: Ask Studio excludes Official Artist Channels; Shorts series need YPP.",
-      "sourceFindings": [
-        "f_20261215T023013Z_sunverse_3_claude",
-        "f_20261215T023013Z_sunverse_4_claude"
-      ],
-      "requiresApproval": false,
-      "createdAt": "2026-12-15T02:30:13Z",
       "createdBy": "ganesha_orchestrator",
       "engine": "claude"
     }

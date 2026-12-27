@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261227T022446Z_1_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: Instagram ranks Reels in viewing runs and tests a Series hub with Watch Next."
+    },
+    {
+      "id": "e_20261227T022446Z_2_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 LittleLoop tasks: Series hub availability check and a Watch Next episode order."
+    },
+    {
+      "id": "e_20261227T022446Z_3_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: YouTube drops fully AI-generated tracks from Premium/Music subscription payouts."
+    },
+    {
+      "id": "e_20261227T022446Z_4_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 1 Sunverse task: check fully-AI payout rule scope (ads, back catalogue); checklist task already open."
+    },
+    {
+      "id": "e_20261227T022446Z_5_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "kind": "research",
+      "text": "NARADA: Wix adds an AI-training crawler toggle (24 Dec) and NLWeb site Q&A for people and AI agents."
+    },
+    {
+      "id": "e_20261227T022446Z_6_claude",
+      "at": "2026-12-27T02:24:46Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "claude",
+      "kind": "task",
+      "text": "GANESHA queued 2 Foliocraft tasks: 'ask this portfolio' spec and NLWeb research; crawler task already open."
+    },
+    {
       "id": "e_20261226T023002Z_1_claude",
       "at": "2026-12-26T02:30:02Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "gemini",
       "kind": "task",
       "text": "Planned 2 task(s) for Sunverse"
-    },
-    {
-      "id": "e_20261213T133625Z_6_gemini",
-      "at": "2026-12-13T13:36:25Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "kind": "task",
-      "text": "Planned 1 task(s) for Foliocraft"
-    },
-    {
-      "id": "e_20261213T133421Z_1_gemini",
-      "at": "2026-12-13T13:34:21Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for LittleLoop from 8 sources"
-    },
-    {
-      "id": "e_20261213T133501Z_2_gemini",
-      "at": "2026-12-13T13:35:01Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for Sunverse from 17 sources"
-    },
-    {
-      "id": "e_20261213T133549Z_3_gemini",
-      "at": "2026-12-13T13:35:49Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "kind": "research",
-      "text": "1 new finding for Foliocraft from 16 sources"
-    },
-    {
-      "id": "e_20261213T022548Z_1_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings, a YouTube-first routine-song preschool show reaching Disney+ and song-led Emmy short-form nominees."
-    },
-    {
-      "id": "e_20261213T022548Z_2_claude",
-      "at": "2026-12-13T02:25:48Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 3 LittleLoop tasks: routine-song concept, background-detail QA check, sign-language research."
     }
   ]
 }

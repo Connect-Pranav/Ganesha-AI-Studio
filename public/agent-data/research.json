@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-26T02:30:02Z",
+  "updatedAt": "2026-12-27T02:24:46Z",
   "findings": [
+    {
+      "id": "f_20261227T022446Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "Instagram now ranks Reels in viewing runs; a 'Series' hub with Watch Next is in test",
+      "insight": "Meta says Reels ranking now weighs sequences of videos and finer watch-time signals, not each Reel alone; Instagram is also testing a Series hub grouping related Reels with a Watch Next button. LittleLoop should plan episodes that lead naturally into the next one and group them by theme.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "The social media updates to know in December 2026",
+          "url": "https://brandnation.co.uk/the-social-media-updates-to-know-in-december-2026/",
+          "source": "Brand Nation",
+          "retrievedAt": "2026-12-27T02:24:00Z"
+        },
+        {
+          "title": "Instagram New Features December 2026: What Changed",
+          "url": "https://palversemedia.com/journal/instagram-new-features-december-2026",
+          "source": "Palverse Media",
+          "retrievedAt": "2026-12-27T02:24:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-27T02:24:46Z"
+    },
+    {
+      "id": "f_20261227T022446Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "YouTube removes fully AI-generated tracks from Premium and Music subscription payouts (4 Dec)",
+      "insight": "Tracks declared or judged 'Fully Gen AI' no longer share in YouTube Premium/Music subscription payouts; partly-AI tracks are not described as affected, and uploads are not banned. Effects on ad revenue and existing catalogue are not stated. Sunverse should keep clear records of human contribution per track.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Fully AI songs lose their cut of YouTube subscription money",
+          "url": "https://ppc.land/fully-ai-songs-lose-their-cut-of-youtube-subscription-money/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-27T02:21:00Z"
+        },
+        {
+          "title": "YouTube is done paying for AI slop music",
+          "url": "https://www.tubefilter.com/newsletter/youtube-is-done-paying-for-ai-slop-music/",
+          "source": "Tubefilter",
+          "retrievedAt": "2026-12-27T02:22:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-27T02:24:46Z"
+    },
+    {
+      "id": "f_20261227T022446Z_foliocraft_3_claude",
+      "brand": "foliocraft",
+      "title": "Wix (24 Dec): one toggle sets AI-training crawler choice, no robots.txt editing",
+      "insight": "Wix now updates robots.txt and AI content signals automatically when a site owner turns off 'Allow AI training crawlers' (connected domains). With Hostinger shipping similar controls, a simple AI-training opt-out is becoming a baseline builder feature Foliocraft should match.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Wix Updates",
+          "url": "https://www.wix.com/updates?page=5",
+          "source": "Wix",
+          "retrievedAt": "2026-12-27T02:23:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-27T02:24:46Z"
+    },
+    {
+      "id": "f_20261227T022446Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Wix NLWeb (30 Nov) lets visitors and AI agents ask a site questions from its content",
+      "insight": "Wix added NLWeb for English Premium users so people and AI agents can query a site conversationally and get answers drawn from its content. For Foliocraft, an 'ask this portfolio' Q&A over projects and services is a plausible premium feature to evaluate.",
+      "confidence": "low",
+      "evidence": [
+        {
+          "title": "Wix Updates",
+          "url": "https://www.wix.com/updates?page=5",
+          "source": "Wix",
+          "retrievedAt": "2026-12-27T02:23:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-27T02:24:46Z"
+    },
     {
       "id": "f_20261226T023002Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1224,90 +1308,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-15T02:30:13Z"
-    },
-    {
-      "id": "f_20261215T023013Z_foliocraft_5_claude",
-      "brand": "foliocraft",
-      "title": "Framer's MCP server lets outside AI tools edit sites; AI usage billed to that tool",
-      "insight": "Framer's MCP connection lets Claude, ChatGPT or Cursor create pages, edit CMS items and review SEO; publishing happens only on explicit request and branching is opt-in. A Framer agency (updated 8 Dec) says it uses no Framer AI credits. Foliocraft could weigh a premium 'bring your own AI' connection with review-first edits and owner approval before publish.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Launches Official MCP Server, Letting Outside AI Agents Build and Edit Websites",
-          "url": "https://agilebrandguide.com/framer-launches-official-mcp-server-letting-outside-ai-agents-build-and-edit-websites/",
-          "source": "The Agile Brand Guide",
-          "retrievedAt": "2026-12-15T02:27:00Z"
-        },
-        {
-          "title": "Framer Pricing 2026: Free, $10 Basic, $30 Pro, AI Credits and ...",
-          "url": "https://goodspeed.studio/blog/framer-pricing-explained",
-          "source": "Goodspeed Studio",
-          "retrievedAt": "2026-12-15T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-15T02:30:13Z"
-    },
-    {
-      "id": "f_20261214T022604Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "'What languages do you speak' Reels format: ask, then reveal answers clip by clip (11 Dec)",
-      "insight": "Later's weekly Reels trend list (11 Dec) adds a format that poses a question, then answers it in quick separate clips. LittleLoop could adapt it as a gentle 'how do you say hello?' short: a character greets in a few languages, one word per clip, with original music and no trending-audio reuse. Single source, early trend.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://later.com/blog/instagram-reels-trends/",
-          "source": "Later",
-          "retrievedAt": "2026-12-14T02:20:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-14T02:26:04Z"
-    },
-    {
-      "id": "f_20261214T022604Z_sunverse_2_claude",
-      "brand": "sunverse",
-      "title": "LANDR opens its opt-in AI-training licence program to artists on any distributor (10 Dec)",
-      "insight": "LANDR's Fair Trade AI program now accepts fully self-owned released tracks regardless of distributor, paying a recoupable advance per track plus a pooled share of AI licensing revenue; taking the advance locks tracks in until recouped or up to 24 months. Industry coverage (14 Dec) shows AI training fees becoming a revenue line with disputes over how pay is split. Sunverse should review terms before any decision.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "LANDR Opens Its Fair Trade AI Program to Artists Across All Distributors, Offering $10 Advances per Eligible Track",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419407/0/en/landr-opens-its-fair-trade-ai-program-to-artists-across-all-distributors-offering-10-advances-per-eligible-track.html",
-          "source": "GlobeNewswire (LANDR press release)",
-          "retrievedAt": "2026-12-14T02:18:00Z"
-        },
-        {
-          "title": "\"AI Training Fees\" Become New Revenue Source for Music Industry, Sparking Disputes Over Compensation Criteria",
-          "url": "https://view.asiae.co.kr/en/article/social-general/2026121400242385864",
-          "source": "The Asia Business Daily",
-          "retrievedAt": "2026-12-14T02:18:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-14T02:26:04Z"
-    },
-    {
-      "id": "f_20261214T022604Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube's AI 'Replace song' fix for Content ID claims now reaches most non-EEA countries",
-      "insight": "Per ContentGrip (5 Nov), creators with a claimed video can swap claimed audio in desktop Studio for one of four AI instrumentals, which removes the Content ID claim; it now covers most countries outside the EEA. If Sunverse tracks earn via Content ID on others' videos, those claims can now be dropped this way, so a deliberate creator-use policy matters more.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube expands AI song replacement beyond US, with limits for brands",
-          "url": "https://www.contentgrip.com/youtube-ai-music-claim-repair/",
-          "source": "ContentGrip",
-          "retrievedAt": "2026-12-14T02:19:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-14T02:26:04Z"
     }
   ]
 }
