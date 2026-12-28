@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261228T052013Z_1_claude",
+      "at": "2026-12-28T05:20:13Z",
+      "brand": "foliocraft",
+      "agent": "code_shakti",
+      "engine": "claude",
+      "kind": "code",
+      "text": "Opened PR #10: spec for premium portfolio themes aligned to 2027 web design trends (task t_20261216T115559Z_foliocraft_2)."
+    },
+    {
       "id": "e_20261228T022525Z_1_claude",
       "at": "2026-12-28T02:25:25Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 1 finding — question-then-reveal 'languages' Reels format (Later, 11 Dec)."
-    },
-    {
-      "id": "e_20261214T022604Z_2_claude",
-      "at": "2026-12-14T02:26:04Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: draft a multilingual 'hello' greeting Reel concept with original audio."
     }
   ]
 }
