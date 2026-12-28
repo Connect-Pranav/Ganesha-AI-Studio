@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-27T02:24:46Z",
+  "updatedAt": "2026-12-28T02:25:25Z",
   "findings": [
+    {
+      "id": "f_20261228T022525Z_littleloop_1_claude",
+      "brand": "littleloop",
+      "title": "New Year's Eve 'everyday to party' cut-on-gesture transition is a live Reels trend",
+      "insight": "Two December trend lists name the NYE transition: same framing filmed twice, cutting on one gesture from an everyday look (pajamas) to a party look, no fixed sound. Wordless and visual, it suits a LittleLoop character swapping bedtime pajamas for a party hat on a clap, with original audio. Window closes after 31 Dec.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Instagram Reels Trends This Week (December, Updated Weekly)",
+          "url": "https://chatfuel.com/blog/instagram-reels-trends",
+          "source": "Chatfuel",
+          "retrievedAt": "2026-12-28T02:25:25Z"
+        },
+        {
+          "title": "New Year's TikTok and Instagram trends",
+          "url": "https://newengen.com/insights/new-years-tiktok-instagram-trends/",
+          "source": "NewEngen",
+          "retrievedAt": "2026-12-27T03:18:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-28T02:25:25Z"
+    },
+    {
+      "id": "f_20261228T022525Z_sunverse_2_claude",
+      "brand": "sunverse",
+      "title": "YPP rules change 1 Feb 2027: existing partners must accept new terms by 31 Jan",
+      "insight": "New channels will need 1,000 subs plus 8,000 long-form watch hours (365 days) or 20M Shorts views (90 days). Existing partners keep status but must accept updated terms in Studio by 31 Jan, meet an activity test, and Shorts revenue needs 10M Shorts views in 90 days. Sunverse should confirm its YPP status and accept terms with owner approval.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube Monetization Requirements Are Changing in 2027",
+          "url": "https://vidiq.com/blog/post/youtube-partner-program-changes-2027/",
+          "source": "vidIQ",
+          "retrievedAt": "2026-12-27T06:26:00Z"
+        },
+        {
+          "title": "YouTube Partner Program requirements 2027: guide and YPP calculator",
+          "url": "https://air.io/en/monetization/youtube-partner-program-requirements-2026-the-complete-guide",
+          "source": "AIR Media-Tech",
+          "retrievedAt": "2026-12-27T05:53:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-28T02:25:25Z"
+    },
+    {
+      "id": "f_20261228T022525Z_sunverse_3_claude",
+      "brand": "sunverse",
+      "title": "YouTube Hype now on desktop in 99 countries; long-form only, first 7 days after upload",
+      "insight": "Viewers get three free Hypes a week for long-form videos in their first seven days from YPP channels with 500-500,000 subscribers; Shorts are excluded. Help pages disagree on creator countries, so India eligibility is unconfirmed. If eligible, Sunverse could ask fans to Hype each new long-form release in launch week.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "YouTube's Hype help pages list 99 countries for fans, 39 for creators",
+          "url": "https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/",
+          "source": "PPC Land",
+          "retrievedAt": "2026-12-28T02:25:25Z"
+        },
+        {
+          "title": "Creator Weekly: YouTube 2026 Recap, Facebook and Instagram AI Policy, Search Console AI Search Clicks",
+          "url": "https://www.peggyktc.com/2026/12/creator-weekly-youtube-2026-recap.html",
+          "source": "Peggy K's Creator News",
+          "retrievedAt": "2026-12-27T05:42:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-28T02:25:25Z"
+    },
+    {
+      "id": "f_20261228T022525Z_foliocraft_4_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger (22 Dec) lets forms show as site popups with timing and frequency controls",
+      "insight": "Hostinger now displays a Reach form as a popup with control over timing, frequency and appearance. For Foliocraft, a premium contact or inquiry popup with frequency caps (so returning visitors are not nagged) could lift client leads without cluttering portfolio pages.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger Changelog: Product Updates & New AI Features",
+          "url": "https://www.hostinger.com/changelog",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-27T05:52:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-28T02:25:25Z"
+    },
+    {
+      "id": "f_20261228T022525Z_foliocraft_5_claude",
+      "brand": "foliocraft",
+      "title": "Hostinger (22 Dec) shows each site's last-7-days visitor stats on its Home card",
+      "insight": "Hostinger added recent performance stats (last 7 days of visitors and sales) to each site's Home card. Foliocraft could give premium users a simple 7-day visitor summary on the dashboard home so owners see if their portfolio is being viewed without opening a full analytics tool.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Hostinger Changelog: Product Updates & New AI Features",
+          "url": "https://www.hostinger.com/changelog",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-27T05:52:00Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "claude",
+      "createdAt": "2026-12-28T02:25:25Z"
+    },
     {
       "id": "f_20261227T022446Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1194,120 +1302,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-16T02:35:05Z"
-    },
-    {
-      "id": "f_20261216T023505Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Framer branches: edit a site copy, review the diff, apply, discard or split changes (14 Dec)",
-      "insight": "Framer branches are isolated copies where edits don't touch the live site; changes are reviewed as a diff and applied, and publishing stays a separate step. The 14 Dec update lets users discard selected changes or move them to a new branch. Foliocraft could offer a premium 'draft copy' mode so users redesign a portfolio safely before going live.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates: Branching Update",
-          "url": "https://www.framer.com/changelog",
-          "source": "Framer",
-          "retrievedAt": "2026-12-16T02:31:00Z"
-        },
-        {
-          "title": "How to use branches in Framer",
-          "url": "https://www.framer.com/help/articles/how-to-use-branches-in-framer/",
-          "source": "Framer Help",
-          "retrievedAt": "2026-12-16T02:31:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-16T02:35:05Z"
-    },
-    {
-      "id": "f_20261215T023013Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Instagram Content Protection flags reposts of original Reels; creators can hide or credit",
-      "insight": "Eligible creators can enroll so Instagram matches copies of their original videos on Instagram and Facebook, then track, hide, require an attribution link, or release the claim; an allow list covers own second accounts. Instagram also plans to test matching reused original audio. Check LittleLoop's eligibility and enroll so original episodes and audio are protected.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Sick of pirates and freebooters? Meta brings its \"content protection\" tool to Instagram.",
-          "url": "https://www.tubefilter.com/2026/11/17/meta-content-protection-tool-instagram-reels/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-12-15T02:18:00Z"
-        },
-        {
-          "title": "Instagram's New Tool Helps Creators Assert Their Rights",
-          "url": "https://petapixel.com/2026/11/18/instagrams-new-tool-helps-creators-assert-their-rights/",
-          "source": "PetaPixel",
-          "retrievedAt": "2026-12-15T02:18:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-15T02:30:13Z"
-    },
-    {
-      "id": "f_20261215T023013Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "'Copy the Monkey' Reels trend: a tossed stuffed toy lands in a pose others copy (11 Dec)",
-      "insight": "New Engen's 11 Dec trend list includes a game where a group copies the pose of a tossed stuffed monkey. It maps well to a toddler movement short: a LittleLoop character tosses a soft toy and invites viewers to copy each landing pose, using original audio and no real children on camera. Single source, so treat as a test.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram Trends: December 2026 — Updated Weekly",
-          "url": "https://newengen.com/insights/instagram-trends/",
-          "source": "New Engen",
-          "retrievedAt": "2026-12-15T02:08:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-15T02:30:13Z"
-    },
-    {
-      "id": "f_20261215T023013Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube Studio: Analytics becomes Insights; Research tab adds outlier score and viewer filter",
-      "insight": "Studio's Analytics page is now Insights with plain-language summaries; Research replaces Trends and highlights outlier videos, filterable by 'Watched by my viewers'. Ask Studio on mobile excludes Official Artist Channels and made-for-kids channels. Sunverse can use Research to find formats its own audience watches elsewhere, and should confirm which tools its channel type gets.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "YouTube Studio swaps Analytics for Insights, which sums up channel numbers in plain language",
-          "url": "https://maccus.fr/en/youtube-studio-insights-research/",
-          "source": "MACCUS",
-          "retrievedAt": "2026-12-15T02:22:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-15T02:30:13Z"
-    },
-    {
-      "id": "f_20261215T023013Z_sunverse_4_claude",
-      "brand": "sunverse",
-      "title": "Shorts series (seasons and episodes) are live for YPP creators on web, mobile and TV",
-      "insight": "YPP creators can group Shorts into seasons and episodes with custom thumbnails and sequential playback; members can keep watching members-only episodes. YouTube told MediaPost 40% of Shorts episode views come more than 30 days after upload. Sunverse could package each release's Shorts (hook, making-of, lyric moments) as a series so they keep surfacing after launch.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Connect with creators on the biggest screen with YouTube's latest features",
-          "url": "https://blog.google/intl/en-in/products/platforms/connect-with-creators-on-the-biggest-screen-with-youtubes-latest-features/",
-          "source": "Google India Blog",
-          "retrievedAt": "2026-12-15T02:14:00Z"
-        },
-        {
-          "title": "YouTube Rolls Out 'Shorts Series' Subscriptions",
-          "url": "https://www.mediapost.com/publications/article/419074/youtube-rolls-out-shorts-series-subscriptions.html",
-          "source": "MediaPost",
-          "retrievedAt": "2026-12-15T02:14:00Z"
-        },
-        {
-          "title": "2026 YouTube Algorithm Updates: Month-by-Month Guide",
-          "url": "https://air.io/en/trending/youtube-algorithm-in-2026-month-by-month-changes-that-affect-your-views",
-          "source": "AIR Media-Tech",
-          "retrievedAt": "2026-12-15T02:10:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-15T02:30:13Z"
     }
   ]
 }
