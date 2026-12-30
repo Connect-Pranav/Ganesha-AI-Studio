@@ -1,6 +1,144 @@
 {
-  "updatedAt": "2026-12-28T02:25:25Z",
+  "updatedAt": "2026-12-30T06:44:02Z",
   "findings": [
+    {
+      "id": "f_20261230T064301Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Core educational concepts drive major preschool nursery rhyme content",
+      "insight": "Top toddler franchises like CoComelon and Dave and Ava heavily package core learning concepts like counting and opposites into animated nursery songs. LittleLoop can adapt counting and opposites into focused 30-second animated loops to drive repeat views and parental shares on Instagram.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "⭐️ Opposites for Kids | Dave and Ava Nursery Rhymes and Christmas Songs ⭐️ - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLUksxTkFISmM3Y1JSaGtfaWk4MHYwQWtyZ01BQWtJTmNFWllQd194ajQyMmdzMjdlYVdSNFpJXzkxZw?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-30T06:41:15Z"
+        },
+        {
+          "title": "13 ‘CoComelon’ Videos That Help Toddlers Learn To Count With Dinos, Ducks, and More - Parents",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVHl4b0hfTTkyVEI4WmFfcEdZRkE4WHIxSGFESGZXbXpORjZUeEttMnZpQ01zcHhkdnVPM2hTU1VsSDFUcWdnLTNMZkZ4UTYwY1EyMnpKbHo1cXBNUmM1bTNyV3B1dmJpdW5rd25XZ2g?oc=5",
+          "source": "Parents",
+          "retrievedAt": "2026-12-30T06:41:15Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:43:01Z"
+    },
+    {
+      "id": "f_20261230T064301Z_littleloop_2",
+      "brand": "littleloop",
+      "title": "Acquisitions prove multi-million valuation potential for nursery animations",
+      "insight": "Mashable reports Little Baby Bum sold for millions on the back of billions of views. For LittleLoop, building a proprietary library of character-driven animated shorts creates compounding asset value, emphasizing the importance of securing IP ownership and retaining recognizable recurring characters.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Little Baby Bum has billions of views on YouTube — and just sold for millions - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oazZvYWdXQjM0OWJ6aWtIMXJudFJPcWE4cDVXajd1NmhoRlBzem96eFFoY08wSXVILVg3V2xaWkZTRXVuOVNBNWZrTGZIVm04MXFPV1V0T2hrSHBxaGtGdTdtejhsdUxWaTA3UWtsa1FjRUZpZ3BpWS1R?oc=5",
+          "source": "Mashable",
+          "retrievedAt": "2026-12-30T06:41:15Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:43:01Z"
+    },
+    {
+      "id": "f_20261230T064345Z_sunverse_3",
+      "brand": "sunverse",
+      "title": "Regional Indian Tracks and Top Artists Dominate Year-End Music Charts",
+      "insight": "Spotify Wrapped 2026 in India reveals regional songs like Haryanvi hit 'Bairan' leading charts alongside Arijit Singh retaining the top artist spot. Sunverse should consider investing in regional music productions and collaborations to capture high-growth listener demand across domestic platforms.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped - India Today",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFBXdkFQYjRsQldycjJiUkFhUHY4MDdYRjd4NFdOUUNTMFVqV3Q2dmE2ME8zaHFiZkFsX3R6bk53VVptaGEtdGhFNXNMS0dhWUx1QXJYWGhYUTdzaGlfcXRkeFNjQk5Gc1VJS3hJcGZSeTNpSWVUcTN2WkYtRUFYZDhrR3QyVmJsRHdIMDYyTl82cXZoNTZjalQzTVhiZHEwM1JBYnlBNUk4ME51Rm5zU3BfeXBZWEVfVUhYZVp4bG0xSzgtTy1tay0yT3k1MmfSAdQBQVVfeXFMUG1WR21DRDBUQ1RQU3ExU0ROa1FpcmpTZFhnYUZNMmVrTGxxdGZRWjhGMjBKWUsyV1lBT2hXMGwtYlNmV3dUSXFGSjcyeTJabk9EaWd1ZG5xa3VHUlBCdm10MnJwWkMyMGhmdm5qaGdsWENXUldLSDNwaXpBelNPMVhBNEgxVDJXb3lyVnhFbXRoQV8xam1GMVJQTjY2ZzV4ZE1Ea2FWWTBlcWwtOU5EbFN5VExjb25sSWloRmxISWtTMXE2c3p6dHhhendlVVFYQnhRUDk?oc=5",
+          "source": "India Today",
+          "retrievedAt": "2026-12-30T06:43:02Z"
+        },
+        {
+          "title": "Spotify Wrapped 2026 India: Haryanvi Hit ‘Bairan’ Tops Charts As Arijit Singh Retains No. 1 Spot - Pratidin Time",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk4zSkVoR0o4SkJqakhKRWR3TGZFaGg3RVFNVF9qY3Y5Yk5nN3M2Vk1nVEtjbkxlTjNqTG5yb01pMWw1c2hNYXZ4Z2xzeWJYSTRJVkFtSXVyUFVLRzBQUkdnSTQtOUJyTGVQV0V0aDJyNFhFYUd0bnZBV2ZOclNqMGIyUWdYMEtXeS13OGhabmdXTmsxejQ4bGVObUxSODJ5bElsYWlMZ3lwYkVLbUUtYU4xS3JpTjJMb0RQUEQ0OUlYTEx0Snk2YkpSbnJiaXR2NFVpV0QzdWpvaWN50gHcAUFVX3lxTFA2TjNKRWhHSjhKQmpqSEpFZHdMZkVoaDdFUU1UX2pjdjliTmc3czZWTWdUS2NuTGVOM2pMbnJvTWkxbDVzaE1hdnhnbHN5YlhJNElWQW1JdXJQVUtHMFBSR2dJNC05QnJMZVBXRXRoMnI0WEVhR3RudkFXZk5yU2owYjJRZ1gwS1d5LXc4aFpuZ1dOazF6NDhsZU5tTFI4MnlsSWxhaUxneXBiRUttRS1hTjFLcmlOMkxvRFBQRDQ5SVhMTHRKeTZiSlJucmJpdHY0VWlXRDN1am9pY3k?oc=5",
+          "source": "Pratidin Time",
+          "retrievedAt": "2026-12-30T06:43:02Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:43:45Z"
+    },
+    {
+      "id": "f_20261230T064345Z_sunverse_4",
+      "brand": "sunverse",
+      "title": "YouTube Releases 2026 Recap and Leading Song Trends",
+      "insight": "YouTube has rolled out YouTube Recap 2026 along with top creator, song, and trending topic rankings. Sunverse should audit these official lists to benchmark current musical performance, visual formats, and themes that captured high platform engagement over the past year.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S. - blog.youtube",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZE9vTVNtWTk0NDVjQ0c5cXFxbTNINkRTajhMelkxbnNxX01QS2pJVTM5S3YwT0loMm1WQ3MyT05taGZabUt3RFVMWTRIaHI3WFhMSkx1ckY5Z2ZZdFg1OFc1d0NfY0g5aUhIbEhpQ0RKN3ZNX2xnNGF4Y2lEcnQ4WmtKS2JDSEZ5a29FSENxUDFqZw?oc=5",
+          "source": "blog.youtube",
+          "retrievedAt": "2026-12-30T06:43:01Z"
+        },
+        {
+          "title": "YouTube Recap 2026 is here - blog.youtube",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGR0FVNmd5SEI3Snl3TlNiME1JMnBBWGV3ZTU3c0s3algtcFBlRmlzcnZfLVpmamJVeHVDWnRSQ25aZ0lDaFpHNjNwQW1yZDF5ck5GTUNTb1ZMQTR6Z2JfMjdJZ2QtMU0?oc=5",
+          "source": "blog.youtube",
+          "retrievedAt": "2026-12-30T06:43:01Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:43:45Z"
+    },
+    {
+      "id": "f_20261230T064402Z_foliocraft_5",
+      "brand": "foliocraft",
+      "title": "Competitors Push Niche Portfolio Creation Guides",
+      "insight": "Major site builders like Hostinger and Shopify are publishing targeted content for developer and artist portfolios. Foliocraft should counter by offering tailored premium templates and workflows specifically designed for artists and developers to protect market share against broad-market builders.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "25 web developer portfolio examples for your inspiration - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVUNnVmptTTB1akdUd0dEb3kzT3hfaXNrTTF3YnhabExPX2xkQ25iWHMxWHdLbkVubzNmVFVyUnRHSnJGQ1Rod2NueFZXV2lsLWFVNlExMFNRQVN0Q1QtLVZjNEJLdlA4b2ZyaFUyQzI?oc=5",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-30T06:43:45Z"
+        },
+        {
+          "title": "How To Build a Portfolio Website in 9 Simple Steps (2026) - Shopify",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DeGRWeUxRQ3FLU19ZNEJOZzRCeG1WbnJ2UHFWVXRRdXV6YVNkaElDZ0doNk1yMTh4UVN4VHpLY1lGQUNXdEgzb0tmcXI5QzB6QzcyNVB1azVqZDJyMnBVOEVTQ0E2QQ?oc=5",
+          "source": "Shopify",
+          "retrievedAt": "2026-12-30T06:43:45Z"
+        },
+        {
+          "title": "8 best website builders for artists to build a portfolio - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WbGhXV3ppWDE1N3c5dUxCRkhWQXhaX2xxUW54QnF1d3Voc3V1ckMxTlhmSGtkYUtPckxWMVowQmk3cUZKUjZVMy10LUNnSUk0ZnFFcThtWmRPZXhWbGxzOTliaVV2SWxJT3E4dVA1blI2LTFoTlA4RDFiQTYxZw?oc=5",
+          "source": "Hostinger",
+          "retrievedAt": "2026-12-30T06:43:45Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:44:02Z"
+    },
+    {
+      "id": "f_20261230T064402Z_foliocraft_6",
+      "brand": "foliocraft",
+      "title": "Heightened Competition Among Squarespace Alternatives",
+      "insight": "Reviewers are spotlighting top Squarespace alternatives in 2026. Foliocraft should pursue inclusion in these comparison roundups and optimize search positioning against Squarespace to capture creatives looking for specialized portfolio tools.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "7 Best Squarespace Alternatives in 2026: Compare Top Picks - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41MERBVXZvTC1pekFmR1I3SFR3b1laTjkycGpFTThTM3VmLS1FT3FRalcxX3ZhWTM0SU1Ldk92dlcySDVjS09kdVZDbi01R0ZiRFhSUzdOMVN4aE11Z2ZDVmxVTEJaS1dtRUJuY0N3ajZQUXpCSm1BV3hjSQ?oc=5",
+          "source": "Emergent",
+          "retrievedAt": "2026-12-30T06:43:45Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-30T06:44:02Z"
+    },
     {
       "id": "f_20261228T022525Z_littleloop_1_claude",
       "brand": "littleloop",
@@ -1176,132 +1314,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-17T02:25:20Z"
-    },
-    {
-      "id": "f_20261217T022520Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Dribbble's 2027 trends: type-led layouts, signature visuals and AI-readable pages (15 Dec)",
-      "insight": "Agencies quoted by Dribbble point to oversized expressive type, a signature visual style and expressive minimalism to stand out from AI imagery, plus pages whose key text sits in HTML with clear headings so AI search can cite them. Foliocraft templates could pair a type-led hero with real HTML text rather than text baked into images.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Top Design Trends for 2027: Agentic UX, Distinctive Branding, and AI-Ready Web Design",
-          "url": "https://dribbble.com/stories/2026/12/15/top-design-trends-2027",
-          "source": "Dribbble",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-17T02:25:20Z"
-    },
-    {
-      "id": "f_20261216T115505Z_foliocraft_1",
-      "brand": "foliocraft",
-      "title": "Shopify Highlights Top Portfolio Builders and Showcase Examples for 2026",
-      "insight": "Shopify published a curated guide featuring 16 top portfolio website examples and builders for 2026. Foliocraft should audit the showcased builders and design formats to refine its template offerings and identify potential outreach opportunities for builder roundups.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "16 Best Portfolio Website Examples and Builders (2026) - Shopify",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yMWpJd1YtcFVndkJQRVY4NVpFTTJld2pmdTI1X3hjYVpsTlZWZDhvblozV0poUFZ3YmJrQVd5RFRwSkNDeXMxOFZscFgxYUpSRXpGUkh6WllqRUhmSVdLN1dKa1o?oc=5",
-          "source": "Shopify",
-          "retrievedAt": "2026-12-16T11:53:52Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-16T11:55:05Z"
-    },
-    {
-      "id": "f_20261216T115505Z_foliocraft_2",
-      "brand": "foliocraft",
-      "title": "Designmodo Identifies Leading Web Design Trends Ahead of 2027",
-      "insight": "Designmodo released its analysis on top web design trends for 2027. Foliocraft's product and design teams should align upcoming premium portfolio themes with these emerging trends to ensure user sites remain contemporary.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Top Web Design Trends for 2027 - Designmodo",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54RHFOT1NzV2JjN3Bta00wS0U4UXRlNzcxb2hZN0FJZVUxcU41Y2o0aUlWZDF6c1BkWlJmc0VjMjhDUUE5WUN4N2dTUzhremNlT3Fn?oc=5",
-          "source": "Designmodo",
-          "retrievedAt": "2026-12-16T11:53:52Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-16T11:55:05Z"
-    },
-    {
-      "id": "f_20261216T023505Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Year-end 'Wrapped' recap formats lead Reels trend lists (11 Dec)",
-      "insight": "Two weekly trend trackers list year-in-review 'Wrapped' formats: a slide carousel of the year's highlights (no audio needed) and AI chat recap screenshots. LittleLoop could post a carousel recapping its characters' year using only real episodes it published, with no invented stats and original or no audio.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Instagram Trends: December 2026 — Updated Weekly",
-          "url": "https://newengen.com/insights/instagram-trends/",
-          "source": "NewEngen",
-          "retrievedAt": "2026-12-16T02:25:00Z"
-        },
-        {
-          "title": "Top Instagram Reels Trends to Try in 2026 (Updated Weekly)",
-          "url": "https://www.later.com/blog/instagram-reels-trends",
-          "source": "Later",
-          "retrievedAt": "2026-12-16T02:33:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-16T02:35:05Z"
-    },
-    {
-      "id": "f_20261216T023505Z_littleloop_2_claude",
-      "brand": "littleloop",
-      "title": "'Weird everyday sound turns into a holiday song' Reels format (11 Dec)",
-      "insight": "A listed December format shows a puzzled reaction to an everyday sound that then turns into a holiday song. The tracked version uses a licensed pop track that business accounts must verify, so a LittleLoop take should use original music: a character hears a kitchen or toy sound that grows into a short original jingle.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Instagram Trends: December 2026 — Updated Weekly",
-          "url": "https://newengen.com/insights/instagram-trends/",
-          "source": "NewEngen",
-          "retrievedAt": "2026-12-16T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-16T02:35:05Z"
-    },
-    {
-      "id": "f_20261216T023505Z_sunverse_3_claude",
-      "brand": "sunverse",
-      "title": "YouTube rolls out dynamic thumbnails: up to 3 per long-form video (10 Dec)",
-      "insight": "Creators can upload up to three thumbnails (optionally with paired titles) and YouTube keeps showing each viewer the option it expects to maximise watch time, running continuously rather than as a one-off A/B test. Reported as long-form only (not Shorts or live) and set from desktop. Sunverse could prepare three distinct thumbnail/title pairs per long-form release.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making.",
-          "url": "https://tubefilter.com/2026/12/10/youtube-dynamic-thumbnails-launch/",
-          "source": "Tubefilter",
-          "retrievedAt": "2026-12-16T02:27:00Z"
-        },
-        {
-          "title": "YouTube starts rolling out Dynamic Thumbnails, here's what that means",
-          "url": "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
-          "source": "9to5Google",
-          "retrievedAt": "2026-12-16T02:27:00Z"
-        },
-        {
-          "title": "YouTube launches dynamic thumbnails",
-          "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
-          "source": "Social Media Today",
-          "retrievedAt": "2026-12-16T02:28:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-16T02:35:05Z"
     }
   ]
 }

@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20261230T064439Z_4_gemini",
+      "at": "2026-12-30T06:44:39Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 3 task(s) for LittleLoop"
+    },
+    {
+      "id": "e_20261230T064439Z_5_gemini",
+      "at": "2026-12-30T06:44:39Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 3 task(s) for Sunverse"
+    },
+    {
+      "id": "e_20261230T064439Z_6_gemini",
+      "at": "2026-12-30T06:44:39Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 3 task(s) for Foliocraft"
+    },
+    {
+      "id": "e_20261230T064301Z_1_gemini",
+      "at": "2026-12-30T06:43:01Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for LittleLoop from 8 sources"
+    },
+    {
+      "id": "e_20261230T064345Z_2_gemini",
+      "at": "2026-12-30T06:43:45Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Sunverse from 17 sources"
+    },
+    {
+      "id": "e_20261230T064402Z_3_gemini",
+      "at": "2026-12-30T06:44:02Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Foliocraft from 15 sources"
+    },
+    {
       "id": "e_20261228T052013Z_1_claude",
       "at": "2026-12-28T05:20:13Z",
       "brand": "foliocraft",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "task",
       "text": "GANESHA queued 2 tasks: Content Protection SOP step; 'copy the pose' movement Reel concept."
-    },
-    {
-      "id": "e_20261215T023013Z_3_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Studio Insights/Research tab changes; Shorts series for YPP creators."
-    },
-    {
-      "id": "e_20261215T023013Z_4_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 tasks: Shorts series season plan; check Studio tool access for the channel."
-    },
-    {
-      "id": "e_20261215T023013Z_5_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — Framer MCP lets outside AI tools edit sites, usage billed to that tool."
-    },
-    {
-      "id": "e_20261215T023013Z_6_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 task: spec a premium external-AI connection with approval before publish."
-    },
-    {
-      "id": "e_20261214T051916Z_1_claude",
-      "at": "2026-12-14T05:19:16Z",
-      "brand": "foliocraft",
-      "agent": "code_shakti",
-      "engine": "claude",
-      "kind": "code",
-      "text": "CODE-SHAKTI opened PR #8: spec for premium portfolio Q&A (visitors and AI agents)."
-    },
-    {
-      "id": "e_20261214T022604Z_1_claude",
-      "at": "2026-12-14T02:26:04Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 finding — question-then-reveal 'languages' Reels format (Later, 11 Dec)."
     }
   ]
 }
