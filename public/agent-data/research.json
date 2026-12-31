@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-30T06:44:02Z",
+  "updatedAt": "2026-12-31T06:43:08Z",
   "findings": [
+    {
+      "id": "f_20261231T063811Z_littleloop_1",
+      "brand": "littleloop",
+      "title": "Animal and Zoo Themes Continue to Anchor Preschool Animated Rhymes",
+      "insight": "Recent preschool animated releases highlight zoo transit and animal family groupings. LittleLoop should create short-form Instagram Reels centered on animal classifications and habitats to engage toddlers with high-interest, proven visual motifs.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "The Zoo Express 🚂💨 | Nursery Rhymes for Kids | Official Video - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MbUFFMF9sRHVBNEQ3ZjNoNnZnOUlJczdJTkx2VmlFYU04aGIxT09TRHdscFVLVW1pdF9GdDhtYjMwclNGNGxfV3dtRHh3VFRfaFVQM193?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-31T06:36:56Z"
+        },
+        {
+          "title": "Animal Groups | Animals Families | Bella and Bruno | Nursery Rhyme | - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1ZHhXX0RiVm9Ha1pwcTFZMDUwUngxd2VmRmlaNlk0NmNqTzhfZGwyMnEtNHE3UHRQUDZMT0o4Q2NWQQ?oc=5",
+          "source": "YouTube",
+          "retrievedAt": "2026-12-31T06:36:56Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-31T06:38:11Z"
+    },
+    {
+      "id": "f_20261231T063811Z_littleloop_2",
+      "brand": "littleloop",
+      "title": "Regional Dialects and Heritage Drive Niche Appeal in Children's Rhymes",
+      "insight": "Rhymes are being deployed to keep regional dialects alive, such as Shanghainese. LittleLoop could test bilingual or heritage-language musical shorts to engage culturally conscious parents seeking native-language immersion for their young children.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Achoo! Can a Father’s Nursery Rhymes Help Keep Shanghainese Alive? - Sixth Tone",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVUydEJ0dXBnWVFHMkgxUW4wUGdQSUk2c1laZjJtc2NwTWdhM2lZRGk0R3N1TVdncTJCSk84Zm9SOTF3dWF5blFnenhiMElQY3ZMQVE3UUJmSFpFWTJTYXh0N0h4eWhpcm4wenZqRWp3ZWpYVFJ5bjZYXzFBcFhzdHc1T1lDeUtmcUxLUlczTGVMM1drMXl1LWVydGNhMWJxQ0ZIeUhOdzhCVnMzRjViRFg3R0NiQQ?oc=5",
+          "source": "Sixth Tone",
+          "retrievedAt": "2026-12-31T06:36:56Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2026-12-31T06:38:11Z"
+    },
     {
       "id": "f_20261230T064301Z_littleloop_1",
       "brand": "littleloop",
@@ -1260,54 +1302,6 @@
           "title": "Nickelodeon to Premiere New Preschool Series 'Tralala' on December 25",
           "url": "https://www.nickalive.net/2026/12/nickelodeon-to-premiere-new-preschool.html",
           "source": "NickALive!",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-17T02:25:20Z"
-    },
-    {
-      "id": "f_20261217T022520Z_sunverse_2_claude",
-      "brand": "sunverse",
-      "title": "YouTube Music reportedly starts rolling out adjustable crossfade on iPhone (16 Dec)",
-      "insight": "Reports based on some iPhone users (US, South Africa) describe a crossfade toggle and length slider in YouTube Music playback settings; not seen on Android and no official announcement found. If it spreads, the last and first seconds of Sunverse tracks may blend with other songs, so endings and intros should still sound clean when overlapped.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "YouTube Music begins rolling out adjustable crossfade",
-          "url": "https://web.matrixnews.in/news/ipssqpag7qtfy/youtube-music-begins-rolling-out-adjustable-crossfade",
-          "source": "Matrix News",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        },
-        {
-          "title": "YouTube Music's long-awaited crossfade feature is starting to reach users",
-          "url": "https://chuckyscarnage.tech.blog/2026/12/16/youtube-musics-long-awaited-crossfade-feature-is-starting-to-reach-users/",
-          "source": "ChuckysCarnage",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-17T02:25:20Z"
-    },
-    {
-      "id": "f_20261217T022520Z_foliocraft_3_claude",
-      "brand": "foliocraft",
-      "title": "Squarespace is building 'Forma', an AI product that may make intake apps and reply agents",
-      "insight": "Secondhand summaries of a Business Insider report (15 Dec) say Squarespace's Forma, with no launch date, may let businesses create booking/intake apps and an agent that answers inquiries. Builders are moving from pages to working client tools; Foliocraft could give freelancers a structured inquiry intake on their portfolio.",
-      "confidence": "low",
-      "evidence": [
-        {
-          "title": "Squarespace CEO has gone founder mode, using coding agents for its big AI pivot",
-          "url": "https://sureno.ai/news/2026-12-15/squarespaces-ceo-has-gone-founder-mode-with-coding-agents-for-its-big-ai-pivot",
-          "source": "Sureno (summarising Business Insider)",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        },
-        {
-          "title": "Squarespace Prepares Forma, Its CEO Joins the Code",
-          "url": "https://fluf.io/seller-news/story/squarespace-prepares-forma-its-ceo-joins-the-code-127326",
-          "source": "FLUF Seller News",
           "retrievedAt": "2026-12-17T02:25:20Z"
         }
       ],

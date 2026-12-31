@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "id": "e_20261231T063811Z_1_gemini",
+      "at": "2026-12-31T06:38:11Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for LittleLoop from 8 sources"
+    },
+    {
       "id": "e_20261230T064439Z_4_gemini",
       "at": "2026-12-30T06:44:39Z",
       "brand": "littleloop",
@@ -890,15 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 findings — Instagram Content Protection for reposts; 'Copy the Monkey' pose trend."
-    },
-    {
-      "id": "e_20261215T023013Z_2_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 tasks: Content Protection SOP step; 'copy the pose' movement Reel concept."
     }
   ]
 }
