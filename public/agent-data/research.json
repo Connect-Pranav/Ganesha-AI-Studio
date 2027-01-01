@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-31T06:43:08Z",
+  "updatedAt": "2027-01-01T07:06:29Z",
   "findings": [
+    {
+      "id": "f_20270101T070612Z_sunverse_1",
+      "brand": "sunverse",
+      "title": "South Indian Indie Artists Achieve Breakthrough Momentum",
+      "insight": "South Indian independent artists are witnessing substantial audience breakthroughs. Sunverse should explore scouting talent and co-producing tracks with regional indie creators to expand its repertoire and capture engaged multilingual streaming audiences on YouTube.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "8 South Indian Indie Artists Who Had a Massive Breakthrough in 2026 - Varnam Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanlwTnRjTFI2dDlrR0EwVjRYallTYXhwQ0N5T2htbzE1emMxQnJ6VE5jTE5HMGh0OWRJbHU4ckh3NW5SZGFPQVc1Qkpna213allqSDVMX3RVdkIxTmlYcF80MEhKV3kzV1ZqVVpsdXE1c3ZiSVZWeWlxWmFnVWtVR1BvYkNWMVdJcDVaU0xDODFqUTl0VGFSdg?oc=5",
+          "source": "Varnam Malaysia",
+          "retrievedAt": "2027-01-01T07:05:59Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2027-01-01T07:06:12Z"
+    },
+    {
+      "id": "f_20270101T070612Z_sunverse_2",
+      "brand": "sunverse",
+      "title": "Pakistani Music Wave Resurges in the Indian Streaming Market",
+      "insight": "Lahore track Alfaaz has sparked renewed interest in Pakistani music across India. Sunverse can leverage this appetite by developing soulful acoustic ballads, vocal fusions, or inspired covers tailored to South Asian music listeners on its channel.",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "title": "Lahore’s ‘Alfaaz’ ignites a new wave of Pakistani music in India - FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNkxlNGZzWHJYM0FlYXR4RmVZVjh0bUhrZFI3WlE4djVmeDhnNndZZjVuLXhaWkxpQmhINXZ1OE9zUklaWWtoaWhra2RycXR2LVhLZ0Z4endtNW8xeTI1SDl1VEU2d2lMWE5vNWJZclBES2dBWW4tRl9mR3daY3RYSndMeTVUTzNuUGpVTXo5OHQwdw?oc=5",
+          "source": "FlipItMoney",
+          "retrievedAt": "2027-01-01T07:05:59Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2027-01-01T07:06:12Z"
+    },
+    {
+      "id": "f_20270101T070629Z_foliocraft_3",
+      "brand": "foliocraft",
+      "title": "Focus on 2026 Web Design Trends and Comprehensive Guides",
+      "insight": "Media coverage is emphasizing 2026 web design trends and comprehensive guides with examples. Foliocraft should align its marketing and template library with these evolving design trends, offering curated examples to attract users looking to upgrade their portfolio designs.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "title": "Website Design: The Ultimate Guide with Examples - Designmodo",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2U0REQWw3Z19SZEtNWWpmc0wxTjYxU2pjRnduemJKRWdhYk45S3BOYlFfaW9SOERfV2g2ZGk2QkJWdkhIb0pMVVUxaHBXOW8?oc=5",
+          "source": "Designmodo",
+          "retrievedAt": "2027-01-01T07:06:12Z"
+        },
+        {
+          "title": "The biggest web design trends of 2026 - news8000.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0NwQU8tdTd2NGxJT09qaXFGRl82NkNEZ1JmWU5jaXQ5eDBfVzNqUXRSMmtNNUtCOXFpRW1MUDRNeDNucEM1a1Y4cFdTc1JxSVdvRVRmMXVhMTg3cU1ueWFUSF9oWlc4VDJmbW5Ocnd0Y2I5MFZyUFp0dlBKYlFMVUFPaWc3aHJJYzlHaVozNzRiYmZ4WUhRM01NMU1DY0FEUlNtUW9haS04U3lmaENqQUNIRjBuVklsSzRxT0ZLeDFvcXA2aFhJ?oc=5",
+          "source": "news8000.com",
+          "retrievedAt": "2027-01-01T07:06:12Z"
+        }
+      ],
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "createdAt": "2027-01-01T07:06:29Z"
+    },
     {
       "id": "f_20261231T063811Z_littleloop_1",
       "brand": "littleloop",
@@ -1248,66 +1308,6 @@
       "agent": "narada_market_intelligence",
       "engine": "claude",
       "createdAt": "2026-12-18T02:25:17Z"
-    },
-    {
-      "id": "f_20261218T022517Z_foliocraft_4_claude",
-      "brand": "foliocraft",
-      "title": "Framer 'Apply with agent' turns site comments into AI edits (2 Dec)",
-      "insight": "Framer lets a user send a comment to its AI agent, which makes the requested change; comments also accept images and work with Slack and MCP clients. Foliocraft could offer a premium flow where mentor or client comments on a portfolio become AI-drafted edits the owner previews before publishing.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Framer Updates: Features and improvements",
-          "url": "https://www.framer.com/updates",
-          "source": "Framer",
-          "retrievedAt": "2026-12-18T02:25:00Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-18T02:25:17Z"
-    },
-    {
-      "id": "f_20261217T060114Z_littleloop_1",
-      "brand": "littleloop",
-      "title": "Foundational Phonics and Counting Rhymes Anchor Preschool Feeds",
-      "insight": "Classic nursery rhymes like 'Five Little Ducks' and A-to-Z phonics songs continue to anchor toddler video programming. LittleLoop can adapt these evergreen literacy and numeracy themes into bite-sized, looping animated Reels, offering quick educational micro-breaks tailored for mobile-first parents.",
-      "confidence": "high",
-      "evidence": [
-        {
-          "title": "Five Little Ducks🦆I Nursery Rhymes for kids I Koko Lala Rhymes - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRjV1TTJqd29YU1pObFpDVkJwcXhvZVJDblBreDRXTGhXaHloaXloc3NtTGdicmFsZjNma1pVV3g5cWRHSTdWZTRZLWlZZFE5bS00QnNR?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-12-17T05:59:49Z"
-        },
-        {
-          "title": "ABC Phonics Song for Toddlers | A to Z Alphabet Song for Kids - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XNTlqLTBMT0NhZ1Z5RHY4Yzg4a2pxWFJQbFQtemVmVWdyaWQ1Nkpma0tRMktzWDJmOTBvby00VkRQdw?oc=5",
-          "source": "YouTube",
-          "retrievedAt": "2026-12-17T05:59:49Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "createdAt": "2026-12-17T06:01:14Z"
-    },
-    {
-      "id": "f_20261217T022520Z_littleloop_1_claude",
-      "brand": "littleloop",
-      "title": "Nick preschool series Tralala (25 Dec) is built on singalongs and imaginary friends",
-      "insight": "A new preschool series premiering 25 Dec on Nickelodeon (US) uses ~7-min episodes with original songs and singalongs, and gives its frog heroine imaginary friends (a bat, a tree, a talking hill). LittleLoop could test its own recurring 'imaginary friend' device in 30-60s Reels with an original singalong, using its own designs only.",
-      "confidence": "medium",
-      "evidence": [
-        {
-          "title": "Nickelodeon to Premiere New Preschool Series 'Tralala' on December 25",
-          "url": "https://www.nickalive.net/2026/12/nickelodeon-to-premiere-new-preschool.html",
-          "source": "NickALive!",
-          "retrievedAt": "2026-12-17T02:25:20Z"
-        }
-      ],
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "createdAt": "2026-12-17T02:25:20Z"
     }
   ]
 }

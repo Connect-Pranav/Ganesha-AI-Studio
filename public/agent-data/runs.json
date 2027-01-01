@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": "run_20270101T070715Z_ganesha_gemini",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "startedAt": "2027-01-01T07:06:29Z",
+      "finishedAt": "2027-01-01T07:07:15Z",
+      "status": "success",
+      "summary": "7 new tasks planned"
+    },
+    {
+      "id": "run_20270101T070629Z_narada_gemini",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "startedAt": "2027-01-01T07:04:46Z",
+      "finishedAt": "2027-01-01T07:06:29Z",
+      "status": "success",
+      "summary": "3 findings across 3 brands"
+    },
+    {
       "id": "run_20261231T064320Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -923,25 +941,6 @@
       "finishedAt": "2026-12-07T02:28:54Z",
       "status": "success",
       "summary": "5 tasks queued: LittleLoop 1, Sunverse 2, Foliocraft 2; duplicates of open tasks skipped"
-    },
-    {
-      "id": "run_20261206T074432Z_ganesha_gemini",
-      "agent": "ganesha_orchestrator",
-      "engine": "gemini",
-      "startedAt": "2026-12-06T07:43:40Z",
-      "finishedAt": "2026-12-06T07:44:32Z",
-      "status": "success",
-      "summary": "6 new tasks planned"
-    },
-    {
-      "id": "run_20261206T074340Z_narada_gemini",
-      "agent": "narada_market_intelligence",
-      "engine": "gemini",
-      "startedAt": "2026-12-06T07:42:23Z",
-      "finishedAt": "2026-12-06T07:43:40Z",
-      "status": "partial",
-      "summary": "3 findings across 3 brands",
-      "error": "Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
     }
   ]
 }

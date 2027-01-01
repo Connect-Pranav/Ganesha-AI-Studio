@@ -1,6 +1,60 @@
 {
   "events": [
     {
+      "id": "e_20270101T070715Z_4_gemini",
+      "at": "2027-01-01T07:07:15Z",
+      "brand": "littleloop",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 2 task(s) for LittleLoop"
+    },
+    {
+      "id": "e_20270101T070715Z_5_gemini",
+      "at": "2027-01-01T07:07:15Z",
+      "brand": "sunverse",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 2 task(s) for Sunverse"
+    },
+    {
+      "id": "e_20270101T070715Z_6_gemini",
+      "at": "2027-01-01T07:07:15Z",
+      "brand": "foliocraft",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "kind": "task",
+      "text": "Planned 3 task(s) for Foliocraft"
+    },
+    {
+      "id": "e_20270101T070559Z_1_gemini",
+      "at": "2027-01-01T07:05:59Z",
+      "brand": "littleloop",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "0 new findings for LittleLoop from 9 sources"
+    },
+    {
+      "id": "e_20270101T070612Z_2_gemini",
+      "at": "2027-01-01T07:06:12Z",
+      "brand": "sunverse",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "2 new findings for Sunverse from 8 sources"
+    },
+    {
+      "id": "e_20270101T070629Z_3_gemini",
+      "at": "2027-01-01T07:06:29Z",
+      "brand": "foliocraft",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "kind": "research",
+      "text": "1 new finding for Foliocraft from 15 sources"
+    },
+    {
       "id": "e_20261231T063811Z_1_gemini",
       "at": "2026-12-31T06:38:11Z",
       "brand": "littleloop",
@@ -845,60 +899,6 @@
       "engine": "claude",
       "kind": "research",
       "text": "NARADA: 2 LittleLoop findings — year-end 'Wrapped' recap formats and a sound-to-song Reel format."
-    },
-    {
-      "id": "e_20261216T023505Z_2_claude",
-      "at": "2026-12-16T02:35:05Z",
-      "brand": "sunverse",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 Sunverse finding — YouTube dynamic thumbnails (up to 3 per long-form video) rolling out."
-    },
-    {
-      "id": "e_20261216T023505Z_3_claude",
-      "at": "2026-12-16T02:35:05Z",
-      "brand": "foliocraft",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 1 Foliocraft finding — Framer branching lets users edit a draft copy and split or discard changes."
-    },
-    {
-      "id": "e_20261216T023505Z_4_claude",
-      "at": "2026-12-16T02:35:05Z",
-      "brand": "littleloop",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 LittleLoop tasks: year-in-review carousel concept and an original-jingle sound Reel."
-    },
-    {
-      "id": "e_20261216T023505Z_5_claude",
-      "at": "2026-12-16T02:35:05Z",
-      "brand": "sunverse",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 2 Sunverse tasks: three thumbnail/title pairs and a dynamic-thumbnail availability check."
-    },
-    {
-      "id": "e_20261216T023505Z_6_claude",
-      "at": "2026-12-16T02:35:05Z",
-      "brand": "foliocraft",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "kind": "task",
-      "text": "GANESHA queued 1 Foliocraft task: spec a premium draft-copy mode for portfolio edits."
-    },
-    {
-      "id": "e_20261215T023013Z_1_claude",
-      "at": "2026-12-15T02:30:13Z",
-      "brand": "littleloop",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "kind": "research",
-      "text": "NARADA: 2 findings — Instagram Content Protection for reposts; 'Copy the Monkey' pose trend."
     }
   ]
 }
