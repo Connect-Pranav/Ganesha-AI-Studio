@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "id": "run_20270102T064020Z_ganesha_gemini",
+      "agent": "ganesha_orchestrator",
+      "engine": "gemini",
+      "startedAt": "2027-01-02T06:40:08Z",
+      "finishedAt": "2027-01-02T06:40:20Z",
+      "status": "failed",
+      "summary": "Planning failed",
+      "error": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* "
+    },
+    {
+      "id": "run_20270102T064008Z_narada_gemini",
+      "agent": "narada_market_intelligence",
+      "engine": "gemini",
+      "startedAt": "2027-01-02T06:36:19Z",
+      "finishedAt": "2027-01-02T06:40:08Z",
+      "status": "failed",
+      "summary": "0 findings across 3 brands",
+      "error": "LittleLoop: This operation was aborted | Sunverse: This operation was aborted | Foliocraft: Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* "
+    },
+    {
       "id": "run_20270101T070715Z_ganesha_gemini",
       "agent": "ganesha_orchestrator",
       "engine": "gemini",
@@ -923,24 +943,6 @@
       "finishedAt": "2026-12-07T05:19:21Z",
       "status": "success",
       "summary": "Opened PR #7 (spec: Foliocraft portfolio export and downgrade behaviour) for t_20261104T023002Z_foliocraft_4_claude; npm run build passed."
-    },
-    {
-      "id": "run_20261207T022854Z_narada_claude_1",
-      "agent": "narada_market_intelligence",
-      "engine": "claude",
-      "startedAt": "2026-12-07T02:22:28Z",
-      "finishedAt": "2026-12-07T02:28:54Z",
-      "status": "success",
-      "summary": "5 findings: LittleLoop 1, Sunverse 2, Foliocraft 2"
-    },
-    {
-      "id": "run_20261207T022854Z_ganesha_claude_2",
-      "agent": "ganesha_orchestrator",
-      "engine": "claude",
-      "startedAt": "2026-12-07T02:28:29Z",
-      "finishedAt": "2026-12-07T02:28:54Z",
-      "status": "success",
-      "summary": "5 tasks queued: LittleLoop 1, Sunverse 2, Foliocraft 2; duplicates of open tasks skipped"
     }
   ]
 }
